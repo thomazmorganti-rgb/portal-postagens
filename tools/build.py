@@ -51,6 +51,26 @@ def first_line(t):
             return l[:90]
     return ''
 
+# Produto divulgado (nome curto para o calendário), por palavras-chave no título e no texto
+PRODUTOS = [
+    ('Reis Magos', r'reis magos|estrela do oriente|\(reis0|reisreel'),
+    ('O Pastorinho', r'pastorinho|\(pas0'),
+    ('A Graça de Maria', r'gra[çc]a de maria|ave maria|onde come[çc]a uma ora[çc][ãa]o|\(gra0'),
+    ('Livros de Natal', r'\(natal0'),
+    ('Tire a Trave', r'tire a trave|cl[óo]vis|cavalieri|quem voc[êe] julgou'),
+    ('Mestre Bartolomeu', r'bartolomeu'),
+    ('Mestre Ramos', r'mestre ramos'),
+    ('O Canto do Sabiá', r'canto do sabi[áa]'),
+    ('Agenda Enverdecer', r'enverdecer'),
+    ('O Exemplo', r'o exemplo|segunda edi|patrick walsh|mestre gabriel|uni[ãa]o do vegetal|\budv\b|vegetal|\bcorte\b|\(ex0'),
+]
+def produto_de(*txt):
+    t = ' '.join(x or '' for x in txt).lower()
+    for nome, rx in PRODUTOS:
+        if re.search(rx, t):
+            return nome
+    return ''
+
 def num(v):
     try:
         return None if v is None or v == '' else float(v)
@@ -100,7 +120,7 @@ def thumb(rid, url):
 
 # ---------- Previsto ----------
 plan = []
-def add(perfil, rede, formato, quando, titulo, origem):
+def add(perfil, rede, formato, quando, titulo, origem, texto='', produto=''):
     if quando < INI or quando > FIM:
         return
     kind = 'story' if formato == 'Story' else 'feed'
@@ -110,7 +130,7 @@ def add(perfil, rede, formato, quando, titulo, origem):
     while any(p['id'] == pid for p in plan):
         pid = f"{base}-{n}"; n += 1
     plan.append(dict(id=pid, perfil=perfil, rede=rede, formato=formato, kind=kind,
-                     quando=quando, titulo=titulo, origem=origem))
+                     quando=quando, titulo=titulo, origem=origem, produto=produto or produto_de(titulo, texto)))
 
 PERF = {'Nossa Loja': 'Nossa Loja', 'Prosperar': 'Prosperar'}
 
@@ -132,7 +152,8 @@ for m in re.finditer(r'^\| (\d\d)/(\d\d) \| (\d\d):(\d\d) \| ([^|]+?) \| ([^|]+?
     elif item.startswith(('v', 'i')) and formato == 'Story':
         nome = f'Story "Tire a Trave": {nome}'
     for r in redes:
-        add(PERF.get(perfil.strip(), perfil.strip()), r, formato, q, nome, 'Agenda automática')
+        item_txt = 'tire a trave' if re.match(r'(v|i)\d|trailer$', item) else 'o exemplo' if item == 'extrailer' else f'({item})'
+        add(PERF.get(perfil.strip(), perfil.strip()), r, formato, q, nome, 'Agenda automática', item_txt)
 
 # 2. Agenda automática: cortes de "O Exemplo"
 co = load('agenda_cortes.md', '')
@@ -158,7 +179,7 @@ for d in (vq.get('destinations') or []):
     if not q:
         continue
     fmt = 'Carrossel' if (d.get('mediaCount') or 1) > 1 else 'Reel/vídeo'
-    add('Prosperar', 'Instagram', fmt, q, first_line(d.get('text')), 'vidIQ')
+    add('Prosperar', 'Instagram', fmt, q, first_line(d.get('text')), 'vidIQ', d.get('text') or '')
 
 # 4. Facebook agendado direto
 for fn, perfil in (('fb_sched_nl.json', 'Nossa Loja'), ('fb_sched_pr.json', 'Prosperar')):
@@ -166,12 +187,12 @@ for fn, perfil in (('fb_sched_nl.json', 'Nossa Loja'), ('fb_sched_pr.json', 'Pro
     posts = d.get('posts', d) if isinstance(d, dict) else d
     for p in posts or []:
         q = dt_utc(p.get('scheduled_publish_time') or p.get('created_time'))
-        add(perfil, 'Facebook', 'Reel/vídeo', q, first_line(p.get('message')), 'Facebook agendado')
+        add(perfil, 'Facebook', 'Reel/vídeo', q, first_line(p.get('message')), 'Facebook agendado', p.get('message') or '')
 
 # 5. Business Suite (stories com link, lista mantida no Projeto)
 for p in (load('plano_bs.json', []) or []):
     q = datetime.fromisoformat(p['quando']).replace(tzinfo=TZ)
-    add(p['perfil'], p['rede'], 'Story', q, p.get('titulo') or 'Story com link', 'Business Suite')
+    add(p['perfil'], p['rede'], 'Story', q, p.get('titulo') or 'Story com link', 'Business Suite', '', p.get('produto') or '')
 
 # Histórico: o que já passou fica como estava no arquivo anterior (dados.json do repositório)
 ant = load('dados.json', {}, base=repo) or load('anterior.json', {}) or {}
@@ -188,7 +209,7 @@ for r in ant_rows:
     if q < cut:
         keep.append(dict(id=r['id'], perfil=r['perfil'], rede=r['rede'], formato=r['formato'],
                          kind='story' if r['formato'] == 'Story' else 'feed', quando=q,
-                         titulo=r['titulo'], origem=r['origem']))
+                         titulo=r['titulo'], origem=r['origem'], produto=r.get('produto') or produto_de(r['titulo'])))
 if keep:
     ids = {k['id'] for k in keep}
     plan = keep + [p for p in plan if p['quando'] >= cut and p['id'] not in ids]
@@ -200,7 +221,7 @@ def fbacc(n):
 IGF = {'REELS': 'Reel/vídeo', 'VIDEO': 'Reel/vídeo', 'CAROUSEL_ALBUM': 'Carrossel', 'IMAGE': 'Imagem'}
 
 posts = {}   # todos os posts conhecidos (relatórios), por id
-def post(rid, perfil, rede, formato, q, link, titulo, img, met):
+def post(rid, perfil, rede, formato, q, link, titulo, img, met, texto=''):
     if not q:
         return
     rid = str(rid)
@@ -208,6 +229,7 @@ def post(rid, perfil, rede, formato, q, link, titulo, img, met):
     old = posts.get(rid, {})
     posts[rid] = dict(id=rid, perfil=perfil, rede=rede, formato=formato, quando=q.isoformat(), data=q.strftime('%Y-%m-%d'),
                       hora=q.strftime('%H:%M'), titulo=titulo or '', link=link or '',
+                      produto=produto_de(titulo, texto) or old.get('produto', ''),
                       thumb=thumb(rid, img) or old.get('thumb', ''), met=m)
 
 for p in ant_rel.get('posts', []):   # histórico primeiro; o que vier das fontes agora substitui
@@ -220,7 +242,8 @@ for r in (load('ig_media.json', []) or []):
     post(r['media_id'], ACC.get(r.get('account_name'), r.get('account_name')), 'Instagram', IGF.get(r.get('media_type'), 'Reel/vídeo'),
          dt_utc(r.get('timestamp')), r.get('media_permalink'), first_line(r.get('media_caption')), img,
          {'Alcance': num(r.get('media_reach')), 'Visualizações': num(r.get('media_views')), 'Curtidas': num(r.get('media_like_count')),
-          'Comentários': num(r.get('media_comments_count')), 'Salvamentos': num(r.get('media_saved')), 'Compartilhamentos': num(r.get('media_shares'))})
+          'Comentários': num(r.get('media_comments_count')), 'Salvamentos': num(r.get('media_saved')), 'Compartilhamentos': num(r.get('media_shares'))},
+         r.get('media_caption'))
 for r in (load('fb_posts.json', []) or []):
     if not r.get('post_id'):
         continue
@@ -228,7 +251,8 @@ for r in (load('fb_posts.json', []) or []):
     post(r['post_id'], fbacc(r.get('account_name')), 'Facebook', 'Reel/vídeo' if '/reel/' in link or num(r.get('post_video_views')) else 'Post',
          dt_utc(r.get('post_created_time')), link, first_line(r.get('post_message')), r.get('full_picture'),
          {'Impressões': num(r.get('post_impressions')), 'Visualizações de vídeo': num(r.get('post_video_views')), 'Reações': num(r.get('post_reactions_total')),
-          'Comentários': num(r.get('post_comments_total')), 'Compartilhamentos': num(r.get('post_activity_by_action_type_share')), 'Cliques': num(r.get('post_clicks'))})
+          'Comentários': num(r.get('post_comments_total')), 'Compartilhamentos': num(r.get('post_activity_by_action_type_share')), 'Cliques': num(r.get('post_clicks'))},
+         r.get('post_message'))
 fb_st = []
 for r in (load('fb_stories.json', []) or []):
     if not r.get('story_id'):
@@ -281,14 +305,15 @@ for p in posts.values():
         m = p['met']
         done.append(dict(perfil=p['perfil'], rede=p['rede'], kind='story' if p['formato'] == 'Story' else 'feed', quando=q,
                          link=p['link'], titulo=p['titulo'], alcance=m.get('Alcance'), views=m.get('Visualizações', m.get('Impressões')),
-                         rid=p['id'], met=m, thumb=p.get('thumb', ''), formato=p['formato']))
+                         rid=p['id'], met=m, thumb=p.get('thumb', ''), formato=p['formato'], produto=p.get('produto', '')))
 seen = {d['rid'] for d in done}
 for r in ant_rows:   # realizados registrados antes do histórico de posts existir
     if r.get('realizado_id') and r['realizado_id'] not in seen and r.get('realizado_em'):
         done.append(dict(perfil=r['perfil'], rede=r['rede'], kind='story' if r['formato'] == 'Story' else 'feed',
                          quando=datetime.fromisoformat(r['realizado_em']), link=r.get('link', ''),
                          titulo=r.get('titulo_realizado', ''), alcance=r.get('alcance'), views=r.get('visualizacoes'),
-                         rid=r['realizado_id'], met=r.get('metricas') or {}, thumb=r.get('thumb', ''), formato=r['formato']))
+                         rid=r['realizado_id'], met=r.get('metricas') or {}, thumb=r.get('thumb', ''), formato=r['formato'],
+                         produto=r.get('produto', '') if r.get('origem') == 'Fora do plano' else ''))
         seen.add(r['realizado_id'])
 
 def arte(titulo):
@@ -314,6 +339,7 @@ for p in plan:
     else:
         st = 'Não saiu'
     rows.append(dict(id=p['id'], perfil=p['perfil'], rede=p['rede'], formato=p['formato'], titulo=p['titulo'],
+                     produto=p.get('produto') or (m.get('produto', '') if m else ''),
                      origem=p['origem'], previsto_em=p['quando'].isoformat(), data=p['quando'].strftime('%Y-%m-%d'),
                      hora=p['quando'].strftime('%H:%M'), status=st,
                      realizado_em=m['quando'].isoformat() if m else '', realizado_id=m['rid'] if m else '',
@@ -324,16 +350,18 @@ for d in done:
     if d['rid'] in used:
         continue
     rows.append(dict(id='extra-' + d['rid'], perfil=d['perfil'], rede=d['rede'], formato=d.get('formato') or ('Story' if d['kind'] == 'story' else 'Reel/vídeo'),
-                     titulo=d['titulo'] or 'Sem título', origem='Fora do plano', previsto_em='', data=d['quando'].strftime('%Y-%m-%d'),
+                     titulo=d['titulo'] or 'Sem título', produto=d.get('produto', ''), origem='Fora do plano', previsto_em='', data=d['quando'].strftime('%Y-%m-%d'),
                      hora=d['quando'].strftime('%H:%M'), status='Fora do plano', realizado_em=d['quando'].isoformat(),
                      realizado_id=d['rid'], link=d['link'], titulo_realizado=d['titulo'],
                      alcance=d['alcance'], visualizacoes=d['views'], metricas=d['met'], thumb=d['thumb'], thumb_tipo='post'))
 rows.sort(key=lambda r: (r['data'], r['hora'], r['perfil'], r['rede']))
 # o título do post realizado vai para o relatório (story previsto tem nome melhor que "Story")
-nome = {r['realizado_id']: r['titulo'] for r in rows if r['realizado_id'] and r['origem'] != 'Fora do plano'}
+nome = {r['realizado_id']: r for r in rows if r['realizado_id'] and r['origem'] != 'Fora do plano'}
 for p in posts.values():
-    if p['formato'] == 'Story' and p['id'] in nome:
-        p['titulo'] = nome[p['id']]
+    if p['id'] in nome:
+        if p['formato'] == 'Story':
+            p['titulo'] = nome[p['id']]['titulo']
+        p['produto'] = p.get('produto') or nome[p['id']].get('produto', '')
 
 # ---------- Relatórios: números por dia e por conta ----------
 dias = {(d['d'], d['p'], d['r']): d for d in ant_rel.get('dias', [])}
