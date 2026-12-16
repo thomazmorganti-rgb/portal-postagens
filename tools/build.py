@@ -65,6 +65,8 @@ def thumb(rid, url):
     dst = os.path.join(repo, rel)
     if os.path.exists(dst):
         return rel
+    if os.path.exists(dst + '.vazio'):
+        return ''
     url = html.unescape(url or '')
     if not url.startswith('http'):
         return ''
@@ -83,6 +85,10 @@ def thumb(rid, url):
         w = 360
         if im.width > w:
             im = im.resize((w, max(1, round(im.height * w / im.width))))
+        from PIL import ImageStat
+        if ImageStat.Stat(im.convert('L')).mean[0] < 12:   # quadro preto (capa vazia de vídeo): melhor ficar sem
+            open(dst + '.vazio', 'w').close()
+            return ''
         im.save(dst, 'JPEG', quality=78)
         return rel
     except Exception as e:
@@ -249,6 +255,23 @@ for p in posts.values():
             s, d = os.path.join(repo, f'thumbs/{c[0][2]}.jpg'), os.path.join(repo, f"thumbs/{p['id']}.jpg")
             if os.path.exists(s):
                 shutil.copyfile(s, d); p['thumb'] = f"thumbs/{p['id']}.jpg"
+
+# Sem imagem (ex.: capa preta de vídeo no Facebook): usa a do mesmo conteúdo do perfil em outra rede, ou a do post do mesmo horário
+def emprestar(p, o):
+    s, d = os.path.join(repo, o['thumb']), os.path.join(repo, f"thumbs/{p['id']}.jpg")
+    if os.path.exists(s):
+        shutil.copyfile(s, d); p['thumb'] = f"thumbs/{p['id']}.jpg"
+com = [o for o in posts.values() if o.get('thumb')]
+for p in posts.values():
+    if p.get('thumb'):
+        continue
+    q = datetime.fromisoformat(p['quando'])
+    perto = lambda o, seg: o['perfil'] == p['perfil'] and abs((datetime.fromisoformat(o['quando']) - q).total_seconds()) <= seg
+    c = [o for o in com if p['formato'] != 'Story' and o['formato'] != 'Story' and p['titulo'] and o['titulo'] == p['titulo'] and perto(o, 3 * 86400)]
+    c = c or [o for o in com if o['formato'] != 'Story' and perto(o, 900)]
+    if c:
+        c.sort(key=lambda o: abs((datetime.fromisoformat(o['quando']) - q).total_seconds()))
+        emprestar(p, c[0])
 
 # realizados dentro da janela do calendário
 done = []

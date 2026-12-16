@@ -99,7 +99,7 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
 .kpi i.up{color:var(--ok)}.kpi i.dn{color:var(--bad)}
 .sec{margin:26px 0 10px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:end}
 .sec h2{font-size:30px}.sec p{margin:0;color:var(--mut);font-size:14px}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:14px}
 .panel{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .panel h3{font-size:22px}
 .panel .sub{font-size:13px;color:var(--mut);margin:2px 0 8px}
@@ -348,7 +348,7 @@ function delta(cur, prev) {
 function lineChart(title, sub, days, series) {
   const W = 560, H = 220, L = 44, R = 10, T = 10, B = 24, iw = W - L - R, ih = H - T - B;
   const max = Math.max(1, ...series.flatMap(s => s.v.map(x => x || 0)));
-  const p10 = Math.pow(10, Math.floor(Math.log10(max))); const top = Math.ceil(max / p10 * 2) / 2 * p10;
+  const raw = max / 4, p10 = Math.pow(10, Math.floor(Math.log10(raw))); const top = 4 * p10 * ([1, 2, 2.5, 5, 10].find(m => m * p10 >= raw) || 10);
   const x = i => L + (days.length > 1 ? iw * i / (days.length - 1) : iw / 2), y = v => T + ih - ih * (v || 0) / top;
   const kfmt = v => v >= 1000 ? (v / 1000).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' mil' : nf(v);
   let g = ''; for (let i = 0; i <= 4; i++) { const v = top * i / 4; g += `<line class="gl" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${kfmt(v)}</text>`; }
@@ -408,7 +408,7 @@ function relRender() {
   const cnt = f => { const m = {}; for (const p of posts) { const key = f(p); m[key] = (m[key] || 0) + 1; } return Object.entries(m).sort((a, b) => b[1] - a[1]); };
   hbars($('r-fmt'), cnt(p => p.formato)); hbars($('r-pr'), cnt(p => p.perfil + ' · ' + p.rede));
   const key = { views: pv, alc: pa, inter }[rs.ord] || (p => (p.met || {})[rs.ord] ?? (rs.ord === 'Curtidas' ? (p.met || {})['Reações'] : 0) ?? 0);
-  const top = posts.filter(p => key(p) > 0).sort((a, b) => key(b) - key(a)).slice(0, 8);
+  const top = posts.filter(p => key(p) > 0).sort((a, b) => key(b) - key(a)).slice(0, 10);
   $('r-tops').innerHTML = top.map((p, i) => `<article class="tp"><button class="im" data-post="${esc(p.id)}" style="border:0;padding:0;cursor:pointer" aria-label="Ver detalhes"><span class="rk">${i + 1}</span>${img(p.thumb, p.titulo) || 'sem imagem'}</button><div class="bd"><div class="meta" style="font-size:12px"><span class="pf ${pfc(p.perfil)}">${p.perfil === 'Prosperar' ? 'PR' : 'NL'}</span> ${esc(p.rede)} · ${esc(p.formato)} · ${fmtData(p.data)}</div><div class="ti">${esc(p.titulo || 'Sem legenda')}</div><div class="mets"><span><b>${nf(pv(p))}</b>visualizações</span>${pa(p) ? `<span><b>${nf(pa(p))}</b>alcance</span>` : ''}<span><b>${nf(inter(p))}</b>interações</span></div></div></article>`).join('') || '<p class="empty">Nenhum post com números nesse período.</p>';
   $('r-posts').innerHTML = `<table class="stack"><thead><tr><th>Imagem</th><th>Data</th><th>Perfil</th><th>Rede</th><th>Formato</th><th>Conteúdo</th><th class="num">Visualizações</th><th class="num">Alcance</th><th class="num">Interações</th><th>Link</th></tr></thead><tbody>${posts.slice().sort((a, b) => a.quando < b.quando ? 1 : -1).map(p => { const l = safeLink(p.link); return `<tr data-post="${esc(p.id)}"><td>${img(p.thumb)}</td><td>${fmtData(p.data)} ${esc(p.hora)}</td><td>${esc(p.perfil)}</td><td>${esc(p.rede)}</td><td>${esc(p.formato)}</td><td>${esc(p.titulo)}</td><td class="num">${nf(pv(p))}</td><td class="num">${pa(p) ? nf(pa(p)) : '—'}</td><td class="num">${nf(inter(p))}</td><td>${l ? `<a href="${esc(l)}" target="_blank" rel="noopener">Abrir</a>` : ''}</td></tr>`; }).join('') || '<tr><td colspan="10" class="empty">Nenhuma postagem nesse período.</td></tr>'}</tbody></table>`;
 }
