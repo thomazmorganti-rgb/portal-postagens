@@ -19,7 +19,7 @@
 --nl:light-dark(#00806A,#22A284);--pr:light-dark(#B4730A,#C48A22);--nl-tag:#006A58;--pr-tag:#8F5A06;
 --ig:light-dark(#C2337A,#EE6CAA);--ig-bg:light-dark(#FBEFF5,#2A1720);--fb:light-dark(#1B66D2,#6FA6F4);--fb-bg:light-dark(#EDF3FC,#142133);
 --ok:light-dark(#1E7A47,#52C584);--bad:light-dark(#C03A2B,#FF7B6C);--warn:light-dark(#9A6300,#E8B54E);--sch:light-dark(#7A8681,#7F8E88);
---barra:light-dark(#3F5D55,#7FA79B);
+--barra:light-dark(#3F5D55,#7FA79B);--q1:light-dark(#BFE3D8,#1F4A40);--q2:light-dark(#5FB39C,#2E7D69);--q3:light-dark(#00806A,#4CC0A2);
 --serif:"Cormorant Garamond","Iowan Old Style",Georgia,serif;--sans:Lato,system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
@@ -269,6 +269,36 @@ details.tbl{margin:12px 0}
 details.tbl summary{cursor:pointer;color:var(--mut);font-size:14px;font-weight:700;min-height:40px;display:flex;align-items:center}
 #r-when{order:4}
 @media(max-width:700px){#r-when{font-size:18px;padding:0}}
+/* Produtos */
+.pkey{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:13px;color:var(--mut);margin:0 0 12px}
+.pkey span{display:inline-flex;align-items:center;gap:6px}
+.pkey i{width:12px;height:14px;border-radius:2px;background:var(--soft);display:inline-block;border:1px solid var(--line)}
+.ptab{background:var(--sf);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pt-h,.prw{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1.1fr) minmax(0,2.6fr) minmax(0,1fr) minmax(0,1fr);gap:4px 20px;align-items:start;padding:12px 16px}
+.pt-h{background:var(--soft);font-size:13px;font-weight:700;color:var(--mut);padding:9px 16px}
+.prw{border-top:1px solid var(--line)}
+.prw h3{font-size:20px;font-weight:600;line-height:1.15}
+.prw small{display:block;font-size:12.5px;color:var(--mut);line-height:1.35}
+.prw .lk{font-size:13px}
+.prw .num-b{font:700 22px/1.1 var(--sans);font-variant-numeric:tabular-nums}
+.prw i{font-style:normal}.prw i.up{color:var(--ok)}.prw i.dn{color:var(--bad)}
+.flag{display:block;margin-top:4px;font-size:12px;font-weight:700;color:var(--warn)}
+.lbl{display:none}
+.strip{display:flex;gap:2px;height:16px;margin:4px 0 5px}
+.strip i,.pkey i.c1,.pkey i.c2,.pkey i.c3{border:0}
+.strip i{flex:1;border-radius:2px;background:var(--soft);min-width:0}
+.c1{background:var(--q1)!important}.c2{background:var(--q2)!important}.c3{background:var(--q3)!important}
+@media(max-width:800px){
+  .pt-h{display:none}
+  .prw{grid-template-columns:1fr 1fr 1fr;gap:8px 12px}
+  .prw .c-n,.prw .c-s{grid-column:1/-1}
+  .prw .c-s{order:5}
+  .lbl{display:block;font-size:12px;color:var(--mut)}
+  .strip{gap:1px}
+}
+.semp{display:flex;flex-wrap:wrap;gap:6px 10px;padding:4px 0 8px}
+.semp a{font-weight:400;font-size:14px;background:var(--sf);border:1px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none;color:var(--ink)}
+.semp a:hover{border-color:var(--mut)}
 .foot{color:var(--mut);font-size:13px;margin:30px 0 40px;border-top:1px solid var(--line);padding-top:14px;max-width:90ch}
 </style>
 </head>
@@ -328,6 +358,12 @@ details.tbl summary{cursor:pointer;color:var(--mut);font-size:14px;font-weight:7
 <span class="when" id="r-when"></span>
 </div>
 <section class="kpis" id="kpis" aria-label="Indicadores"></section>
+<div class="sec"><h2>Produtos</h2><p>Quantos posts falaram de cada produto no período, em todos os formatos, quando foi o último e o que já está agendado.</p><span class="sp"></span>
+<div class="bar" style="padding:0;position:static;border:0;background:none"><select id="r-pord" aria-label="Ordenar produtos"><option value="menos">Menos divulgados primeiro</option><option value="mais">Mais divulgados primeiro</option><option value="antigo">Último post mais antigo primeiro</option></select></div></div>
+<div class="pkey">Cada quadrinho é um dia do período:<span><i></i>sem post</span><span><i class="c1"></i>1 post</span><span><i class="c2"></i>2 posts</span><span><i class="c3"></i>3 ou mais</span></div>
+<div class="ptab" id="r-prods"></div>
+<p class="meta" id="r-semprod" style="margin:10px 0 0"></p>
+<details class="tbl" id="r-nunca"></details>
 <div class="sec"><h2>Evolução por dia</h2><p>Uma linha por perfil. Passe o mouse ou toque no gráfico para ver os valores.</p></div>
 <div class="grid2" id="charts"></div>
 <details class="tbl"><summary>Ver os números por dia em tabela</summary><div class="tbl-wrap" id="r-dias"></div></details>
@@ -341,7 +377,7 @@ details.tbl summary{cursor:pointer;color:var(--mut);font-size:14px;font-weight:7
 <div class="tops" id="r-tops"></div>
 <div class="sec"><h2>Todas as postagens do período</h2></div>
 <div class="tbl-wrap" id="r-posts"></div>
-<p class="foot">Fonte: dados oficiais do Instagram e do Facebook, lidos pelo Windsor.ai. Alcance é a soma do alcance de cada dia no Instagram (a mesma pessoa pode ser contada em dias diferentes); o Facebook informa impressões, que entram em visualizações. Seguidores novos por dia só existem para os últimos 30 dias no Instagram. Stories entram no relatório a partir de 15/12/2026, quando o portal passou a guardá-los.</p>
+<p class="foot">Fonte: dados oficiais do Instagram e do Facebook, lidos pelo Windsor.ai. Alcance é a soma do alcance de cada dia no Instagram (a mesma pessoa pode ser contada em dias diferentes); o Facebook informa impressões, que entram em visualizações. Seguidores novos por dia só existem para os últimos 30 dias no Instagram. Stories entram no relatório a partir de 15/12/2026, quando o portal passou a guardá-los. O produto de cada post é identificado pelo nome ou apelido do produto no texto da publicação (catálogo da planilha da Nossa Loja); um post pode contar para mais de um produto.</p>
 </div>
 </div>
 
@@ -395,9 +431,13 @@ const SIS = {
 };
 const sicon = s => `<svg class="si ${SC[s] || 's-sch'}" viewBox="0 0 16 16" role="img" aria-label="${esc(s)}"><title>${esc(s)}</title>${SIS[SC[s]] || SIS['s-sch']}</svg>`;
 const icon = f => ICS[grp(f)] || '';
-const nomeDe = r => r.produto || (/^Story com link/.test(r.titulo || '') ? 'Story com link' : r.titulo) || 'Sem título';
+const CAT = D.produtos || [];
+const CURTO = Object.fromEntries(CAT.map(c => [c.nome, c.curto || c.nome]));
+const curto = n => CURTO[n] || n;
+const prodsDe = p => p.produtos || (p.produto ? [p.produto] : []);
+const nomeDe = r => (r.produto && curto(r.produto)) || (/^Story com link/.test(r.titulo || '') ? 'Story com link' : r.titulo) || 'Sem título';
 const store = { get(k) { try { return JSON.parse(localStorage.getItem(k) || '{}'); } catch (e) { return {}; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
-const markSel = () => { for (const s of document.querySelectorAll('.filters select')) s.classList.toggle('on', s.value !== '' && !/^r-per$|^r-ord$/.test(s.id)); };
+const markSel = () => { for (const s of document.querySelectorAll('.filters select')) s.classList.toggle('on', s.value !== '' && !/^r-per$|^r-ord$|^r-pord$/.test(s.id)); };
 
 /* ---------- Calendário ---------- */
 let st = { v: narrow.matches ? 'sem' : 'mes', d: new Date(), perfil: '', rede: '', status: '', fmt: '' };
@@ -502,7 +542,7 @@ function open(id) {
   const r = rows.find(x => x.id === id); if (!r) return;
   const saiu = r.status === 'Realizado' || r.status === 'Fora do plano';
   openDlg({ titulo: nomeDe(r), status: r.status, thumb: r.thumb, cap: r.thumb_tipo === 'arte' ? 'Arte prevista (Google Drive)' : 'Imagem publicada',
-    kv: [['Conteúdo', r.titulo !== nomeDe(r) ? r.titulo : ''], ['Perfil', r.perfil], ['Rede', r.rede], ['Formato', grp(r.formato) + (grp(r.formato) !== r.formato ? ' (' + r.formato + ')' : '')], ['Previsto', r.previsto_em ? fmtData(r.data) + ' às ' + r.hora : '—'], ['Saiu', r.realizado_em ? fmtData(r.realizado_em.slice(0, 10)) + ' às ' + fmtHora(r.realizado_em) : '—'], ['Agendado por', r.origem]],
+    kv: [['Produto', prodsDe(r).join(', ')], ['Conteúdo', r.titulo !== nomeDe(r) ? r.titulo : ''], ['Perfil', r.perfil], ['Rede', r.rede], ['Formato', grp(r.formato) + (grp(r.formato) !== r.formato ? ' (' + r.formato + ')' : '')], ['Previsto', r.previsto_em ? fmtData(r.data) + ' às ' + r.hora : '—'], ['Saiu', r.realizado_em ? fmtData(r.realizado_em.slice(0, 10)) + ' às ' + fmtHora(r.realizado_em) : '—'], ['Agendado por', r.origem]],
     met: r.metricas, note: saiu ? (Object.keys(r.metricas || {}).length ? '' : 'Métricas ainda não disponíveis.') : 'As métricas aparecem depois que o post sair.', link: r.link, semLink: saiu });
 }
 function step(n) {
@@ -527,7 +567,7 @@ $('dlg').addEventListener('click', e => { if (e.target === $('dlg')) $('dlg').cl
 narrow.addEventListener('change', () => { if (!$('pg-cal').hidden) render(); });
 
 /* ---------- Relatórios ---------- */
-let rs = Object.assign({ perfil: '', rede: '', fmt: '', per: '30', ord: 'views' }, store.get('rel-post'));
+let rs = Object.assign({ perfil: '', rede: '', fmt: '', per: '30', ord: 'views', pord: 'menos' }, store.get('rel-post'));
 const PERFIS = ['Nossa Loja', 'Prosperar'];
 const fim = REL.dias.length ? REL.dias.reduce((a, d) => d.d > a ? d.d : a, '') : ymd(new Date());
 const addDays = (s, n) => { const d = parse(s); d.setDate(d.getDate() + n); return ymd(d); };
@@ -567,8 +607,46 @@ function lineChart(title, sub, days, series) {
   return el;
 }
 const hbars = (el, items) => { const max = Math.max(1, ...items.map(i => i[1])); el.innerHTML = items.length ? items.map(([n, v]) => `<span>${esc(n)}</span><i style="width:${100 * v / max}%"></i><b>${nf(v)}</b>`).join('') : '<span class="meta">Sem publicações no período.</span>'; };
+const diasEntre = (a, b) => Math.round((parse(b) - parse(a)) / 864e5);
+function produtos(posts, ok, okf, ini, fim, pIni, pFim) {
+  const hoje = ymd(new Date()), dias = range(ini, fim);
+  const hist = REL.posts.filter(p => ok(p) && okf(p));
+  const inicioHist = REL.posts.reduce((a, p) => p.data < a ? p.data : a, '9999');
+  const comparar = pIni >= inicioHist;
+  const agenda = rows.filter(r => (r.status === 'Agendado' || r.status === 'Aguardando') && r.data >= hoje && ok(r) && okf(r));
+  const M = {};
+  const get = n => M[n] ||= { nome: n, per: [], prev: 0, ult: '', prox: '', nprox: 0 };
+  for (const p of hist) for (const n of prodsDe(p)) { const o = get(n); if (p.data > o.ult && p.data <= hoje) o.ult = p.data; if (p.data >= pIni && p.data <= pFim) o.prev++; }
+  for (const p of posts) for (const n of prodsDe(p)) get(n).per.push(p);
+  for (const r of agenda) for (const n of prodsDe(r)) { const o = get(n); o.nprox++; if (!o.prox || r.data < o.prox) o.prox = r.data; }
+  const info = Object.fromEntries(CAT.map(c => [c.nome, c]));
+  const L = Object.values(M);
+  const ord = { mais: (a, b) => b.per.length - a.per.length || (b.ult > a.ult ? 1 : -1), antigo: (a, b) => (a.ult || '0') < (b.ult || '0') ? -1 : (a.ult || '0') > (b.ult || '0') ? 1 : a.per.length - b.per.length, menos: (a, b) => a.per.length - b.per.length || ((a.ult || '0') < (b.ult || '0') ? -1 : 1) }[rs.pord] || (() => 0);
+  L.sort(ord);
+  const tot = posts.length;
+  const fmtc = l => { const c = { Feed: 0, Reels: 0, Story: 0 }; for (const p of l) c[grp(p.formato)]++; return [['Feed', 'no feed'], ['Reels', 'reels'], ['Story', 'stories']].filter(([k]) => c[k]).map(([k, t]) => `${c[k]} ${k === 'Feed' ? 'no feed' : t}`).join(', ') || 'nenhum'; };
+  const ha = d => { const n = diasEntre(d, hoje); return n === 0 ? 'hoje' : n === 1 ? 'ontem' : `há ${n} dias`; };
+  const row = o => {
+    const c = info[o.nome] || {}, n = o.per.length, url = safeLink(c.url);
+    const cnt = {}; for (const p of o.per) cnt[p.data] = (cnt[p.data] || 0) + 1;
+    const comPost = Object.keys(cnt).length;
+    const df = comparar && (n || o.prev) ? n - o.prev : null;
+    const flag = !n && !o.nprox ? 'Sem posts no período e nada agendado' : !n ? 'Sem posts no período' : '';
+    const vis = o.per.reduce((a, p) => a + pv(p), 0);
+    return `<article class="prw"><div class="c-n"><h3>${esc(o.nome)}</h3>${url ? `<a class="lk" href="${esc(url)}" target="_blank" rel="noopener">Ver na NossaLoja.vc</a>` : '<small>sem página na NossaLoja.vc</small>'}${flag ? `<span class="flag">${flag}</span>` : ''}</div>
+<div class="c-p"><span class="lbl">Posts no período</span><span class="num-b">${n}</span>${df == null ? '' : ` <i class="${df > 0 ? 'up' : df < 0 ? 'dn' : ''}" title="em relação ao período anterior">${df > 0 ? '+' : ''}${df}</i>`}${n ? `<small>${esc(fmtc(o.per))}</small><small>${nf(vis)} visualizações</small>` : ''}</div>
+<div class="c-s"><div class="strip" role="img" aria-label="${comPost} de ${dias.length} dias do período com post">${dias.map(d => { const k = cnt[d] || 0; return `<i class="${k >= 3 ? 'c3' : k === 2 ? 'c2' : k === 1 ? 'c1' : ''}" title="${fmtData(d)}: ${k} ${k === 1 ? 'post' : 'posts'}"></i>`; }).join('')}</div><small>${comPost} de ${dias.length} dias com post${tot && n ? `, ${Math.round(100 * n / tot)}% dos posts do período` : ''}</small></div>
+<div class="c-u"><span class="lbl">Último post</span>${o.ult ? `${fmtData(o.ult)}<small>${ha(o.ult)}</small>` : '<span class="meta">nenhum registrado</span>'}</div>
+<div class="c-x"><span class="lbl">Próximo agendado</span>${o.prox ? `${fmtData(o.prox)}${o.nprox > 1 ? `<small>e mais ${o.nprox - 1}</small>` : ''}` : '<span class="meta">nada agendado</span>'}</div></article>`;
+  };
+  $('r-prods').innerHTML = L.length ? `<div class="pt-h"><span>Produto</span><span>Posts no período</span><span>Presença no período (${fmtData(ini)} a ${fmtData(fim)})</span><span>Último post</span><span>Próximo agendado</span></div>` + L.map(row).join('') : '<p class="empty" style="padding:16px">Nenhum produto identificado nos posts desse período.</p>';
+  const sem = posts.filter(p => !prodsDe(p).length).length;
+  $('r-semprod').textContent = sem ? `${sem} ${sem === 1 ? 'post do período não tem produto identificado' : 'posts do período não têm produto identificado'} (por exemplo, stories com link sem o produto anotado ou posts institucionais).` : '';
+  const nunca = CAT.filter(c => c.venda && !M[c.nome]);
+  $('r-nunca').innerHTML = nunca.length ? `<summary>Produtos à venda sem nenhum post registrado (${nunca.length})</summary><div class="semp">${nunca.map(c => safeLink(c.url) ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.nome)}</a>` : `<span>${esc(c.nome)}</span>`).join('')}</div>` : '';
+}
 function relRender() {
-  $('r-perfil').value = rs.perfil; $('r-rede').value = rs.rede; $('r-fmt').value = rs.fmt; $('r-per').value = rs.per; $('r-ord').value = rs.ord; store.set('rel-post', rs); markSel();
+  $('r-perfil').value = rs.perfil; $('r-rede').value = rs.rede; $('r-fmt').value = rs.fmt; $('r-per').value = rs.per; $('r-ord').value = rs.ord; $('r-pord').value = rs.pord; store.set('rel-post', rs); markSel();
   const n = Number(rs.per), ini = addDays(fim, -(n - 1)), pIni = addDays(ini, -n), pFim = addDays(ini, -1);
   $('r-when').textContent = `${fmtData(ini)} a ${fmtData(fim)}`;
   const ok = x => (!rs.perfil || (x.p || x.perfil) === rs.perfil) && (!rs.rede || (x.r || x.rede) === rs.rede);
@@ -589,6 +667,7 @@ function relRender() {
     k('Interações', nf(v('inter')), delta(v('inter'), vp('inter')), '', 'curtidas, comentários, compartilhamentos e salvamentos'),
     k('Interações por post', feed.length ? nf(feed.reduce((a, p) => a + inter(p), 0) / feed.length) : '—', '<i>média dos posts do feed</i>')
   ].join('');
+  produtos(posts, ok, okf, ini, fim, pIni, pFim);
   const days = range(ini > (dAll[0]?.d || ini) ? ini : (dAll[0]?.d || ini), fim);
   const perf = rs.perfil ? [rs.perfil] : PERFIS;
   const ser = key => perf.map(p => ({ n: p, c: `var(--${pfc(p)})`, v: days.map(d => { const l = cur.filter(x => x.d === d && x.p === p); return l.reduce((a, x) => a + (x[key] || 0), 0); }) }));
@@ -606,15 +685,15 @@ function relRender() {
   hbars($('r-fmtb'), cnt(p => grp(p.formato))); hbars($('r-pr'), cnt(p => p.perfil + ', ' + p.rede));
   const key = { views: pv, alc: pa, inter }[rs.ord] || (p => (p.met || {})[rs.ord] ?? (rs.ord === 'Curtidas' ? (p.met || {})['Reações'] : 0) ?? 0);
   const top = posts.filter(p => key(p) > 0).sort((a, b) => key(b) - key(a)).slice(0, 10);
-  $('r-tops').innerHTML = top.map((p, i) => `<article class="tp"><button class="im" data-post="${esc(p.id)}" aria-label="Ver detalhes"><span class="rk">${i + 1}</span>${img(p.thumb, p.titulo) || 'sem imagem'}</button><div class="bd"><div class="mrow">${tag(p.perfil)}<span>${esc(p.rede)}, ${esc(grp(p.formato))}</span><span>${fmtData(p.data)}</span></div><div class="ti">${p.produto ? `<b>${esc(p.produto)}</b>` : ''}${esc(p.titulo || 'Sem legenda')}</div><dl class="tm"><dt>Visualizações</dt><dd>${nf(pv(p))}</dd>${pa(p) ? `<dt>Alcance</dt><dd>${nf(pa(p))}</dd>` : ''}<dt>Interações</dt><dd>${nf(inter(p))}</dd></dl></div></article>`).join('') || '<p class="empty">Nenhum post com números nesse período.</p>';
-  $('r-posts').innerHTML = `<table class="stack"><thead><tr><th><span hidden>Imagem</span></th><th>Conteúdo</th><th>Data</th><th>Perfil</th><th>Rede e formato</th><th class="num">Visualizações</th><th class="num">Alcance</th><th class="num">Interações</th><th>Link</th></tr></thead><tbody>${posts.slice().sort((a, b) => a.quando < b.quando ? 1 : -1).map(p => { const l = safeLink(p.link); return `<tr data-post="${esc(p.id)}"><td class="im-c">${img(p.thumb)}</td><td class="big">${p.produto ? `${esc(p.produto)}<br><span class="meta" style="font-weight:400">${esc(p.titulo)}</span>` : esc(p.titulo || 'Sem legenda')}</td><td>${fmtData(p.data)} às ${esc(p.hora)}</td><td>${tag(p.perfil)} ${esc(p.perfil)}</td><td>${esc(p.rede)}, ${esc(grp(p.formato))}</td><td class="num">${nf(pv(p))}</td><td class="num">${pa(p) ? nf(pa(p)) : '—'}</td><td class="num">${nf(inter(p))}</td><td>${l ? `<a href="${esc(l)}" target="_blank" rel="noopener">Abrir</a>` : ''}</td></tr>`; }).join('') || '<tr><td colspan="9" class="empty">Nenhuma postagem nesse período.</td></tr>'}</tbody></table>`;
+  $('r-tops').innerHTML = top.map((p, i) => `<article class="tp"><button class="im" data-post="${esc(p.id)}" aria-label="Ver detalhes"><span class="rk">${i + 1}</span>${img(p.thumb, p.titulo) || 'sem imagem'}</button><div class="bd"><div class="mrow">${tag(p.perfil)}<span>${esc(p.rede)}, ${esc(grp(p.formato))}</span><span>${fmtData(p.data)}</span></div><div class="ti">${prodsDe(p).length ? `<b>${esc(prodsDe(p).map(curto).join(', '))}</b>` : ''}${esc(p.titulo || 'Sem legenda')}</div><dl class="tm"><dt>Visualizações</dt><dd>${nf(pv(p))}</dd>${pa(p) ? `<dt>Alcance</dt><dd>${nf(pa(p))}</dd>` : ''}<dt>Interações</dt><dd>${nf(inter(p))}</dd></dl></div></article>`).join('') || '<p class="empty">Nenhum post com números nesse período.</p>';
+  $('r-posts').innerHTML = `<table class="stack"><thead><tr><th><span hidden>Imagem</span></th><th>Conteúdo</th><th>Data</th><th>Perfil</th><th>Rede e formato</th><th class="num">Visualizações</th><th class="num">Alcance</th><th class="num">Interações</th><th>Link</th></tr></thead><tbody>${posts.slice().sort((a, b) => a.quando < b.quando ? 1 : -1).map(p => { const l = safeLink(p.link); return `<tr data-post="${esc(p.id)}"><td class="im-c">${img(p.thumb)}</td><td class="big">${prodsDe(p).length ? `${esc(prodsDe(p).map(curto).join(', '))}<br><span class="meta" style="font-weight:400">${esc(p.titulo)}</span>` : esc(p.titulo || 'Sem legenda')}</td><td>${fmtData(p.data)} às ${esc(p.hora)}</td><td>${tag(p.perfil)} ${esc(p.perfil)}</td><td>${esc(p.rede)}, ${esc(grp(p.formato))}</td><td class="num">${nf(pv(p))}</td><td class="num">${pa(p) ? nf(pa(p)) : '—'}</td><td class="num">${nf(inter(p))}</td><td>${l ? `<a href="${esc(l)}" target="_blank" rel="noopener">Abrir</a>` : ''}</td></tr>`; }).join('') || '<tr><td colspan="9" class="empty">Nenhuma postagem nesse período.</td></tr>'}</tbody></table>`;
 }
-for (const [id, k] of [['r-perfil','perfil'],['r-rede','rede'],['r-fmt','fmt'],['r-per','per'],['r-ord','ord']]) $(id).addEventListener('change', e => { rs[k] = e.target.value; relRender(); });
+for (const [id, k] of [['r-perfil','perfil'],['r-rede','rede'],['r-fmt','fmt'],['r-per','per'],['r-ord','ord'],['r-pord','pord']]) $(id).addEventListener('change', e => { rs[k] = e.target.value; relRender(); });
 $('pg-rel').addEventListener('click', e => {
   if (e.target.closest('a')) return;
   const c = e.target.closest('[data-post]'); if (!c) return;
   const p = REL.posts.find(x => x.id === c.dataset.post); if (!p) return;
-  openDlg({ titulo: p.produto || p.titulo || 'Sem legenda', thumb: p.thumb, cap: 'Imagem publicada', kv: [['Conteúdo', p.produto ? p.titulo : ''], ['Perfil', p.perfil], ['Rede', p.rede], ['Formato', grp(p.formato)], ['Publicado', fmtData(p.data) + ' às ' + p.hora]], met: p.met, link: p.link, semLink: !p.link });
+  openDlg({ titulo: (p.produto && curto(p.produto)) || p.titulo || 'Sem legenda', thumb: p.thumb, cap: 'Imagem publicada', kv: [['Produto', prodsDe(p).join(', ')], ['Conteúdo', p.produto ? p.titulo : ''], ['Perfil', p.perfil], ['Rede', p.rede], ['Formato', grp(p.formato)], ['Publicado', fmtData(p.data) + ' às ' + p.hora]], met: p.met, link: p.link, semLink: !p.link });
 });
 
 /* ---------- Legenda, seções e início ---------- */

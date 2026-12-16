@@ -51,25 +51,30 @@ def first_line(t):
             return l[:90]
     return ''
 
-# Produto divulgado (nome curto para o calendário), por palavras-chave no título e no texto
-PRODUTOS = [
-    ('Reis Magos', r'reis magos|estrela do oriente|\(reis0|reisreel'),
-    ('O Pastorinho', r'pastorinho|\(pas0'),
-    ('A Graça de Maria', r'gra[çc]a de maria|ave maria|onde come[çc]a uma ora[çc][ãa]o|\(gra0'),
-    ('Livros de Natal', r'\(natal0'),
-    ('Tire a Trave', r'tire a trave|cl[óo]vis|cavalieri|quem voc[êe] julgou'),
-    ('Mestre Bartolomeu', r'bartolomeu'),
-    ('Mestre Ramos', r'mestre ramos'),
-    ('O Canto do Sabiá', r'canto do sabi[áa]'),
-    ('Agenda Enverdecer', r'enverdecer'),
-    ('O Exemplo', r'o exemplo|segunda edi|patrick walsh|mestre gabriel|uni[ãa]o do vegetal|\budv\b|vegetal|\bcorte\b|\(ex0'),
-]
+# Produtos: catálogo da NossaLoja.vc (planilha Auditoria-Nossa-Loja, aba Catalogo) em tools/produtos.json.
+# Cada item: nome, curto (nome curto para o calendário), url, venda, alias (regex no texto sem acento).
+# Um post pode falar de mais de um produto; a ordem do catálogo define o principal.
+import unicodedata
+CATALOGO = load('produtos.json', [], base=os.path.dirname(os.path.abspath(__file__))) or []
+def norm(t):
+    t = unicodedata.normalize('NFKD', (t or '').lower()).encode('ascii', 'ignore').decode()
+    return re.sub(r'[^a-z0-9()]+', ' ', t).strip()
+REGRAS = []
+for c in CATALOGO:
+    alvos = [c['alias']] if c.get('alias') else []
+    t = norm(c['nome'])
+    if len(t) >= 10:
+        alvos.append(r'\b' + re.escape(t) + r'\b')
+    if alvos:
+        REGRAS.append((c['nome'], re.compile('|'.join(alvos))))
+RENOMEIA = {'Reis Magos': 'Os três Reis Magos', 'Tire a Trave': 'Tire a Trave do seu Olho', 'O Exemplo': 'O Exemplo na Vida de Quem Prega',
+            'O Canto do Sabiá': 'Canto do Sabiá - Biografia do Mestre Florêncio', 'Agenda Enverdecer': 'Agenda Enverdecer - 2023'}
+def produtos_de(*txt):
+    t = ' ' + norm(' '.join(x or '' for x in txt)) + ' '
+    return [nome for nome, rx in REGRAS if rx.search(t)][:3]
 def produto_de(*txt):
-    t = ' '.join(x or '' for x in txt).lower()
-    for nome, rx in PRODUTOS:
-        if re.search(rx, t):
-            return nome
-    return ''
+    l = produtos_de(*txt)
+    return l[0] if l else ''
 
 def num(v):
     try:
@@ -129,8 +134,9 @@ def add(perfil, rede, formato, quando, titulo, origem, texto='', produto=''):
     base = pid
     while any(p['id'] == pid for p in plan):
         pid = f"{base}-{n}"; n += 1
+    prods = [produto] if produto else produtos_de(titulo, texto)
     plan.append(dict(id=pid, perfil=perfil, rede=rede, formato=formato, kind=kind,
-                     quando=quando, titulo=titulo, origem=origem, produto=produto or produto_de(titulo, texto)))
+                     quando=quando, titulo=titulo, origem=origem, produto=prods[0] if prods else '', produtos=prods))
 
 PERF = {'Nossa Loja': 'Nossa Loja', 'Prosperar': 'Prosperar'}
 
@@ -152,7 +158,7 @@ for m in re.finditer(r'^\| (\d\d)/(\d\d) \| (\d\d):(\d\d) \| ([^|]+?) \| ([^|]+?
     elif item.startswith(('v', 'i')) and formato == 'Story':
         nome = f'Story "Tire a Trave": {nome}'
     for r in redes:
-        item_txt = 'tire a trave' if re.match(r'(v|i)\d|trailer$', item) else 'o exemplo' if item == 'extrailer' else f'({item})'
+        item_txt = 'tire a trave' if re.match(r'(v|i)\d|trailer$', item) else 'o exemplo na vida' if item == 'extrailer' else f'({item})'
         add(PERF.get(perfil.strip(), perfil.strip()), r, formato, q, nome, 'Agenda automática', item_txt)
 
 # 2. Agenda automática: cortes de "O Exemplo"
@@ -201,15 +207,28 @@ ant_rel = (ant.get('rel') or {}) if isinstance(ant, dict) else {}
 cut = now - timedelta(hours=1)
 if os.environ.get('MANTER_PLANO'):   # reconstrução sem as agendas: mantém todo o plano do histórico
     cut = FIM + timedelta(days=1)
+def prods_hist(r):
+    if r.get('produtos') is not None and 'produtos' in r:
+        return r['produtos']
+    l = produtos_de(r.get('titulo'))
+    old = r.get('produto') or ''
+    if not l and old and (old != 'O Exemplo' or r.get('origem') == 'Agenda automática'):
+        l = [RENOMEIA.get(old, old)]
+    return l
+fresh = {p['id']: p for p in plan}   # o que as fontes dizem hoje corrige título e produto de itens antigos
 keep = []
 for r in ant_rows:
     if r.get('status') == 'Fora do plano' or not r.get('previsto_em'):
         continue
     q = datetime.fromisoformat(r['previsto_em'])
+    if r['id'] in fresh:
+        r = dict(r, titulo=fresh[r['id']]['titulo'], produtos=fresh[r['id']]['produtos'])
     if q < cut:
         keep.append(dict(id=r['id'], perfil=r['perfil'], rede=r['rede'], formato=r['formato'],
                          kind='story' if r['formato'] == 'Story' else 'feed', quando=q,
-                         titulo=r['titulo'], origem=r['origem'], produto=r.get('produto') or produto_de(r['titulo'])))
+                         titulo=r['titulo'], origem=r['origem'], produtos=prods_hist(r)))
+for k in keep:
+    k['produto'] = k['produtos'][0] if k['produtos'] else ''
 if keep:
     ids = {k['id'] for k in keep}
     plan = keep + [p for p in plan if p['quando'] >= cut and p['id'] not in ids]
@@ -227,12 +246,15 @@ def post(rid, perfil, rede, formato, q, link, titulo, img, met, texto=''):
     rid = str(rid)
     m = {k: v for k, v in met.items() if v is not None}
     old = posts.get(rid, {})
+    prods = produtos_de(titulo, texto) if (texto or formato != 'Story') else (old.get('produtos') or [])
     posts[rid] = dict(id=rid, perfil=perfil, rede=rede, formato=formato, quando=q.isoformat(), data=q.strftime('%Y-%m-%d'),
                       hora=q.strftime('%H:%M'), titulo=titulo or '', link=link or '',
-                      produto=produto_de(titulo, texto) or old.get('produto', ''),
+                      produto=prods[0] if prods else '', produtos=prods,
                       thumb=thumb(rid, img) or old.get('thumb', ''), met=m)
 
 for p in ant_rel.get('posts', []):   # histórico primeiro; o que vier das fontes agora substitui
+    if 'produtos' not in p:   # histórico gravado antes do catálogo: refaz pelo título
+        p['produtos'] = prods_hist(p); p['produto'] = p['produtos'][0] if p['produtos'] else ''
     posts[p['id']] = p
 
 for r in (load('ig_media.json', []) or []):
@@ -305,7 +327,7 @@ for p in posts.values():
         m = p['met']
         done.append(dict(perfil=p['perfil'], rede=p['rede'], kind='story' if p['formato'] == 'Story' else 'feed', quando=q,
                          link=p['link'], titulo=p['titulo'], alcance=m.get('Alcance'), views=m.get('Visualizações', m.get('Impressões')),
-                         rid=p['id'], met=m, thumb=p.get('thumb', ''), formato=p['formato'], produto=p.get('produto', '')))
+                         rid=p['id'], met=m, thumb=p.get('thumb', ''), formato=p['formato'], produto=p.get('produto', ''), produtos=p.get('produtos') or []))
 seen = {d['rid'] for d in done}
 for r in ant_rows:   # realizados registrados antes do histórico de posts existir
     if r.get('realizado_id') and r['realizado_id'] not in seen and r.get('realizado_em'):
@@ -313,7 +335,7 @@ for r in ant_rows:   # realizados registrados antes do histórico de posts exist
                          quando=datetime.fromisoformat(r['realizado_em']), link=r.get('link', ''),
                          titulo=r.get('titulo_realizado', ''), alcance=r.get('alcance'), views=r.get('visualizacoes'),
                          rid=r['realizado_id'], met=r.get('metricas') or {}, thumb=r.get('thumb', ''), formato=r['formato'],
-                         produto=r.get('produto', '') if r.get('origem') == 'Fora do plano' else ''))
+                         produto='', produtos=[]))
         seen.add(r['realizado_id'])
 
 def arte(titulo):
@@ -339,7 +361,8 @@ for p in plan:
     else:
         st = 'Não saiu'
     rows.append(dict(id=p['id'], perfil=p['perfil'], rede=p['rede'], formato=p['formato'], titulo=p['titulo'],
-                     produto=p.get('produto') or (m.get('produto', '') if m else ''),
+                     produto=(p.get('produtos') or (m.get('produtos') if m else None) or [''])[0],
+                     produtos=p.get('produtos') or (m.get('produtos', []) if m else []),
                      origem=p['origem'], previsto_em=p['quando'].isoformat(), data=p['quando'].strftime('%Y-%m-%d'),
                      hora=p['quando'].strftime('%H:%M'), status=st,
                      realizado_em=m['quando'].isoformat() if m else '', realizado_id=m['rid'] if m else '',
@@ -350,7 +373,7 @@ for d in done:
     if d['rid'] in used:
         continue
     rows.append(dict(id='extra-' + d['rid'], perfil=d['perfil'], rede=d['rede'], formato=d.get('formato') or ('Story' if d['kind'] == 'story' else 'Reel/vídeo'),
-                     titulo=d['titulo'] or 'Sem título', produto=d.get('produto', ''), origem='Fora do plano', previsto_em='', data=d['quando'].strftime('%Y-%m-%d'),
+                     titulo=d['titulo'] or 'Sem título', produto=d.get('produto', ''), produtos=d.get('produtos') or [], origem='Fora do plano', previsto_em='', data=d['quando'].strftime('%Y-%m-%d'),
                      hora=d['quando'].strftime('%H:%M'), status='Fora do plano', realizado_em=d['quando'].isoformat(),
                      realizado_id=d['rid'], link=d['link'], titulo_realizado=d['titulo'],
                      alcance=d['alcance'], visualizacoes=d['views'], metricas=d['met'], thumb=d['thumb'], thumb_tipo='post'))
@@ -361,7 +384,9 @@ for p in posts.values():
     if p['id'] in nome:
         if p['formato'] == 'Story':
             p['titulo'] = nome[p['id']]['titulo']
-        p['produto'] = p.get('produto') or nome[p['id']].get('produto', '')
+        if not p.get('produtos'):
+            p['produtos'] = nome[p['id']].get('produtos') or []
+            p['produto'] = p['produtos'][0] if p['produtos'] else ''
 
 # ---------- Relatórios: números por dia e por conta ----------
 dias = {(d['d'], d['p'], d['r']): d for d in ant_rel.get('dias', [])}
@@ -391,7 +416,8 @@ rel = dict(dias=[dias[k] for k in sorted(dias)], contas=[contas[k] for k in sort
 meta = [{'label': 'Entradas', 'value': 'Agendas automáticas do Projeto, vidIQ, Facebook agendado, lista de stories do Business Suite, Windsor.ai (Instagram e Facebook), artes do Google Drive'},
         {'label': 'Atualizado em', 'value': now.isoformat()},
         {'label': 'Regra', 'value': 'Realizado = post do mesmo perfil, rede e tipo entre 30 min antes e 4 h depois do horário previsto.'}]
-out = {'rows': rows, 'rel': rel, 'meta': meta}
+catalogo = [dict(nome=c['nome'], curto=c.get('curto') or '', url=c.get('url') or '', venda=c.get('venda')) for c in CATALOGO]
+out = {'rows': rows, 'rel': rel, 'meta': meta, 'produtos': catalogo}
 json.dump(out, open(os.path.join(repo, 'dados.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 js = json.dumps(out, ensure_ascii=False).replace('</', '<\\/')
 t = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'template.html'), encoding='utf-8').read()

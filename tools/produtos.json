@@ -1,0 +1,1283 @@
+[
+ {
+  "nome": "Os três Reis Magos",
+  "curto": "Reis Magos",
+  "url": "https://nossaloja.vc/products/os-tres-reis-magos-1",
+  "venda": true,
+  "alias": "reis magos|estrela do oriente|\\(reis0|reisreel"
+ },
+ {
+  "nome": "O Pastorinho",
+  "curto": "O Pastorinho",
+  "url": "https://nossaloja.vc/products/o-pastorinho-1",
+  "venda": true,
+  "alias": "pastorinho|\\(pas0"
+ },
+ {
+  "nome": "A Graça de Maria",
+  "curto": "A Graça de Maria",
+  "url": "https://nossaloja.vc/products/a-graca-de-maria-1",
+  "venda": true,
+  "alias": "graca de maria|\\(gra0|quem ensinou voce a rezar|onde comeca uma oracao"
+ },
+ {
+  "nome": "Tire a Trave do seu Olho",
+  "curto": "Tire a Trave",
+  "url": "https://nossaloja.vc/products/tire-a-trave-do-seu-olho",
+  "venda": true,
+  "alias": "tire a trave|clovis|cavalieri|quem voce julgou"
+ },
+ {
+  "nome": "O Exemplo na Vida de Quem Prega",
+  "curto": "O Exemplo",
+  "url": "https://nossaloja.vc/products/o-exemplo-na-vida-de-quem-prega-1",
+  "venda": true,
+  "alias": "o exemplo na vida|segunda edicao|patrick walsh|\\(ex0|\\bcorte\\b"
+ },
+ {
+  "nome": "Mestre Gabriel O Mensageiro de Deus",
+  "curto": "Mensageiro de Deus",
+  "url": "https://nossaloja.vc/products/mestre-gabriel-o-mensageiro-de-deus-1",
+  "venda": true,
+  "alias": "mensageiro de deus|principal biografia"
+ },
+ {
+  "nome": "Mestre Cícero - Siga Sua Missão",
+  "curto": "Mestre Cícero",
+  "url": "https://nossaloja.vc/products/mestre-cicero-siga-sua-missao-1",
+  "venda": true,
+  "alias": "siga sua missao|mestre cicero|cicero alexandre"
+ },
+ {
+  "nome": "Mestre Adamir - Um Pacificador",
+  "curto": "Mestre Adamir",
+  "url": "https://nossaloja.vc/products/mestre-adamir-um-pacificador-1",
+  "venda": true,
+  "alias": "adamir"
+ },
+ {
+  "nome": "Canto do Sabiá - Biografia do Mestre Florêncio",
+  "curto": "Canto do Sabiá",
+  "url": "https://nossaloja.vc/products/canto-do-sabia-biografia-do-mestre-florencio",
+  "venda": true,
+  "alias": "canto do sabia|mestre florencio"
+ },
+ {
+  "nome": "Agenda Enverdecer - 2023",
+  "curto": "Agenda Enverdecer",
+  "url": "https://nossaloja.vc/products/agenda-enverdecer-2024",
+  "venda": true,
+  "alias": "enverdecer"
+ },
+ {
+  "nome": "Calendário - 60 anos UDV",
+  "curto": "Calendário 60 anos",
+  "url": "https://nossaloja.vc/products/calendario-60-anos-udv",
+  "venda": false,
+  "alias": "calendario.{0,40}60 anos|60 anos.{0,40}calendario"
+ },
+ {
+  "nome": "José o Menino de Coração de Maria",
+  "curto": "José, o Menino",
+  "url": "https://nossaloja.vc/products/jose-o-menino-de-coracao-de-maria-1",
+  "venda": true,
+  "alias": "menino de coracao de maria"
+ },
+ {
+  "nome": "Camiseta Vitória",
+  "curto": "Camiseta Vitória",
+  "url": "https://nossaloja.vc/products/camiseta-vitoria",
+  "venda": true,
+  "alias": "camiseta da vitoria|camiseta vitoria"
+ },
+ {
+  "nome": "Mestre Janico, um Bom Jardineiro",
+  "curto": "Mestre Janico",
+  "url": "https://nossaloja.vc/products/mestre-janico-um-bom-jardineiro-1",
+  "venda": true,
+  "alias": "mestre janico|bom jardineiro"
+ },
+ {
+  "nome": "Mestre Bartolomeu",
+  "curto": "Mestre Bartolomeu",
+  "url": "",
+  "venda": null,
+  "alias": "bartolomeu"
+ },
+ {
+  "nome": "Mestre Ramos",
+  "curto": "Mestre Ramos",
+  "url": "",
+  "venda": null,
+  "alias": "mestre ramos"
+ },
+ {
+  "nome": "Livros de Natal",
+  "curto": "Livros de Natal",
+  "url": "",
+  "venda": null,
+  "alias": "\\(natal0"
+ },
+ {
+  "nome": "Mapas Mentais para Negócios",
+  "curto": "Mapas Mentais para Negócios",
+  "url": "",
+  "venda": null,
+  "alias": "mapas mentais"
+ },
+ {
+  "nome": "Liderança: A Arte de Servir",
+  "curto": "Liderança",
+  "url": "",
+  "venda": null,
+  "alias": "a arte de servir"
+ },
+ {
+  "nome": "Camiseta Felicidade",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-felicidade",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Som da Natureza",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-som-da-natureza",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Contemplando os Encantos",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/contemplando-os-encantos",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Mestre Gabriel Coração de Maria e Sua Família de Origem",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/mestre-gabriel-coracao-de-maria-e-sua-familia-de-origem-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Haicai para Crianças",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/haicai-para-criancas-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Um Segredo para a Coruja",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/um-segredo-para-a-coruja",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Vestido Infantil Verde",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/vestido-infantil-verde-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Vestido Infantil Bege",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/vestido-infantil-bege-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Varadouro - A história de Maria, mulher seringueira",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/varadouro-a-historia-de-maria-mulher-seringueira-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "União do Vegetal - Hoasca, Fundamentos e Objetivos",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/uniao-do-vegetal-hoasca-fundamentos-e-objetivos-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Um Novo Olhar",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/um-novo-olhar-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Subindo a Escada- do Convento à Floresta",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/subindo-a-escada-do-convento-a-floresta-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Sombra Luz e Redenção",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/sombra-luz-e-redencao-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Sermão da Montanha",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/sermao-da-montanha-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Sementes Germinadas",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/sementes-germinadas-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Sapato \"Tarsila Que Faz\"",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/sapato-tarsila-que-faz",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Revista Institucional",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/revista-institucional-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Pôster Rei dos Encantos - Detalhe 2",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/poster-rei-dos-encantos-detalhe-4",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Pôster Rei dos Encantos - Detalhe 1",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/poster-rei-dos-encantos-detalhe-3",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Pôster Luz na Terra",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/poster-luz-na-terra-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Pôster Encantos da Natureza Divina",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/poster-encantos-da-natureza-divina-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Pôster Colheita",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/poster-colheita-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Porta retratos 20x20 Branco Detalhes",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/porta-retratos-20x20-branco-detalhes",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Porta retratos 20x20 Branco",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/porta-retratos-20x20-branco",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Porta Retrato Prata",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/porta-retrato-prata",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Porta Retrato Madeira",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/porta-retrato-madeira",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Porta Retrato Branco",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/porta-retrato-branco",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Porta Retrato Azul",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/porta-retrato-azul",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Porta Incenso Madeira",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/porta-incenso-madeira",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Poetas Reunidos",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/poetas-reunidos-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Pacote com 25 unid - Meu Livro de Orações",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/pacote-com-25-unid-meu-livro-de-oracoes-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Pacote com 10 unid - Meu Livro de Orações",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/pacote-com-10-unid-meu-livro-de-oracoes-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Os 8 Pilares da Prosperidade",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/os-8-pilares-da-prosperidade-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Óleo da Juventude",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/oleo-da-juventude",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "O Milagre das Plantas",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/o-milagre-das-plantas-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "O Indiozinho Tuturutu",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/o-indiozinho-tuturutu-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "O Homem Mais Rico da Babilônia",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/o-homem-mais-rico-da-babilonia-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "O Homem é o que pensa",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/o-homem-e-o-que-pensa-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "O Edificar da Paz",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/o-edificar-da-paz-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "O Caminho da Realização com a Agricultura Celeste",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/o-caminho-da-realizacao-com-a-agricultura-celeste-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Negócio Social",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/negocio-social-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Minas e o Rei Salomão",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/minas-e-o-rei-salomao",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Meu Livro de Orações - São Cosmo e São Damião",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/meu-livro-de-oracoes-sao-cosmo-e-sao-damiao-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Mestre Manoel Nogueira - Memórias de um Lutador",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/mestre-manoel-nogueira-memorias-de-um-lutador-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Mestre Herculano - O Amansador",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/mestre-herculano-o-amansador-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Mercadorias e Produtos Diversos para regularização de Malha Fiscal",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/mercadorias-e-produtos-diversos-para-regularizacao-de-malha-fiscal",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Mensagem de um Mestre",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/mensagem-de-um-mestre-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Memórias de um Discipulo do Mestre Gabriel",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/memorias-de-um-discipulo-do-mestre-gabriel-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Meias Brancas",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/meias-brancas",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Máquina de Cartão (Revenda)",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/maquina-de-cartao-revenda",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Madiha",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/madiha-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Livro das Orações",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/livro-das-oracoes-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Incenso SG",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/incenso-sg",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Incenso Patchouli",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/incenso-patchouli",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Incenso Lavanda",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/incenso-lavanda",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Incenso Breu Branco",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/incenso-breu-branco",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Incensário SG",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/incensario-sg",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Imã SG",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/ima-sg",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Ímã - Sagrada Família",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/ima-sagrada-familia-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Ímã - Rosa",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/ima-rosa-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Ímã - Globo",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/ima-globo-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Ímã - Centenário Verde",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/ima-centenario-verde-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Ímã - Centenário Azul",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/ima-centenario-azul-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Ímã - Centenário Amarelo",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/ima-centenario-amarelo-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Ímã - Casinha",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/ima-casinha-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Ímã - A corda - rosa",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/ima-a-corda-rosa",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Ímã - A corda - bege",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/ima-a-corda-bege",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Hoasca Remédio para o Espírito. Histórias de Mestre Zé Luiz",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/hoasca-remedio-para-o-espirito-historias-de-mestre-ze-luiz-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Hoasca - Ciência, Sociedade e Meio Ambiente",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/hoasca-ciencia-sociedade-e-meio-ambiente-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Hidratante Mulateiro - D'AMAZON",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/hidratante-mulateiro-damazon",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Haicai Brasil",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/haicai-brasil-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Polo Prosperar Bank",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-polo-prosperar-bank-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Polo Azul Prosperar",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-polo-azul-prosperar-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Polo Amarela Prosperar",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-polo-amarela-prosperar-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Paz no Mundo P",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-paz-no-mundo-p",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Passarinhos Padrão",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-passarinhos-padrao-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Passarinhos Baby Look",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-passarinhos-baby-look-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Orações Verde",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-oracoes-verde-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Orações Azul",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-oracoes-azul-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Nosso Mercado",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-nosso-mercado-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta NE Orgânico Infantil",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-ne-organico-infantil",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta NE Orgânico Adulto",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-ne-organico-adulto-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta NE Mulateiro",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-ne-mulateiro-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta NE Maçaranduba",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-ne-macaranduba-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta NE Imburana de Cheiro",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-ne-imburana-de-cheiro-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta NE Castanheira",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-ne-castanheira-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta NE Breuzinho",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-ne-breuzinho-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta NE Apuí",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-ne-apui-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Manga Longa Verde",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-manga-longa-verde-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Manga Longa Branca",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-manga-longa-branca-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Manga Longa Bege",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-manga-longa-bege-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Manga Curta Verde",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-manga-curta-verde-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Manga Curta Branca",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-manga-curta-branca-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Manga Curta Bege",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-manga-curta-bege-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Infantil Manga Curta Verde",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-infantil-manga-curta-verde-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Infantil Florestal",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-infantil-florestal-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Infantil Agulha de Marear",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-infantil-agulha-de-marear-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Igrejinha GG",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-igrejinha-gg",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Globo Branca",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-globo-branca",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Globo Bege",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-globo-bege-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Deus é a Luz do Meu Caminhão",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-deus-e-a-luz-do-meu-caminhao-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "GUIA DE ORIENTAÇÃO ESPIRITUAL DE CRIANÇAS E ADOLESCENTES",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/guia-de-orientacao-espiritual-de-criancas-e-adolescentes-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Gravura Seringal - Vila Placido",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/gravura-seringal-vila-placido-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Gravura Seringal - Sultão",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/gravura-seringal-sultao-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Gravura Seringal - Rio Abunã",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/gravura-seringal-rio-abuna-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Gravura Seringal - Recriação",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/gravura-seringal-recriacao",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Gravura Seringal - Onde Moram as Andorinhas",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/gravura-seringal-onde-moram-as-andorinhas-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Gravura Seringal - Madeira Mamore",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/gravura-seringal-madeira-mamore-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Gravura Seringal - Casa de Caboclo",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/gravura-seringal-casa-de-caboclo-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Gravura Seringal - 1º de Novembro",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/gravura-seringal-1%C2%BA-de-novembro",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Gravura Seringal - 1º de Abril",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/gravura-seringal-1%C2%BA-de-abril",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Família Rodas de Conversas",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/familia-rodas-de-conversas-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Eu vi a Lua",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/eu-vi-a-lua-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Estrela da Minha Vida",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/estrela-da-minha-vida-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Estrela adesiva",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/estrela-adesiva-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Ensaios e Digressões",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/ensaios-e-digressoes-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Encantos da Natureza",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/encantos-da-natureza-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "DMT - A Molécula do espírito",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/dmt-a-molecula-do-espirito-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Curando a Tireoide com Ayurveda",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/curando-a-tireoide-com-ayurveda-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Cores da Floresta - Verde",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/cores-da-floresta-verde-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Cores da Floresta - Seringal",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/cores-da-floresta-seringal-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Cores da Floresta - Rei",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/cores-da-floresta-rei-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Cores da Floresta - Reflexo",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/cores-da-floresta-reflexo-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Cores da Floresta - Rainha",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/cores-da-floresta-rainha-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Cores da Floresta - Luz",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/cores-da-floresta-luz-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Cores da Floresta - Igarapé",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/cores-da-floresta-igarape-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Cores da Floresta - Florando",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/cores-da-floresta-florando-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Cores da Floresta - Espelho",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/cores-da-floresta-espelho-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Cores da Floresta - Escada",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/cores-da-floresta-escada-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Cores da Floresta - Altura - RAG Fine Art",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/cores-da-floresta-altura-rag-fine-art-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Cordel do Mestre Gabriel",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/cordel-do-mestre-gabriel-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Conversas1@paisefilhos",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/conversas1-paisefilhos-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Casinha de Caboclo Branca",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-casinha-de-caboclo-branca-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Casinha de Caboclo Bege",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-casinha-de-caboclo-bege",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Canário Manga Longa Tradicional",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-canario-manga-longa-tradicional-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Canário Manga Longa Babylook",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-canario-manga-longa-babylook-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Canário Manga Curta Tradicional",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-canario-manga-curta-tradicional-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta Canário Manga Curta Babylook",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-canario-manga-curta-babylook-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta AJGC",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-ajgc-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta A Corda do Meu Coração Baby Look Azul Marinho",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-a-corda-do-meu-coracao-baby-look-azul-marinho",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Camiseta A Corda do Meu Coração Azul Marinho",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/camiseta-a-corda-do-meu-coracao-azul-marinho-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Calça Infantil Verde",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/calca-infantil-verde-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Calça Infantil Bege",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/calca-infantil-bege-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Calça Cargo Verde",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/calca-cargo-verde-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Calça Cargo Caqui",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/calca-cargo-caqui-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Calça Branca Masculina",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/calca-branca-masculina",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Calça Amarela Feminina",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/calca-amarela-feminina",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Boné Infanto Juvenil",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/bone-infanto-juvenil-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Boné",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/bone-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Bolsa Média 'Tarsila Que Fez'",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/bolsa-media-tarsila-que-fez",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Bolsa Grande 'Tarsila Que Fez'",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/bolsa-grande-tarsila-que-fez",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Blusa \"Tarsila Que Faz\"",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/blusa-tarsila-que-faz",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Avental",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/avental-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Atlântida O Continente da Luz",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/atlantida-o-continente-da-luz-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Arquivos de Deus",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/arquivos-de-deus",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Amazônia - Natureza em Destaque - Jair Gabriel",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/amazonia-natureza-em-destaque-jair-gabriel-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Álbum de Família - Centenário do Mestre Gabriel",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/album-de-familia-centenario-do-mestre-gabriel-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Agenda 60 anos - Português",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/agenda-60-anos-portugues-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Agenda 60 anos - Inglês",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/agenda-60-anos-ingles-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "Agenda 2015",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/agenda-2016",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "A Saga dos Soldados da Borracha",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/a-saga-dos-soldados-da-borracha",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "Advento Nos Lares",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/advento-nos-lares-1",
+  "venda": false,
+  "alias": ""
+ },
+ {
+  "nome": "A Espiritualidade de Machado de Assis",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/a-espiritualidade-de-machado-de-assis-1",
+  "venda": true,
+  "alias": ""
+ },
+ {
+  "nome": "À Espera de uma Luz",
+  "curto": "",
+  "url": "https://nossaloja.vc/products/a-espera-de-uma-luz-1",
+  "venda": false,
+  "alias": ""
+ }
+]
