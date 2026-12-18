@@ -577,6 +577,60 @@ a.pnm:hover{text-decoration:underline}
 /* o painel do último menu abre para a esquerda, para não sair da tela */
 @media(min-width:701px){.filters>.ms:last-child .ms-p,#mc-status .ms-p{left:auto;right:0}}
 #pg-cal>.wrap>.bar:first-child{padding-top:20px}
+/* ===== Produtos: linhas em cartões, ícones de formato e rede, participação e detalhe ===== */
+.ptab{background:none;box-shadow:none;border-radius:0;overflow:visible;display:grid;gap:10px}
+.pt-h,.prw{grid-template-columns:minmax(0,2.4fr) minmax(0,1.8fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1.3fr)}
+.pt-h{background:none;padding:0 40px 2px 18px;align-items:end}
+.prw{position:relative;background:var(--sf);border:0;border-radius:var(--r);box-shadow:var(--sh);padding:16px 40px 16px 18px;cursor:pointer;transition:box-shadow .15s}
+.prw:hover{box-shadow:0 0 0 1px var(--line),var(--sh)}
+.prw.open{box-shadow:0 0 0 2px var(--ink),var(--sh)}
+.prw.atn{box-shadow:inset 4px 0 0 var(--bad),var(--sh)}
+.prw.atn.open{box-shadow:inset 4px 0 0 var(--bad),0 0 0 2px var(--ink),var(--sh)}
+.chev{position:absolute;right:14px;top:18px;font-size:10px;color:var(--mut)}
+.pico{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:6px}
+.pc{display:inline-flex;align-items:center;gap:4px;background:var(--soft);border-radius:999px;padding:2px 8px 2px 6px;font-size:12.5px}
+.pc b{font-weight:800}
+.pc .fi,.pc .ni{width:14px;height:14px;flex:none}
+.pico .sep{width:1px;height:16px;background:var(--line);margin:0 2px}
+.ni{display:block}.ni.ig{color:var(--ig)}.ni.fb{color:var(--fb)}
+.c-pt .pct{display:block;font:900 24px/1.1 var(--sans);letter-spacing:-.02em}
+.pbar{display:block;height:8px;border-radius:999px;background:var(--soft);overflow:hidden;margin:6px 0 4px}
+.pbar i{display:block;height:100%;background:var(--q3);border-radius:999px;min-width:2px}
+.c-pt small{display:block;font-size:12.5px;color:var(--mut)}
+/* Detalhe do produto */
+.pdet{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:16px;margin-top:14px;padding-top:16px;border-top:1px solid var(--line);cursor:default}
+.pdet h4{margin:0 0 2px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.pd-m dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 0}
+.pd-m dl div{background:var(--soft);border-radius:10px;padding:10px 12px}
+.pd-m dt{font-size:12px;color:var(--mut);line-height:1.3}
+.pd-m dd{margin:4px 0 0;font:800 20px/1.1 var(--sans)}
+.pd-p ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.pp{width:100%;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--sf);border-radius:12px;padding:6px 12px 6px 6px;cursor:pointer;font:inherit;color:inherit}
+.pp:hover{border-color:var(--ink)}
+.pp-im{width:44px;height:56px;border-radius:8px;background:var(--soft);overflow:hidden;display:grid;place-items:center}
+.pp-im img{width:100%;height:100%;object-fit:cover}
+.pp-im .fi{width:20px;height:20px}
+.pp-t{display:grid;gap:2px;min-width:0}
+.pp-t b{font-size:13.5px}
+.pp-m{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--mut)}
+.pp-m .fi,.pp-m .ni{width:14px;height:14px}
+.pp-t small{font-size:12.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pp-v{text-align:right}.pp-v b{display:block;font:800 16px/1.1 var(--sans)}.pp-v small{font-size:11.5px;color:var(--mut)}
+.pd-all{margin-top:10px;cursor:pointer}
+@media(max-width:900px){.pdet{grid-template-columns:1fr}}
+@media(max-width:800px){
+  .prw{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;padding:14px 34px 14px 14px}
+  .prw .c-n{grid-column:1/-1}
+  .prw .c-p,.prw .c-pt{order:2}.prw .c-u,.prw .c-x{order:3}.prw .pdet{order:9}
+  .pd-m dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+.dp{min-width:260px;padding:6px 10px 10px}
+.dp .dl{display:grid;gap:4px;padding:6px 4px;font-size:13px;font-weight:700;color:var(--mut);cursor:default;min-height:0}
+.dp .dl:hover{background:none}
+.dp input[type=date]{width:100%;min-height:40px;border:1px solid var(--line);border-radius:10px;padding:0 10px;font:600 14px var(--sans);color:var(--ink);background:var(--sf)}
+.dp .meta{font-size:12.5px;margin:6px 4px 0;line-height:1.4}
+.ms-p label .ni{width:15px;height:15px;flex:none}
 </style>
 </head>
 <body>
@@ -597,7 +651,7 @@ a.pnm:hover{text-decoration:underline}
 <div class="nav"><button id="prev" class="ar" aria-label="Anterior">‹</button><span class="when" id="when"></span><button id="next" class="ar" aria-label="Próximo">›</button><button id="hoje">Hoje</button></div>
 <span class="sp"></span>
 <div class="filters">
-<div class="ms" id="mc-perfil"></div><div class="ms" id="mc-rede"></div><div class="ms" id="mc-fmt"></div><div class="ms" id="mc-status"></div>
+<div class="ms" id="mc-datas"></div><div class="ms" id="mc-prod"></div><div class="ms" id="mc-perfil"></div><div class="ms" id="mc-rede"></div><div class="ms" id="mc-fmt"></div><div class="ms" id="mc-status"></div>
 </div>
 </div>
 <main id="view" aria-live="polite"></main>
@@ -657,11 +711,10 @@ a.pnm:hover{text-decoration:underline}
 <div class="bar mini msort"><select id="r-pord" aria-label="Ordenar produtos"><option value="posts-asc">Menos posts primeiro</option><option value="posts-desc">Mais posts primeiro</option><option value="ult-asc">Último post mais antigo</option><option value="ult-desc">Último post mais recente</option><option value="prox-desc">Nada agendado primeiro</option><option value="nome-asc">Nome, de A a Z</option></select></div>
 <p>Quantos posts falaram de cada produto no período, em todos os formatos, quando foi o último e o que já está agendado. Toque nos números abaixo para filtrar e no título das colunas para ordenar.</p></div>
 <div class="psum" id="r-psum" aria-label="Resumo dos produtos"></div>
-<div class="pkey">Cada quadrinho é um dia do período:<span><i></i>sem post</span><span><i class="c1"></i>1 post</span><span><i class="c2"></i>2 posts</span><span><i class="c3"></i>3 ou mais</span></div>
 <div class="ptab" id="r-prods"></div>
 <p class="meta" id="r-semprod" style="margin:10px 0 0"></p>
 <details class="tbl" id="r-nunca"></details>
-<p class="foot">O produto de cada post é identificado pelo nome ou apelido do produto no texto da publicação (catálogo da planilha da Nossa Loja); um post pode contar para mais de um produto. As categorias são as do menu da NossaLoja.vc; os cursos e o documentário da Prosperar ficam em Infoprodutos.</p>
+<p class="foot">O produto de cada post é identificado pelo nome ou apelido do produto no texto da publicação (catálogo da planilha da Nossa Loja); um post pode contar para mais de um produto, por isso a soma das participações pode passar de 100%. Toque em um produto para ver as métricas somadas e as últimas postagens. As categorias são as do menu da NossaLoja.vc; os cursos e o documentário da Prosperar ficam em Infoprodutos.</p>
 </div>
 </div>
 
@@ -717,6 +770,10 @@ const SIS = {
   's-fora': '<circle cx="8" cy="8" r="7.2" fill="currentColor"/><path d="M8 4.6v6.8M4.6 8h6.8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>',
   's-sch': '<circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.6"/>'
 };
+const NET_IC = {
+  Instagram: '<svg class="ni ig" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="1.8" width="12.4" height="12.4" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8" r="2.9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="11.6" cy="4.4" r=".9" fill="currentColor"/></svg>',
+  Facebook: '<svg class="ni fb" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.8" fill="currentColor"/><path d="M8.9 14.6V9.3h1.7l.3-2H8.9V6.1c0-.6.2-1 1-1h1V3.4a12 12 0 0 0-1.5-.1c-1.5 0-2.5.9-2.5 2.6v1.4H5.3v2h1.6v5.3z" fill="var(--sf)"/></svg>'
+};
 const sicon = s => `<svg class="si ${SC[s] || 's-sch'}" viewBox="0 0 16 16" role="img" aria-label="${esc(s)}"><title>${esc(s)}</title>${SIS[SC[s]] || SIS['s-sch']}</svg>`;
 const icon = f => ICS[grp(f)] || '';
 const CAT = D.produtos || [];
@@ -738,11 +795,13 @@ const store = { get(k) { try { return JSON.parse(localStorage.getItem(k) || '{}'
 const markSel = () => { for (const s of document.querySelectorAll('.filters select')) s.classList.toggle('on', s.value !== '' && !/^r-per$|^r-cmp$|^r-ord$|^r-pord$/.test(s.id)); };
 
 /* ---------- Calendário ---------- */
-let st = { v: narrow.matches ? 'sem' : 'mes', d: new Date(), perfil: [], rede: [], status: [], fmt: [] };
-{ const s = store.get('portal-cal'); const arr = x => Array.isArray(x) ? x : x ? [x] : []; Object.assign(st, { v: s.v || st.v, perfil: arr(s.perfil), rede: arr(s.rede), status: arr(s.status), fmt: arr(s.fmt) }); }
+let st = { v: narrow.matches ? 'sem' : 'mes', d: new Date(), perfil: [], rede: [], status: [], fmt: [], prod: [], ini: '', fim: '' };
+{ const s = store.get('portal-cal'); const arr = x => Array.isArray(x) ? x : x ? [x] : []; Object.assign(st, { v: s.v || st.v, perfil: arr(s.perfil), rede: arr(s.rede), status: arr(s.status), fmt: arr(s.fmt), prod: arr(s.prod), ini: s.ini || '', fim: s.fim || '' }); }
 const inA = (a, v) => !a.length || a.includes(v);
-const save = () => store.set('portal-cal', { v: st.v, perfil: st.perfil, rede: st.rede, status: st.status, fmt: st.fmt });
-const base = r => inA(st.perfil, r.perfil) && inA(st.rede, r.rede) && inA(st.fmt, grp(r.formato));
+const save = () => store.set('portal-cal', { v: st.v, perfil: st.perfil, rede: st.rede, status: st.status, fmt: st.fmt, prod: st.prod, ini: st.ini, fim: st.fim });
+const okProd = r => { if (!st.prod.length) return true; const l = prodsDe(r); return l.length ? l.some(n => st.prod.includes(n)) : st.prod.includes('Sem produto'); };
+const okData = r => (!st.ini || r.data >= st.ini) && (!st.fim || r.data <= st.fim);
+const base = r => inA(st.perfil, r.perfil) && inA(st.rede, r.rede) && inA(st.fmt, grp(r.formato)) && okProd(r) && okData(r);
 const filt = () => rows.filter(r => base(r) && inA(st.status, r.status));
 const PRIMEIRO = rows.reduce((a, r) => r.data < a ? r.data : a, '9999');
 const byDay = list => { const m = {}; for (const r of list) (m[r.data] ||= []).push(r); for (const k in m) m[k].sort((a, b) => a.hora < b.hora ? -1 : a.hora > b.hora ? 1 : a.perfil < b.perfil ? -1 : 1); return m; };
@@ -886,6 +945,7 @@ $('prev').addEventListener('click', () => step(-1)); $('next').addEventListener(
 $('hoje').addEventListener('click', () => { st.d = new Date(); render(); });
 /* Filtros do calendário: seleção múltipla, igual aos relatórios */
 const MC = {
+  prod: { all: 'Produtos', n: 'produtos', opts: [...uniq(rows.flatMap(r => prodsDe(r))).sort((a, b) => curto(a).localeCompare(curto(b), 'pt-BR')).map(v => ({ v, l: curto(v) })), { v: 'Sem produto', l: 'Sem produto identificado' }] },
   perfil: { all: 'Perfis', n: 'perfis', opts: ['Nossa Loja', 'Prosperar'] },
   rede: { all: 'Plataformas', n: 'plataformas', opts: ['Instagram', 'Facebook'] },
   fmt: { all: 'Formatos', n: 'formatos', opts: ['Feed', 'Reels', 'Story'] },
@@ -893,19 +953,36 @@ const MC = {
 };
 for (const [k, m] of Object.entries(MC)) {
   const el = $('mc-' + k);
-  el.innerHTML = `<button type="button" class="ms-b" aria-haspopup="true" aria-expanded="false"><span class="ms-t"></span></button><div class="ms-p" hidden role="group" aria-label="${esc(m.all)}"><button type="button" class="ms-clr">Mostrar todos</button>${m.opts.map(v => `<label><input type="checkbox" value="${esc(v)}">${k === 'status' ? sicon(v) : k === 'fmt' ? ICS[v] : ''}<span>${esc(v)}</span></label>`).join('')}</div>`;
+  el.innerHTML = `<button type="button" class="ms-b" aria-haspopup="true" aria-expanded="false"><span class="ms-t"></span></button><div class="ms-p" hidden role="group" aria-label="${esc(m.all)}"><button type="button" class="ms-clr">Mostrar todos</button>${m.opts.map(o => { const v = o.v ?? o, l = o.l ?? o; return `<label><input type="checkbox" value="${esc(v)}">${k === 'status' ? sicon(v) : k === 'fmt' ? ICS[v] : k === 'rede' ? NET_IC[v] : ''}<span>${esc(l)}</span></label>`; }).join('')}</div>`;
   const b = el.querySelector('.ms-b'), pn = el.querySelector('.ms-p');
   b.addEventListener('click', () => { const o = pn.hidden; for (const x of document.querySelectorAll('.ms')) if (x !== el) { x.querySelector('.ms-p').hidden = true; x.querySelector('.ms-b').setAttribute('aria-expanded', 'false'); } pn.hidden = !o; b.setAttribute('aria-expanded', o); });
   pn.addEventListener('change', () => { st[k] = [...pn.querySelectorAll('input:checked')].map(i => i.value); render(); });
   pn.querySelector('.ms-clr').addEventListener('click', () => { st[k] = []; render(); });
 }
+/* Período avulso: escolher as datas à mão */
+{
+  const el = $('mc-datas');
+  el.innerHTML = `<button type="button" class="ms-b" aria-haspopup="true" aria-expanded="false"><span class="ms-t">Datas</span></button><div class="ms-p dp" hidden role="group" aria-label="Escolher o período"><button type="button" class="ms-clr">Mostrar todas as datas</button><label class="dl">De<input type="date" id="c-de"></label><label class="dl">Até<input type="date" id="c-ate"></label><p class="meta">Mostra só as postagens entre essas datas, em qualquer visão.</p></div>`;
+  const b = el.querySelector('.ms-b'), pn = el.querySelector('.ms-p');
+  b.addEventListener('click', () => { const o = pn.hidden; for (const x of document.querySelectorAll('.ms')) if (x !== el) { x.querySelector('.ms-p').hidden = true; x.querySelector('.ms-b').setAttribute('aria-expanded', 'false'); } pn.hidden = !o; b.setAttribute('aria-expanded', o); });
+  const aplica = () => { let a = $('c-de').value, z = $('c-ate').value; if (a && z && a > z) [a, z] = [z, a]; st.ini = a; st.fim = z; if (a) st.d = parse(a); render(); };
+  $('c-de').addEventListener('change', aplica); $('c-ate').addEventListener('change', aplica);
+  pn.querySelector('.ms-clr').addEventListener('click', () => { st.ini = st.fim = ''; render(); });
+}
+function datasSync() {
+  $('c-de').value = st.ini; $('c-ate').value = st.fim;
+  $('mc-datas').querySelector('.ms-t').textContent = st.ini || st.fim ? `${st.ini ? fmtData(st.ini) : 'início'} a ${st.fim ? fmtData(st.fim) : 'fim'}` : 'Datas';
+  $('mc-datas').querySelector('.ms-b').classList.toggle('on', !!(st.ini || st.fim));
+}
 function mcSync() {
   for (const [k, m] of Object.entries(MC)) {
     const el = $('mc-' + k), sel = st[k];
     for (const c of el.querySelectorAll('input')) c.checked = sel.includes(c.value);
-    el.querySelector('.ms-t').textContent = !sel.length ? m.all : sel.length === 1 ? sel[0] : sel.length + ' ' + m.n;
+    const lab = v => { const o = m.opts.find(x => (x.v ?? x) === v); return o ? (o.l ?? o) : v; };
+    el.querySelector('.ms-t').textContent = !sel.length ? m.all : sel.length === 1 ? lab(sel[0]) : sel.length + ' ' + m.n;
     el.querySelector('.ms-b').classList.toggle('on', sel.length > 0);
   }
+  datasSync();
 }
 const goDay = k => { st.d = parse(k); st.v = 'dia'; render(); $('view').scrollIntoView({ block: 'start', behavior: 'smooth' }); };
 $('view').addEventListener('click', e => {
@@ -1041,7 +1118,8 @@ function lineChart(title, sub, days, series) {
 }
 const hbars = (el, items) => { const max = Math.max(1, ...items.map(i => i[1])); el.innerHTML = items.length ? items.map(([n, v]) => `<span>${esc(n)}</span><i style="width:${100 * v / max}%"></i><b>${nf(v)}</b>`).join('') : '<span class="meta">Sem publicações no período.</span>'; };
 
-let LAST = {}, tudo = false;   // o que está na tela, para exportar
+let LAST = {}, tudo = false;
+const PABERTOS = new Set();   // produtos abertos na tabela ('t:' + nome = lista completa de posts)   // o que está na tela, para exportar
 const okP = x => inS(rs.perfil, x.p || x.perfil) && inS(rs.rede, x.r || x.rede);
 const okF = p => inS(rs.fmt, grp(p.formato));
 
@@ -1106,8 +1184,8 @@ function produtos(P) {
   const comparar = P.cIni && P.cIni >= iniPosts;
   const agenda = rows.filter(r => (r.status === 'Agendado' || r.status === 'Aguardando') && r.data >= hoje && okP(r) && okF(r));
   const M = {};
-  const get = n => M[n] ||= { nome: n, per: [], prev: 0, ult: '', prox: '', nprox: 0 };
-  for (const p of hist) for (const n of prodsDe(p)) { if (!okC(n)) continue; const o = get(n); if (p.data > o.ult && p.data <= hoje) o.ult = p.data; if (P.cIni && p.data >= P.cIni && p.data <= P.cFim) o.prev++; }
+  const get = n => M[n] ||= { nome: n, per: [], all: [], prev: 0, ult: '', prox: '', nprox: 0 };
+  for (const p of hist) for (const n of prodsDe(p)) { if (!okC(n)) continue; const o = get(n); o.all.push(p); if (p.data > o.ult && p.data <= hoje) o.ult = p.data; if (P.cIni && p.data >= P.cIni && p.data <= P.cFim) o.prev++; }
   for (const p of posts) for (const n of prodsDe(p)) if (okC(n)) get(n).per.push(p);
   for (const r of agenda) for (const n of prodsDe(r)) { if (!okC(n)) continue; const o = get(n); o.nprox++; if (!o.prox || r.data < o.prox) o.prox = r.data; }
   const todos = Object.values(M);
@@ -1116,7 +1194,7 @@ function produtos(P) {
   const L = rs.sit.length ? todos.filter(o => rs.sit.some(s => SIT[s] && SIT[s](o))) : todos.slice();
   const [sk, sd] = rs.pord.split('-'), sg = sd === 'desc' ? -1 : 1;
   const cmpS = (a, b) => a < b ? -1 : a > b ? 1 : 0;
-  const KEY = { posts: o => o.per.length, ult: o => o.ult || '0000', prox: o => o.prox || '9999', nome: o => o.nome.toLocaleLowerCase('pt-BR') };
+  const KEY = { part: o => o.per.length, posts: o => o.per.length, ult: o => o.ult || '0000', prox: o => o.prox || '9999', nome: o => o.nome.toLocaleLowerCase('pt-BR') };
   L.sort((a, b) => sg * cmpS(KEY[sk](a), KEY[sk](b)) || cmpS(a.per.length, b.per.length) || cmpS(a.ult || '0', b.ult || '0') || a.nome.localeCompare(b.nome, 'pt-BR'));
   const tot = posts.filter(p => prodsDe(p).some(okC)).length;
   const cf = l => { const c = { Feed: 0, Reels: 0, Story: 0 }; for (const p of l) c[grp(p.formato)]++; return c; };
@@ -1127,23 +1205,33 @@ function produtos(P) {
   const IC_AT = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 15 14H1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 6.2v3.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="11.8" r=".9" fill="currentColor"/></svg>';
   const IC_PK = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7.5 10 4l6 3.5v6L10 17l-6-3.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M4 7.5 10 11l6-3.5M10 11v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>';
   const fotoDe = url => { const h = (url.split('/products/')[1] || '').split(/[?#]/)[0]; return /^[A-Za-z0-9_-]+$/.test(h) ? `thumbs/prod-${h}.jpg` : ''; };
+  const cnt = (l, f) => { const c = {}; for (const p of l) { const k = f(p); c[k] = (c[k] || 0) + 1; } return c; };
+  const pico = l => { const cf_ = cnt(l, p => grp(p.formato)), cr_ = cnt(l, p => p.rede); const ch = (ic, n, lab) => n ? `<span class="pc" title="${n} ${lab}">${ic}<b>${n}</b></span>` : ''; return `<div class="pico">${ch(ICS.Feed, cf_.Feed, 'no feed')}${ch(ICS.Reels, cf_.Reels, 'reels')}${ch(ICS.Story, cf_.Story, 'stories')}${(cf_.Feed || cf_.Reels || cf_.Story) ? '<i class="sep"></i>' : ''}${ch(NET_IC.Instagram, cr_.Instagram, 'no Instagram')}${ch(NET_IC.Facebook, cr_.Facebook, 'no Facebook')}</div>`; };
+  const soma = l => { const s = { views: 0, alc: 0, inter: 0, curt: 0, com: 0, comp: 0, salv: 0 }; for (const p of l) { const m = p.met || {}; s.views += pv(p); s.alc += pa(p); s.inter += inter(p); s.curt += (m['Curtidas'] || 0) + (m['Reações'] || 0); s.com += m['Comentários'] || 0; s.comp += m['Compartilhamentos'] || 0; s.salv += m['Salvamentos'] || 0; } return s; };
+  const detalhe = o => {
+    const s = soma(o.per), n = o.per.length, todos = PABERTOS.has('t:' + o.nome);
+    const ult = o.all.slice().sort((a, b) => a.quando < b.quando ? 1 : -1), vis = todos ? ult : ult.slice(0, 5);
+    const met = [['Posts no período', n], ['Visualizações', s.views], ['Alcance no Instagram', s.alc], ['Interações', s.inter], ['Curtidas e reações', s.curt], ['Comentários', s.com], ['Compartilhamentos', s.comp], ['Salvamentos', s.salv], ['Visualizações por post', n ? s.views / n : null]];
+    return `<div class="pdet"><section class="pd-m" aria-label="Métricas somadas"><h4>Métricas somadas no período</h4><p class="meta">${faixa(P.ini, P.fim)}, ${n} ${n === 1 ? 'post' : 'posts'}</p><dl>${met.map(([a, b]) => `<div><dt>${a}</dt><dd>${b == null ? '—' : nf(b)}</dd></div>`).join('')}</dl></section>
+<section class="pd-p" aria-label="Últimas postagens"><h4>Últimas postagens</h4>${ult.length ? `<ul>${vis.map(p => { const l = safeLink(p.link); return `<li><button type="button" class="pp" data-post="${esc(p.id)}"><span class="pp-im">${img(p.thumb) || ICS[grp(p.formato)]}</span><span class="pp-t"><b>${fmtData(p.data)}${ano(p.data) !== ano(hoje) ? '/' + ano(p.data) : ''} às ${esc(p.hora)}</b><span class="pp-m">${tag(p.perfil)}${NET_IC[p.rede] || ''}${ICS[grp(p.formato)]}<span>${esc(grp(p.formato))}</span></span><small>${esc(p.titulo || 'Sem legenda')}</small></span><span class="pp-v"><b>${nf(pv(p))}</b><small>visualizações</small></span></button></li>`; }).join('')}</ul>${ult.length > 5 ? `<button type="button" class="btn pd-all" data-all="${esc(o.nome)}">${todos ? 'Mostrar só as 5 últimas' : `Ver todas as ${ult.length} postagens`}</button>` : ''}` : '<p class="meta">Nenhuma postagem registrada deste produto.</p>'}</section></div>`;
+  };
   const row = o => {
     const c = INFO[o.nome] || {}, n = o.per.length, url = safeLink(c.url), foto = url ? fotoDe(url) : '';
-    const cnt = {}; for (const p of o.per) cnt[p.data] = (cnt[p.data] || 0) + 1;
-    o.comPost = Object.keys(cnt).length;
     const df = comparar && (n || o.prev) ? n - o.prev : null;
     o.vis = o.per.reduce((a, p) => a + pv(p), 0);
-    const atn = o.semPost && o.semAg;
+    o.comPost = new Set(o.per.map(p => p.data)).size;
+    const atn = o.semPost && o.semAg, aberto = PABERTOS.has(o.nome), pct = tot ? 100 * n / tot : 0;
     const badges = (o.semPost ? `<span class="bdg sp-b">${IC_SP}Sem posts no período</span>` : '') + (o.semAg ? `<span class="bdg na-b">${IC_NA}Nada agendado</span>` : '');
     const nome = url ? `<a class="pnm" href="${esc(url)}" target="_blank" rel="noopener" title="Abrir a página do produto">${esc(o.nome)}<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>` : `<span class="pnm">${esc(o.nome)}</span>`;
-    return `<article class="prw${atn ? ' atn' : ''}"><div class="c-n"><span class="pim">${foto ? `<img src="${foto}" alt="" loading="lazy" onerror="this.remove()">` : ''}${IC_PK}</span><div class="pnt">${nome}<small>${esc(catLab(o.nome))}${url ? '' : ' · sem página de venda'}</small>${badges ? `<div class="bdgs">${badges}</div>` : ''}</div></div>
-<div class="c-p"><span class="lbl">Posts</span><span class="num-b">${n}</span>${df == null ? '' : ` <i class="${df > 0 ? 'up' : df < 0 ? 'dn' : ''}" title="em relação a ${faixa(P.cIni, P.cFim)}">${df > 0 ? '+' : ''}${df}</i><small>antes: ${o.prev}</small>`}${n ? `<small>${esc(fmtc(o.per))}</small><small>${nf(o.vis)} visualizações</small>` : ''}</div>
-<div class="c-s"><div class="strip" role="img" aria-label="${o.comPost} de ${dias.length} dias do período com post">${dias.length <= 120 ? dias.map(d => { const k = cnt[d] || 0; return `<i class="${k >= 3 ? 'c3' : k === 2 ? 'c2' : k === 1 ? 'c1' : ''}" title="${fmtData(d)}: ${k} ${k === 1 ? 'post' : 'posts'}"></i>`; }).join('') : ''}</div><small>${o.comPost} de ${dias.length} dias com post${tot && n ? `, ${Math.round(100 * n / tot)}% dos posts do período` : ''}</small></div>
+    return `<article class="prw${atn ? ' atn' : ''}${aberto ? ' open' : ''}" data-prod="${esc(o.nome)}" tabindex="0" aria-expanded="${aberto}"><div class="c-n"><span class="pim">${foto ? `<img src="${foto}" alt="" loading="lazy" onerror="this.remove()">` : ''}${IC_PK}</span><div class="pnt">${nome}<small>${esc(catLab(o.nome))}${url ? '' : ' · sem página de venda'}</small>${badges ? `<div class="bdgs">${badges}</div>` : ''}</div></div>
+<div class="c-p"><span class="lbl">Posts no período</span><span class="num-b">${n}</span>${df == null ? '' : ` <i class="${df > 0 ? 'up' : df < 0 ? 'dn' : ''}" title="em relação a ${faixa(P.cIni, P.cFim)}">${df > 0 ? '+' : ''}${df}</i>`}${n ? pico(o.per) : ''}</div>
 <div class="c-u"><span class="lbl">Último post</span>${o.ult ? `${fmtData(o.ult)}<small>${ha(o.ult)}</small>` : '<span class="meta">nenhum registrado</span>'}</div>
-<div class="c-x"><span class="lbl">Próximo</span>${o.prox ? `${fmtData(o.prox)}${o.nprox > 1 ? `<small>e mais ${o.nprox - 1}</small>` : ''}` : `<span class="na-t">${IC_NA}nada agendado</span>`}</div></article>`;
+<div class="c-x"><span class="lbl">Próximo post</span>${o.prox ? `${fmtData(o.prox)}${o.nprox > 1 ? `<small>e mais ${o.nprox - 1}</small>` : ''}` : `<span class="na-t">${IC_NA}nada agendado</span>`}</div>
+<div class="c-pt"><span class="lbl">Participação</span><b class="pct">${pct ? (pct < 1 ? '<1' : Math.round(pct)) + '%' : '0%'}</b><span class="pbar" role="img" aria-label="${Math.round(pct)}% dos posts do período"><i style="width:${Math.min(100, pct)}%"></i></span><small>${n} de ${tot} posts</small></div>
+<span class="chev" aria-hidden="true">${aberto ? '▲' : '▼'}</span>${aberto ? detalhe(o) : ''}</article>`;
   };
   const th = (k, lab) => { const on = sk === k; return `<button type="button" class="srt${on ? ' on' : ''}" data-sort="${k}" aria-label="Ordenar por ${lab}${on ? (sd === 'asc' ? ', crescente' : ', decrescente') : ''}">${lab}<span aria-hidden="true">${on ? (sd === 'asc' ? '▲' : '▼') : '↕'}</span></button>`; };
-  $('r-prods').innerHTML = L.length ? `<div class="pt-h">${th('nome', 'Produto')}${th('posts', 'Posts no período' + (comparar ? ' (diferença)' : ''))}<span>Presença no período (${faixa(P.ini, P.fim)})</span>${th('ult', 'Último post')}${th('prox', 'Próximo agendado')}</div>` + L.map(row).join('') : '<p class="empty" style="padding:16px">Nenhum produto com esses filtros.</p>';
+  $('r-prods').innerHTML = L.length ? `<div class="pt-h">${th('nome', 'Produto')}${th('posts', 'Posts no período' + (comparar ? ' (diferença)' : ''))}${th('ult', 'Último post')}${th('prox', 'Próximo post')}${th('part', 'Participação')}</div>` + L.map(row).join('') : '<p class="empty" style="padding:16px">Nenhum produto com esses filtros.</p>';
   const sem = rs.cat.length || rs.sit.length ? 0 : posts.filter(p => !prodsDe(p).length).length;
   $('r-semprod').textContent = sem ? `${sem} ${sem === 1 ? 'post do período não tem produto identificado' : 'posts do período não têm produto identificado'} (por exemplo, stories com link sem o produto anotado ou posts institucionais).` : '';
   const nunca = CAT.filter(c => c.venda && !M[c.nome] && okC(c.nome));
@@ -1163,7 +1251,12 @@ function relRender() {
 $('r-more').addEventListener('click', () => { tudo = !tudo; relRender(); });
 $('r-ord').addEventListener('change', e => { rs.ord = e.target.value; relRender(); });
 $('r-pord').addEventListener('change', e => { rs.pord = e.target.value; relRender(); });
-$('r-prods').addEventListener('click', e => { const b = e.target.closest('[data-sort]'); if (!b) return; const k = b.dataset.sort, [ck, cd] = rs.pord.split('-'); rs.pord = k + '-' + (ck === k ? (cd === 'asc' ? 'desc' : 'asc') : (k === 'prox' ? 'desc' : 'asc')); relRender(); });
+$('r-prods').addEventListener('click', e => {
+  const al = e.target.closest('[data-all]'); if (al) { const k = 't:' + al.dataset.all; PABERTOS.has(k) ? PABERTOS.delete(k) : PABERTOS.add(k); relRender(); return; }
+  if (e.target.closest('a, .pdet, [data-sort]') === null) { const r = e.target.closest('[data-prod]'); if (r) { const n = r.dataset.prod; PABERTOS.has(n) ? PABERTOS.delete(n) : PABERTOS.add(n); relRender(); return; } }
+});
+$('r-prods').addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('[data-prod]')) { e.preventDefault(); e.target.click(); } });
+$('r-prods').addEventListener('click', e => { const b = e.target.closest('[data-sort]'); if (!b) return; const k = b.dataset.sort, [ck, cd] = rs.pord.split('-'); rs.pord = k + '-' + (ck === k ? (cd === 'asc' ? 'desc' : 'asc') : (k === 'prox' || k === 'part' ? 'desc' : 'asc')); relRender(); });
 $('r-psum').addEventListener('click', e => { const b = e.target.closest('[data-sit]'); if (!b) return; const s = b.dataset.sit; rs.sit = rs.sit.length === 1 && rs.sit[0] === s ? [] : [s]; relRender(); });
 for (const pg of ['pg-rel', 'pg-prod']) $(pg).addEventListener('click', e => {
   if (e.target.closest('a')) return;
