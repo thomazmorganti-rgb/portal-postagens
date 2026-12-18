@@ -708,7 +708,7 @@ a.pnm:hover{text-decoration:underline}
 <div id="pg-prod" hidden>
 <div class="wrap">
 <div class="sec"><h2>Produtos</h2><span class="sp"></span>
-<div class="bar mini msort"><select id="r-pord" aria-label="Ordenar produtos"><option value="posts-asc">Menos posts primeiro</option><option value="posts-desc">Mais posts primeiro</option><option value="ult-asc">Último post mais antigo</option><option value="ult-desc">Último post mais recente</option><option value="prox-desc">Nada agendado primeiro</option><option value="nome-asc">Nome, de A a Z</option></select></div>
+<div class="bar mini msort"><select id="r-pord" aria-label="Ordenar produtos"><option value="posts-asc">Menos posts primeiro</option><option value="posts-desc">Mais posts primeiro</option><option value="part-desc">Maior participação</option><option value="ult-asc">Último post mais antigo</option><option value="ult-desc">Último post mais recente</option><option value="prox-desc">Nada agendado primeiro</option><option value="nome-asc">Nome, de A a Z</option></select></div>
 <p>Quantos posts falaram de cada produto no período, em todos os formatos, quando foi o último e o que já está agendado. Toque nos números abaixo para filtrar e no título das colunas para ordenar.</p></div>
 <div class="psum" id="r-psum" aria-label="Resumo dos produtos"></div>
 <div class="ptab" id="r-prods"></div>
@@ -1019,7 +1019,7 @@ const DEF = { per: '30', ini: '', fim: '', cmp: 'prev', cIni: '', cFim: '', perf
 let rs = Object.assign({}, DEF, store.get('rel-v2'));
 for (const k of ['perfil', 'rede', 'fmt', 'cat', 'sit']) if (!Array.isArray(rs[k])) rs[k] = rs[k] ? [rs[k]] : [];
 rs.pord = ({ menos: 'posts-asc', mais: 'posts-desc', antigo: 'ult-asc' })[rs.pord] || rs.pord;
-if (!/^(posts|ult|prox|nome)-(asc|desc)$/.test(rs.pord)) rs.pord = 'posts-asc';
+if (!/^(posts|ult|prox|nome|part)-(asc|desc)$/.test(rs.pord)) rs.pord = 'posts-asc';
 const inS = (a, v) => !a.length || a.includes(v);
 const CATS = D.categorias || [];
 const INFO = Object.fromEntries(CAT.map(c => [c.nome, c]));
