@@ -576,6 +576,7 @@ a.pnm:hover{text-decoration:underline}
 @media(max-width:700px){.bar .filters .ms{flex:none}}
 /* o painel do último menu abre para a esquerda, para não sair da tela */
 @media(min-width:701px){.filters>.ms:last-child .ms-p,#mc-status .ms-p{left:auto;right:0}}
+#pg-cal>.wrap>.bar:first-child{padding-top:20px}
 </style>
 </head>
 <body>
@@ -589,13 +590,6 @@ a.pnm:hover{text-decoration:underline}
 
 <div id="pg-cal">
 <div class="wrap">
-<section class="sum" id="sum" aria-label="Resumo">
-<div class="k-real"><b id="k-real"></b><span>saíram de <i id="k-prev" style="font-style:normal"></i> previstos (<i id="k-taxa" style="font-style:normal"></i>)</span></div>
-<div class="k-nao"><b id="k-nao"></b><span>não saíram</span></div>
-<div class="k-fora"><b id="k-fora"></b><span>fora do plano</span></div>
-<div><b id="k-ag"></b><span>agendados</span></div>
-<div><b id="k-alc"></b><span>de alcance somado</span></div>
-</section>
 <div class="bar">
 <div class="seg" role="group" aria-label="Visão">
 <button data-v="mes">Mês</button><button data-v="sem">Semana</button><button data-v="dia">Dia</button><button data-v="lista">Lista</button>
@@ -753,6 +747,7 @@ const filt = () => rows.filter(r => base(r) && inA(st.status, r.status));
 const PRIMEIRO = rows.reduce((a, r) => r.data < a ? r.data : a, '9999');
 const byDay = list => { const m = {}; for (const r of list) (m[r.data] ||= []).push(r); for (const k in m) m[k].sort((a, b) => a.hora < b.hora ? -1 : a.hora > b.hora ? 1 : a.perfil < b.perfil ? -1 : 1); return m; };
 function summary() {
+  if (!$('sum')) return;
   const r = rows.filter(base);
   const c = s => r.filter(x => x.status === s).length;
   const prev = c('Realizado') + c('Não saiu');
