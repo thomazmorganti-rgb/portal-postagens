@@ -631,6 +631,10 @@ a.pnm:hover{text-decoration:underline}
 .dp input[type=date]{width:100%;min-height:40px;border:1px solid var(--line);border-radius:10px;padding:0 10px;font:600 14px var(--sans);color:var(--ink);background:var(--sf)}
 .dp .meta{font-size:12.5px;margin:6px 4px 0;line-height:1.4}
 .ms-p label .ni{width:15px;height:15px;flex:none}
+/* Limpar todos os filtros */
+.clr-f{display:inline-flex;align-items:center;gap:6px;border:0;background:none;min-height:40px;padding:0 8px;font:700 14px var(--sans);color:var(--ouro-ink);cursor:pointer;flex:none;border-radius:999px}
+.clr-f svg{width:14px;height:14px}
+.clr-f:hover{background:var(--soft)}
 </style>
 </head>
 <body>
@@ -651,7 +655,7 @@ a.pnm:hover{text-decoration:underline}
 <div class="nav"><button id="prev" class="ar" aria-label="Anterior">‹</button><span class="when" id="when"></span><button id="next" class="ar" aria-label="Próximo">›</button><button id="hoje">Hoje</button></div>
 <span class="sp"></span>
 <div class="filters">
-<div class="ms" id="mc-datas"></div><div class="ms" id="mc-prod"></div><div class="ms" id="mc-perfil"></div><div class="ms" id="mc-rede"></div><div class="ms" id="mc-fmt"></div><div class="ms" id="mc-status"></div>
+<div class="ms" id="mc-datas"></div><div class="ms" id="mc-prod"></div><div class="ms" id="mc-perfil"></div><div class="ms" id="mc-rede"></div><div class="ms" id="mc-fmt"></div><div class="ms" id="mc-status"></div><button type="button" class="clr-f" id="mc-clr" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Limpar filtros</button>
 </div>
 </div>
 <main id="view" aria-live="polite"></main>
@@ -678,7 +682,7 @@ a.pnm:hover{text-decoration:underline}
 <div class="exp"><button type="button" class="btn" id="x-pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0L4.8 6.8M8 10l3.2-3.2M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>PDF</button><button type="button" class="btn" id="x-xls"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0L4.8 6.8M8 10l3.2-3.2M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Excel</button><span class="meta" id="x-msg" role="status"></span></div>
 </div>
 <div class="trow filters" id="t-fil"><span class="tl">Filtrar</span>
-<div class="ms" id="ms-perfil"></div><div class="ms" id="ms-rede"></div><div class="ms" id="ms-fmt"></div><div class="ms" id="ms-cat"></div><div class="ms" id="ms-sit"></div>
+<div class="ms" id="ms-perfil"></div><div class="ms" id="ms-rede"></div><div class="ms" id="ms-fmt"></div><div class="ms" id="ms-cat"></div><div class="ms" id="ms-sit"></div><button type="button" class="clr-f" id="ms-clr-all" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Limpar filtros</button>
 </div>
 <p class="r-when" id="r-when"></p>
 </section>
@@ -983,7 +987,9 @@ function mcSync() {
     el.querySelector('.ms-b').classList.toggle('on', sel.length > 0);
   }
   datasSync();
+  $('mc-clr').hidden = !(st.ini || st.fim || Object.keys(MC).some(k => st[k].length));
 }
+$('mc-clr').addEventListener('click', () => { for (const k of Object.keys(MC)) st[k] = []; st.ini = st.fim = ''; render(); });
 const goDay = k => { st.d = parse(k); st.v = 'dia'; render(); $('view').scrollIntoView({ block: 'start', behavior: 'smooth' }); };
 $('view').addEventListener('click', e => {
   if (e.target.closest('a')) return;
@@ -1044,6 +1050,7 @@ function msSync() {
     el.querySelector('.ms-t').textContent = !sel.length ? m.all : sel.length === 1 ? sel[0].replace(/^.* › /, '') : sel.length + ' ' + m.n;
     el.querySelector('.ms-b').classList.toggle('on', sel.length > 0);
   }
+  $('ms-clr-all').hidden = !['perfil', 'rede', 'fmt', ...(pgAtual === 'prod' ? ['cat', 'sit'] : [])].some(k => rs[k].length);
 }
 const msClose = except => { for (const el of document.querySelectorAll('.ms')) if (el !== except) { el.querySelector('.ms-p').hidden = true; el.querySelector('.ms-b').setAttribute('aria-expanded', 'false'); } };
 for (const k of Object.keys(MS)) {
@@ -1053,6 +1060,7 @@ for (const k of Object.keys(MS)) {
   p.querySelector('.ms-clr').addEventListener('click', () => { rs[k] = []; relRender(); });
 }
 document.addEventListener('click', e => { if (!e.target.closest('.ms')) msClose(); });
+$('ms-clr-all').addEventListener('click', () => { for (const k of ['perfil', 'rede', 'fmt', 'cat', 'sit']) rs[k] = []; relRender(); });
 $('ftog').addEventListener('click', () => { const o = $('rbar').classList.toggle('open'); $('ftog').setAttribute('aria-expanded', o); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') msClose(); });
 
