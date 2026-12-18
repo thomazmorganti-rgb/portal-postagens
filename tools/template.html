@@ -497,7 +497,7 @@ a{color:var(--ouro-ink)}
 .rmeta .exp{flex:none}
 @media(max-width:700px){.rmeta .exp{width:auto}.rmeta .exp .btn{flex:none;min-height:36px;padding:0 12px}}
 /* mês: sem ícone de formato e sem IG+FB (a borda já mostra a rede), para o nome caber */
-.cal.month .chip>.fi,.cal.month .chip .vz{display:none}
+.cal.month .chip .vz{display:none}
 .cal.month .chip{padding:4px 6px 4px 7px}
 .tc{width:132px}
 .tc-t{flex-wrap:wrap;row-gap:2px}
@@ -566,6 +566,14 @@ a.pnm:hover{text-decoration:underline}
 .btn.drv svg{width:16px;height:16px}
 #d-link{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 
+/* Calendário: posts que já saíram em verde; filtros com ícones */
+.chip.ig.feito,.chip.fb.feito{background-color:var(--feito)}
+:root{--feito:light-dark(#E4F3E9,#15281D)}
+.chip.both.feito,.cal.week .chip.both.feito{background-color:var(--feito)}
+.chip.feito .n{color:light-dark(#14512F,#BFE6CC)}
+.ms-p label .si,.ms-p label .fi{width:15px;height:15px;flex:none}
+.cal.month .chip{gap:4px}
+@media(max-width:700px){.bar .filters .ms{flex:none}}
 </style>
 </head>
 <body>
@@ -593,10 +601,7 @@ a.pnm:hover{text-decoration:underline}
 <div class="nav"><button id="prev" class="ar" aria-label="Anterior">‹</button><span class="when" id="when"></span><button id="next" class="ar" aria-label="Próximo">›</button><button id="hoje">Hoje</button></div>
 <span class="sp"></span>
 <div class="filters">
-<select id="f-perfil" aria-label="Perfil"><option value="">Os dois perfis</option><option>Nossa Loja</option><option>Prosperar</option></select>
-<select id="f-rede" aria-label="Rede"><option value="">Instagram e Facebook</option><option>Instagram</option><option>Facebook</option></select>
-<select id="f-fmt" aria-label="Formato"><option value="">Todos os formatos</option><option>Feed</option><option>Reels</option><option>Story</option></select>
-<select id="f-status" aria-label="Status"><option value="">Todos os status</option><option>Realizado</option><option>Não saiu</option><option>Aguardando</option><option>Agendado</option><option>Fora do plano</option></select>
+<div class="ms" id="mc-perfil"></div><div class="ms" id="mc-rede"></div><div class="ms" id="mc-fmt"></div><div class="ms" id="mc-status"></div>
 </div>
 </div>
 <main id="view" aria-live="polite"></main>
@@ -737,11 +742,12 @@ const store = { get(k) { try { return JSON.parse(localStorage.getItem(k) || '{}'
 const markSel = () => { for (const s of document.querySelectorAll('.filters select')) s.classList.toggle('on', s.value !== '' && !/^r-per$|^r-cmp$|^r-ord$|^r-pord$/.test(s.id)); };
 
 /* ---------- Calendário ---------- */
-let st = { v: narrow.matches ? 'sem' : 'mes', d: new Date(), perfil: '', rede: '', status: '', fmt: '' };
-{ const s = store.get('portal-cal'); Object.assign(st, { v: s.v || st.v, perfil: s.perfil || '', rede: s.rede || '', status: s.status || '', fmt: s.fmt || '' }); }
+let st = { v: narrow.matches ? 'sem' : 'mes', d: new Date(), perfil: [], rede: [], status: [], fmt: [] };
+{ const s = store.get('portal-cal'); const arr = x => Array.isArray(x) ? x : x ? [x] : []; Object.assign(st, { v: s.v || st.v, perfil: arr(s.perfil), rede: arr(s.rede), status: arr(s.status), fmt: arr(s.fmt) }); }
+const inA = (a, v) => !a.length || a.includes(v);
 const save = () => store.set('portal-cal', { v: st.v, perfil: st.perfil, rede: st.rede, status: st.status, fmt: st.fmt });
-const base = r => (!st.perfil || r.perfil === st.perfil) && (!st.rede || r.rede === st.rede) && (!st.fmt || grp(r.formato) === st.fmt);
-const filt = () => rows.filter(r => base(r) && (!st.status || r.status === st.status));
+const base = r => inA(st.perfil, r.perfil) && inA(st.rede, r.rede) && inA(st.fmt, grp(r.formato));
+const filt = () => rows.filter(r => base(r) && inA(st.status, r.status));
 const PRIMEIRO = rows.reduce((a, r) => r.data < a ? r.data : a, '9999');
 const byDay = list => { const m = {}; for (const r of list) (m[r.data] ||= []).push(r); for (const k in m) m[k].sort((a, b) => a.hora < b.hora ? -1 : a.hora > b.hora ? 1 : a.perfil < b.perfil ? -1 : 1); return m; };
 function summary() {
@@ -781,9 +787,10 @@ const lugares = rs => `${rs.length} ${rs.length === 1 ? 'lugar' : 'lugares'}: ` 
 const gchip = rs => {
   if (rs.length === 1) return chip(rs[0]);
   const r = rs[0], s = stDe(rs), th = rs.find(x => x.thumb) || r, ok = rs.filter(x => x.status === 'Realizado' || x.status === 'Fora do plano').length;
-  return `<button class="chip ${netC(rs)}" data-g="${regG(rs)}" title="${esc(`${nomeDe(r)}\n${lugares(rs)}\n${ok} de ${rs.length} já saíram`)}" aria-label="${esc(`${r.hora}, ${nomeDe(r)}, ${grp(r.formato)}, ${lugares(rs)}, ${ok} de ${rs.length} já saíram`)}">${icon(r.formato)}<span class="t">${esc(r.hora)}</span>${tagsDe(rs)}<span class="n">${esc(nomeDe(r))}</span><span class="vz">${redeTxt(rs)}</span>${sicon(s)}${img(th.thumb, '', th.drive)}</button>`;
+  return `<button class="chip ${netC(rs)}${rs.every(x => SAIU(x.status)) ? ' feito' : ''}" data-g="${regG(rs)}" title="${esc(`${nomeDe(r)}\n${lugares(rs)}\n${ok} de ${rs.length} já saíram`)}" aria-label="${esc(`${r.hora}, ${nomeDe(r)}, ${grp(r.formato)}, ${lugares(rs)}, ${ok} de ${rs.length} já saíram`)}">${icon(r.formato)}<span class="t">${esc(r.hora)}</span>${tagsDe(rs)}<span class="n">${esc(nomeDe(r))}</span><span class="vz">${redeTxt(rs)}</span>${sicon(s)}${img(th.thumb, '', th.drive)}</button>`;
 };
-const chip = r => `<button class="chip ${net(r.rede)}" data-id="${esc(r.id)}" title="${esc(`${r.perfil}, ${r.rede}, ${grp(r.formato)}, ${r.status}\n${r.titulo}`)}" aria-label="${esc(`${r.hora}, ${r.perfil}, ${r.rede}, ${grp(r.formato)}, ${nomeDe(r)}, ${r.status}`)}">${icon(r.formato)}<span class="t">${esc(r.hora)}</span>${tag(r.perfil)}<span class="n">${esc(nomeDe(r))}</span>${sicon(r.status)}${img(r.thumb, '', r.drive)}</button>`;
+const SAIU = s => s === 'Realizado' || s === 'Fora do plano';
+const chip = r => `<button class="chip ${net(r.rede)}${SAIU(r.status) ? ' feito' : ''}" data-id="${esc(r.id)}" title="${esc(`${r.perfil}, ${r.rede}, ${grp(r.formato)}, ${r.status}\n${r.titulo}`)}" aria-label="${esc(`${r.hora}, ${r.perfil}, ${r.rede}, ${grp(r.formato)}, ${nomeDe(r)}, ${r.status}`)}">${icon(r.formato)}<span class="t">${esc(r.hora)}</span>${tag(r.perfil)}<span class="n">${esc(nomeDe(r))}</span>${sicon(r.status)}${img(r.thumb, '', r.drive)}</button>`;
 function mes() {
   const y = st.d.getFullYear(), m = st.d.getMonth();
   $('when').textContent = MES[m] + ' ' + y;
@@ -838,7 +845,7 @@ function lista() {
 }
 function render() {
   for (const b of document.querySelectorAll('.seg button')) b.setAttribute('aria-pressed', b.dataset.v === st.v);
-  $('f-perfil').value = st.perfil; $('f-rede').value = st.rede; $('f-status').value = st.status; $('f-fmt').value = st.fmt;
+  mcSync();
   for (const k in GR) delete GR[k];
   $('view').innerHTML = ({ mes, sem, dia, lista })[st.v]();
   summary(); tray(); markSel(); save();
@@ -880,7 +887,29 @@ function step(n) {
 for (const b of document.querySelectorAll('.seg button')) b.addEventListener('click', () => { st.v = b.dataset.v; render(); });
 $('prev').addEventListener('click', () => step(-1)); $('next').addEventListener('click', () => step(1));
 $('hoje').addEventListener('click', () => { st.d = new Date(); render(); });
-for (const [id, k] of [['f-perfil','perfil'],['f-rede','rede'],['f-status','status'],['f-fmt','fmt']]) $(id).addEventListener('change', e => { st[k] = e.target.value; render(); });
+/* Filtros do calendário: seleção múltipla, igual aos relatórios */
+const MC = {
+  perfil: { all: 'Os dois perfis', n: 'perfis', opts: ['Nossa Loja', 'Prosperar'] },
+  rede: { all: 'Instagram e Facebook', n: 'redes', opts: ['Instagram', 'Facebook'] },
+  fmt: { all: 'Todos os formatos', n: 'formatos', opts: ['Feed', 'Reels', 'Story'] },
+  status: { all: 'Todos os status', n: 'status', opts: ['Realizado', 'Não saiu', 'Aguardando', 'Agendado', 'Fora do plano'] }
+};
+for (const [k, m] of Object.entries(MC)) {
+  const el = $('mc-' + k);
+  el.innerHTML = `<button type="button" class="ms-b" aria-haspopup="true" aria-expanded="false"><span class="ms-t"></span></button><div class="ms-p" hidden role="group" aria-label="${esc(m.all)}"><button type="button" class="ms-clr">${esc(m.all)}</button>${m.opts.map(v => `<label><input type="checkbox" value="${esc(v)}">${k === 'status' ? sicon(v) : k === 'fmt' ? ICS[v] : ''}<span>${esc(v)}</span></label>`).join('')}</div>`;
+  const b = el.querySelector('.ms-b'), pn = el.querySelector('.ms-p');
+  b.addEventListener('click', () => { const o = pn.hidden; for (const x of document.querySelectorAll('.ms')) if (x !== el) { x.querySelector('.ms-p').hidden = true; x.querySelector('.ms-b').setAttribute('aria-expanded', 'false'); } pn.hidden = !o; b.setAttribute('aria-expanded', o); });
+  pn.addEventListener('change', () => { st[k] = [...pn.querySelectorAll('input:checked')].map(i => i.value); render(); });
+  pn.querySelector('.ms-clr').addEventListener('click', () => { st[k] = []; render(); });
+}
+function mcSync() {
+  for (const [k, m] of Object.entries(MC)) {
+    const el = $('mc-' + k), sel = st[k];
+    for (const c of el.querySelectorAll('input')) c.checked = sel.includes(c.value);
+    el.querySelector('.ms-t').textContent = !sel.length ? m.all : sel.length === 1 ? sel[0] : sel.length + ' ' + m.n;
+    el.querySelector('.ms-b').classList.toggle('on', sel.length > 0);
+  }
+}
 const goDay = k => { st.d = parse(k); st.v = 'dia'; render(); $('view').scrollIntoView({ block: 'start', behavior: 'smooth' }); };
 $('view').addEventListener('click', e => {
   if (e.target.closest('a')) return;
@@ -899,6 +928,7 @@ narrow.addEventListener('change', () => { if (!$('pg-cal').hidden) render(); });
 const PERFIS = ['Nossa Loja', 'Prosperar'];
 const fim = REL.dias.length ? REL.dias.reduce((a, d) => d.d > a ? d.d : a, '') : ymd(new Date());
 const iniDados = REL.dias.length ? REL.dias.reduce((a, d) => d.d < a ? d.d : a, fim) : fim;   // início dos números guardados (posts e dias vêm da mesma janela)
+const iniPosts = REL.posts.length ? REL.posts.reduce((a, p) => p.data < a ? p.data : a, '9999') : fim;   // início dos posts guardados (pode ser depois do início dos números por dia)
 const addDays = (s, n) => { const d = parse(s); d.setDate(d.getDate() + n); return ymd(d); };
 const range = (a, b) => { const o = []; for (let d = a; d <= b; d = addDays(d, 1)) o.push(d); return o; };
 const inter = p => { const m = p.met || {}; return m['Interações'] ?? ((m['Curtidas'] || 0) + (m['Reações'] || 0) + (m['Comentários'] || 0) + (m['Compartilhamentos'] || 0) + (m['Salvamentos'] || 0) + (m['Respostas'] || 0)); };
@@ -969,7 +999,7 @@ function barSync(P) {
   $('r-ini').value = P.ini; $('r-fim').value = P.fim; $('c-ini').value = P.cIni; $('c-fim').value = P.cFim;
   for (const id of ['r-ini', 'r-fim', 'c-ini', 'c-fim']) $(id).max = ymd(new Date());
   $('ms-cat').hidden = pgAtual !== 'prod'; $('ms-sit').hidden = pgAtual !== 'prod';
-  $('r-when').innerHTML = `Período: <b>${faixa(P.ini, P.fim)}</b> (${P.n} ${P.n === 1 ? 'dia' : 'dias'})` + (P.cIni ? ` · comparando com <b>${faixa(P.cIni, P.cFim)}</b>` : '') + (P.ini < iniDados ? ` · <span class="meta">os dados guardados começam em ${dBR(iniDados)}</span>` : '') + (P.cIni && P.cIni < iniDados && P.ini >= iniDados ? `<span class="meta cmp-note">Sem comparação neste período: os dados guardados começam em ${dBR(iniDados)}. Para comparar agora, escolha 7 ou 15 dias.</span>` : '');
+  $('r-when').innerHTML = `Período: <b>${faixa(P.ini, P.fim)}</b> (${P.n} ${P.n === 1 ? 'dia' : 'dias'})` + (P.cIni ? ` · comparando com <b>${faixa(P.cIni, P.cFim)}</b>` : '') + (P.ini < iniDados ? ` · <span class="meta">os números por dia começam em ${dBR(iniDados)}</span>` : '') + (P.ini < iniPosts && iniPosts < '9999' ? ` · <span class="meta">as postagens guardadas começam em ${dBR(iniPosts)}</span>` : '') + (P.cIni && P.cIni < iniDados && P.ini >= iniDados ? `<span class="meta cmp-note">Sem comparação neste período: os dados guardados começam em ${dBR(iniDados)}. Para comparar agora, escolha 7 ou 15 dias.</span>` : '');
   msSync();
   const nf_ = ['perfil', 'rede', 'fmt', ...(pgAtual === 'prod' ? ['cat', 'sit'] : [])].filter(k => rs[k].length).length;
   $('ftog').innerHTML = 'Filtros' + (nf_ ? ` <span class="n">${nf_}</span>` : '');
@@ -1024,7 +1054,7 @@ function redes(P) {
   const prevOk = P.cIni && cob(prev, P.cN) >= 0.9 * cob(cur, P.n);
   const posts = REL.posts.filter(p => okP(p) && okF(p) && p.data >= P.ini && p.data <= P.fim);
   const postsC = P.cIni ? REL.posts.filter(p => okP(p) && okF(p) && p.data >= P.cIni && p.data <= P.cFim) : [];
-  const postsCok = P.cIni && P.cIni >= iniDados;
+  const postsCok = P.cIni && P.cIni >= iniPosts;
   const seg = REL.contas.filter(okP).reduce((a, c) => a + (c.seguidores || 0), 0);
   const feed = posts.filter(p => p.formato !== 'Story'), nSt = posts.length - feed.length;
   const feedC = postsC.filter(p => p.formato !== 'Story');
@@ -1076,7 +1106,7 @@ function produtos(P) {
   const okC = n => !rs.cat.length || catsDe(n).some(c => rs.cat.includes(c));
   const hist = REL.posts.filter(p => okP(p) && okF(p));
   const posts = hist.filter(p => p.data >= P.ini && p.data <= P.fim);
-  const comparar = P.cIni && P.cIni >= iniDados;
+  const comparar = P.cIni && P.cIni >= iniPosts;
   const agenda = rows.filter(r => (r.status === 'Agendado' || r.status === 'Aguardando') && r.data >= hoje && okP(r) && okF(r));
   const M = {};
   const get = n => M[n] ||= { nome: n, per: [], prev: 0, ult: '', prox: '', nprox: 0 };
