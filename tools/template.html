@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Portal de postagens · Nossa Loja e Prosperar</title>
+<title>Portal de conteúdo · Prosperar</title>
 <meta name="claude:search" content="Portal de postagens da Prosperar e da Nossa Loja: calendário previsto e realizado das publicações no Instagram e no Facebook, com miniaturas das artes, relatórios das redes sociais e relatório de produtos. Cabeçalho branco com a logo amarela da Prosperar e faixa amarela, abas em pílula, fundo cinza-claro e cartões brancos, no padrão do guia da marca.">
 <meta name="description" content="Calendário e relatórios das postagens da Nossa Loja e da Prosperar no Instagram e no Facebook.">
 <meta name="robots" content="noindex">
@@ -327,7 +327,7 @@ details.tbl summary{cursor:pointer;color:var(--mut);font-size:14px;font-weight:7
   @page{size:A4;margin:12mm}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   body{background:#fff;font-size:12px}
-  .top,.rbar,#pg-cal,dialog,.tip,details.tbl:not(#r-nunca),.bar.mini,.help{display:none!important}
+  .top,.rbar,.tool,#pg-cal,dialog,.tip,details.tbl:not(#r-nunca),.bar.mini,.help{display:none!important}
   .wrap{max-width:none;padding:0}
   .print-h{display:block;margin:0 0 6px}
   .print-h h1{font-size:26px;color:#0B3B33}
@@ -506,16 +506,75 @@ a{color:var(--ouro-ink)}
 /* Lista longa de postagens: 20 primeiras e o botão para ver o resto */
 .more-b{margin:12px 0 0}
 
+/* ===== Ajustes de 17/12 (2): cabeçalho, filtros e produtos ===== */
+.brand-t b{font-size:14px;letter-spacing:.14em}
+/* Painel de período e filtros: duas linhas rotuladas */
+.tool{background:var(--sf);border-radius:var(--r);box-shadow:var(--sh);padding:14px 18px 12px;margin:18px 0 6px;display:grid;gap:10px;position:relative;z-index:15}
+.trow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tl{flex:none;width:78px;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.tool select{min-height:40px;border:1px solid var(--line);background:var(--sf);border-radius:999px;padding:0 30px 0 14px;cursor:pointer;font-size:14px;font-weight:600;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 15px) 50%,calc(100% - 10px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.tool .r-when{margin:0;padding-top:10px;border-top:1px solid var(--line)}
+.tool .exp .btn{min-height:36px;padding:0 12px}
+@media(max-width:700px){
+  .tool{padding:12px 14px}
+  .tl{display:none}
+  #g-per{flex:1;width:auto}#g-per select{width:100%}
+  .ftog{display:inline-flex}
+  .tool:not(.open) #g-cmp,.tool:not(.open) #t-fil{display:none}
+  .tool.open #g-cmp,.tool.open #t-fil>.ms,.tool.open #t-fil .ms-b{width:100%}
+  .tool #t-per .sp{display:none}
+  .tool .exp{width:100%;order:9}
+}
+/* Produtos: resumo que filtra */
+.psum{grid-template-columns:repeat(4,minmax(0,1fr))}
+.psum button{background:var(--sf);border:2px solid transparent;border-radius:var(--r);box-shadow:var(--sh);padding:14px 18px;text-align:left;cursor:pointer;color:var(--ink);font:inherit}
+.psum button:hover{border-color:var(--line)}
+.psum button.sel{border-color:var(--ink)}
+.psum b{display:flex;align-items:center;gap:8px}
+.psum b svg{width:22px;height:22px;flex:none}
+.psum .sp b{color:var(--bad)}.psum .na b{color:var(--warn)}
+.psum .at{background:light-dark(#FCEDEA,#2E1C19)}.psum .at b{color:var(--bad)}
+@media(max-width:900px){.psum{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.psum{gap:8px}.psum button{padding:12px 14px}.psum b{font-size:24px;margin-bottom:4px}.psum span{font-size:12.5px}}
+@media(max-width:700px){.tool .trow{order:0;width:auto;margin:0;padding:0;overflow:visible;flex-wrap:wrap}.brand-t b{font-size:12px;letter-spacing:.1em}}
+/* Linha do produto: foto, nome com link e selos de situação */
+.c-n{display:flex;gap:12px;align-items:flex-start}
+.pim{position:relative;flex:none;width:52px;height:52px;border-radius:10px;background:var(--soft);border:1px solid var(--line);overflow:hidden;display:grid;place-items:center;color:var(--mut)}
+.pim svg{width:22px;height:22px}
+.pim img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
+.pnt{min-width:0;display:grid;gap:2px}
+.pnm{font-size:15.5px;font-weight:700;line-height:1.25;color:var(--ink);text-decoration:none}
+a.pnm:hover{text-decoration:underline}
+.pnm svg{width:11px;height:11px;margin-left:4px;vertical-align:baseline;color:var(--mut)}
+.bdgs{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.bdg{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:2px 8px 2px 6px;font-size:11.5px;font-weight:700;line-height:1.4}
+.bdg svg{width:13px;height:13px;flex:none}
+.sp-b{color:var(--bad);background:light-dark(#FCEDEA,#33201D)}
+.na-b{color:var(--warn);background:light-dark(#FCF2DE,#33291A)}
+.na-t{display:inline-flex;align-items:center;gap:4px;color:var(--warn);font-weight:700;font-size:13px}
+.na-t svg{width:14px;height:14px}
+.prw.atn{box-shadow:inset 4px 0 0 var(--bad);background:light-dark(#FFF8F7,#231917)}
+.prw .flag{display:none}
+/* Cabeçalho da tabela que ordena */
+.srt{border:0;background:none;padding:0;font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit;cursor:pointer;display:inline-flex;gap:6px;align-items:center;text-align:left}
+.srt span{font-size:10px;opacity:.55}
+.srt:hover,.srt.on{color:var(--ink)}.srt.on span{opacity:1}
+.msort{display:none}
+@media(max-width:800px){.msort{display:block}}
+/* Calendário: botões de ação e Drive */
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.btn.drv svg{width:16px;height:16px}
+#d-link{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+
 </style>
 </head>
 <body>
 <header class="top"><svg class="sol-bg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 286 300"><path fill="currentColor" fill-rule="evenodd" d="M140.8 298.2C138.5 295.6 118.1 262.6 118.5 262.2C118.7 262.0 122.0 262.3 125.9 262.9C129.7 263.5 137.4 264.0 143.0 264.0C148.6 264.0 156.3 263.5 160.1 262.9C164.0 262.3 167.3 262.0 167.6 262.2C168.0 262.7 147.7 295.4 145.2 298.2C144.4 299.2 143.4 300.0 143.0 300.0C142.6 300.0 141.6 299.2 140.8 298.2ZM54.3 270.5C53.8 268.9 55.8 229.7 56.6 227.1C56.9 226.2 59.3 227.9 63.8 232.2C72.1 240.1 81.2 246.7 90.9 251.6L98.2 255.3L77.4 263.7C54.4 272.9 55.2 272.6 54.3 270.5ZM208.2 263.6L187.8 255.3L193.3 252.6C202.6 248.1 213.5 240.5 221.3 233.1C225.4 229.2 228.9 226.0 229.2 226.0C230.0 226.0 232.3 269.7 231.6 270.9C230.5 272.6 230.0 272.4 208.2 263.6ZM128.5 222.0C114.8 219.3 102.0 212.2 91.5 201.6C82.4 192.4 77.1 184.0 73.3 172.5C69.3 160.7 69.3 139.3 73.3 127.5C80.7 105.4 98.0 88.2 120.5 80.3C127.8 77.8 129.7 77.6 143.0 77.6C156.0 77.6 158.3 77.9 165.5 80.3C189.1 88.2 208.0 108.2 214.0 131.6C218.4 148.6 216.1 168.3 207.8 184.3C199.0 201.4 180.3 216.2 161.4 221.0C153.3 223.1 136.5 223.6 128.5 222.0ZM22.0 203.0C4.3 198.5 0.5 197.2 0.5 195.7C0.5 194.0 27.9 160.5 28.7 161.3C28.9 161.6 29.5 164.5 30.0 167.8C31.6 177.4 35.7 190.6 40.1 199.7C42.3 204.4 44.0 208.3 43.8 208.4C43.6 208.5 33.8 206.1 22.0 203.0ZM242.0 208.4C242.0 208.1 243.3 205.4 244.9 202.2C249.2 193.7 253.7 180.1 255.6 170.3C256.5 165.4 257.3 161.4 257.5 161.2C258.1 160.6 286.0 194.5 286.0 195.8C286.0 196.5 285.4 197.3 284.7 197.5C281.8 198.7 242.0 208.7 242.0 208.4ZM14.1 122.1C6.2 112.7 0.0 104.4 0.3 103.6C0.6 102.9 9.4 100.1 21.2 97.1C32.3 94.2 42.2 91.7 43.2 91.4C44.4 91.0 43.8 92.8 40.9 98.7C36.4 107.7 32.6 118.9 30.9 128.0C28.6 140.8 30.1 141.3 14.1 122.1ZM255.6 130.1C253.8 120.0 249.3 106.5 244.8 97.6C243.2 94.4 242.0 91.7 242.2 91.5C242.4 91.4 252.2 93.8 264.0 96.9C281.4 101.4 285.5 102.8 285.5 104.2C285.5 105.7 262.0 135.1 258.5 138.0C257.5 138.8 256.9 137.0 255.6 130.1ZM56.7 72.3C55.4 67.7 53.7 29.9 54.8 28.8C55.6 28.0 61.9 30.1 77.0 36.2L98.2 44.7L92.7 47.4C83.3 51.9 72.5 59.5 64.7 67.0C58.6 72.8 57.1 73.8 56.7 72.3ZM221.2 66.9C213.5 59.6 200.4 50.4 192.3 46.8L187.6 44.7L208.9 36.2C224.0 30.2 230.4 28.0 231.2 28.8C232.3 29.9 230.3 74.0 229.1 74.0C228.8 74.0 225.2 70.8 221.2 66.9ZM118.5 36.9C123.0 29.1 139.7 3.1 141.1 1.5C143.0 -0.4 143.0 -0.4 144.9 1.5C147.4 4.1 168.1 37.2 167.6 37.7C167.4 38.0 163.5 37.6 159.0 36.9C151.0 35.8 128.9 36.2 121.1 37.6C118.4 38.1 117.9 38.0 118.5 36.9Z"/></svg><div class="wrap">
 <div class="top-h">
-<a class="brand" href="#calendario" aria-label="Portal de postagens da Prosperar, ir para o calendário"><svg class="logo" role="img" aria-label="Prosperar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1033 160"><path fill="currentColor" fill-rule="evenodd" d="M288.5 152.2C285.8 148.0 283.1 143.6 282.4 142.5C281.1 140.5 281.3 140.5 294.0 140.5C301.2 140.5 307.0 140.6 307.0 140.7C307.0 141.5 294.6 160.0 294.1 160.0C293.7 160.0 291.2 156.5 288.5 152.2ZM247.0 139.3C247.0 136.0 247.3 130.6 247.6 127.2L248.3 121.2L255.5 126.9C259.4 130.0 264.1 133.2 265.8 133.9C267.6 134.6 269.0 135.6 269.0 136.0C269.0 136.5 258.6 141.0 248.8 144.6C247.2 145.1 247.0 144.5 247.0 139.3ZM329.2 140.8C323.6 138.5 319.0 136.4 319.0 136.1C319.0 135.8 321.4 134.3 324.3 132.7C327.2 131.2 331.9 128.0 334.7 125.5L339.9 121.0L340.4 126.2C341.5 136.2 341.5 144.3 340.5 144.6C339.9 144.8 334.9 143.0 329.2 140.8ZM423.4 131.1C404.3 128.0 389.8 115.9 387.4 101.1L386.7 97.0L399.6 97.0L412.5 97.0L414.4 100.5C417.3 105.8 424.5 109.0 433.7 109.0C445.8 109.0 451.6 105.2 449.0 99.0C447.5 95.3 442.7 93.1 426.7 88.6C404.6 82.4 397.1 77.9 392.4 68.3C384.6 52.4 392.9 35.6 411.7 29.4C420.6 26.5 442.3 26.8 450.2 29.9C464.9 35.6 472.8 45.1 474.2 58.5L474.5 61.5L462.0 61.5L449.5 61.5L447.9 58.1C445.8 53.6 442.5 51.3 436.4 49.9C425.8 47.5 415.6 51.8 416.2 58.4C416.6 62.7 421.2 64.9 438.3 69.4C467.0 76.9 476.0 84.5 476.0 101.5C476.0 119.8 462.6 129.8 436.3 131.4C432.0 131.7 426.2 131.5 423.4 131.1ZM-0.0 79.9L-0.0 30.9L30.2 31.2C59.1 31.5 60.8 31.6 66.3 33.9C75.3 37.4 80.0 41.6 84.0 49.4C87.3 55.9 87.5 56.9 87.5 65.9C87.5 77.6 85.1 83.8 78.3 90.1C69.4 98.3 59.3 100.9 36.8 101.0L25.0 101.0L25.0 115.0L25.0 129.0L12.5 129.0L0.0 129.0L-0.0 79.9ZM107.0 79.9L107.0 30.9L138.8 31.2C169.4 31.6 170.7 31.6 176.5 33.9C184.7 37.2 193.0 45.5 195.5 52.9C200.2 67.3 193.9 84.9 181.6 91.5C179.6 92.6 178.0 93.8 178.0 94.2C178.0 94.7 183.2 102.5 189.5 111.6C195.8 120.7 201.0 128.3 201.0 128.6C201.0 128.8 194.6 129.0 186.7 129.0L172.4 129.0L161.9 113.5L151.5 98.0L142.2 98.0L133.0 98.0L133.0 113.5L133.0 129.0L120.0 129.0L107.0 129.0L107.0 79.9ZM495.0 80.0L495.0 31.0L522.5 31.0C552.5 31.0 557.4 31.6 566.3 36.3C577.5 42.2 582.5 51.4 582.5 66.0C582.5 77.2 580.4 83.0 573.8 89.7C565.8 97.8 554.5 100.9 532.2 101.0L521.0 101.0L521.0 115.0L521.0 129.0L508.0 129.0L495.0 129.0L495.0 80.0ZM602.0 80.0L602.0 31.0L643.5 31.0L685.0 31.0L685.0 42.5L685.0 54.0L656.5 54.0L628.0 54.0L628.0 61.5L628.0 69.0L652.5 69.0L677.0 69.0L677.0 80.0L677.0 91.0L652.5 91.0L628.0 91.0L628.0 99.0L628.0 107.0L656.5 107.0L685.0 107.0L685.0 118.0L685.0 129.0L643.5 129.0L602.0 129.0L602.0 80.0ZM704.0 80.0L704.0 31.0L732.5 31.0C768.1 31.0 774.7 32.2 784.0 40.6C798.9 54.1 796.7 79.6 779.8 90.5C777.2 92.2 775.1 93.9 775.1 94.3C775.0 94.7 779.9 102.2 785.8 110.8C791.8 119.4 797.0 127.1 797.4 127.8C798.0 128.7 795.0 129.0 783.7 129.0L769.3 129.0L758.9 113.5L748.5 98.1L738.8 98.0L729.0 98.0L729.0 113.5L729.0 129.0L716.5 129.0L704.0 129.0L704.0 80.0ZM813.4 127.2C813.8 126.3 823.2 104.2 834.3 78.3L854.5 31.0L867.4 31.3L880.4 31.5L901.1 79.5C912.5 105.9 921.9 127.8 921.9 128.2C922.0 128.7 915.8 129.0 908.2 129.0L894.5 129.0L891.4 120.8L888.3 112.5L867.3 112.2L846.2 112.0L842.8 120.5L839.5 129.0L826.1 129.0C813.8 129.0 812.8 128.9 813.4 127.2ZM938.0 80.0L938.0 31.0L967.3 31.0C1003.7 31.0 1010.3 32.4 1019.6 41.7C1026.0 48.1 1028.3 54.6 1027.8 65.3C1027.5 71.5 1026.8 75.6 1025.6 77.9C1023.0 82.7 1015.5 90.6 1011.9 92.0C1010.2 92.8 1009.1 93.8 1009.4 94.6C1009.7 95.3 1015.1 103.3 1021.4 112.4L1032.9 129.0L1018.2 129.0L1003.5 128.9L993.1 113.5L982.7 98.0L973.3 98.0L964.0 98.0L964.0 113.5L964.0 129.0L951.0 129.0L938.0 129.0L938.0 80.0ZM283.5 117.7C271.8 113.8 263.7 106.7 258.7 96.2C255.8 90.1 255.5 88.6 255.5 80.0C255.5 71.2 255.8 69.9 258.8 63.8C263.0 55.3 269.3 49.0 277.8 44.8C283.9 41.8 285.2 41.5 294.0 41.5C302.6 41.5 304.1 41.8 310.2 44.7C318.6 48.6 325.7 55.6 329.6 63.5C332.2 69.0 332.5 70.4 332.5 80.0C332.5 89.3 332.2 91.1 329.8 96.3C326.3 103.7 318.1 111.9 310.5 115.5C303.4 118.8 290.2 119.9 283.5 117.7ZM229.0 108.3C223.8 107.0 219.1 105.5 218.6 105.0C217.8 104.2 231.6 86.2 233.1 86.1C233.4 86.0 234.0 88.2 234.3 91.0C234.8 95.1 236.8 100.9 240.7 109.8C241.4 111.4 240.2 111.3 229.0 108.3ZM347.0 110.7C347.0 110.5 347.8 108.6 348.9 106.4C350.7 102.5 353.4 94.3 354.5 88.5L355.2 85.5L356.8 87.7C357.7 88.9 361.2 93.0 364.4 97.0C367.9 101.2 369.9 104.5 369.4 105.0C368.2 106.2 347.0 111.6 347.0 110.7ZM880.0 88.4C880.0 88.1 877.2 81.1 873.8 72.8C869.0 61.0 867.5 58.2 866.7 59.5C866.2 60.5 863.2 67.5 860.0 75.1L854.2 89.0L867.1 89.0C874.2 89.0 880.0 88.7 880.0 88.4ZM57.5 76.6C64.8 73.5 66.3 62.3 60.1 56.8L57.0 54.0L41.0 54.0L25.0 54.0L25.0 65.3C25.0 71.6 25.3 77.0 25.7 77.3C27.0 78.7 53.9 78.1 57.5 76.6ZM165.8 76.0C172.1 72.1 172.8 61.9 167.1 56.8L164.0 54.0L148.5 54.0L133.0 54.0L133.0 66.0L133.0 78.0L147.8 78.0C160.7 78.0 162.9 77.8 165.8 76.0ZM552.5 76.6C559.7 73.6 561.4 63.2 555.6 57.4L552.2 54.0L536.6 54.0L521.0 54.0L521.0 66.0L521.0 78.0L535.0 78.0C544.9 78.0 550.1 77.6 552.5 76.6ZM762.0 76.5C768.5 73.1 769.9 62.5 764.6 57.1C762.0 54.5 761.8 54.5 745.5 54.2L729.0 53.9L729.0 65.3C729.0 71.5 729.3 77.0 729.7 77.3C731.1 78.8 759.0 78.1 762.0 76.5ZM999.1 74.2C1001.4 71.7 1002.0 70.0 1002.0 66.5C1002.0 55.7 998.9 54.0 979.1 54.0L964.0 54.0L964.0 66.1L964.0 78.1L980.1 77.8L996.2 77.5L999.1 74.2ZM225.5 65.4C221.7 60.8 218.5 56.4 218.5 55.8C218.5 54.7 239.8 48.4 240.7 49.3C240.9 49.6 240.3 51.5 239.2 53.7C236.6 58.6 234.0 67.6 234.0 71.2C234.0 72.7 233.7 74.0 233.2 74.0C232.8 73.9 229.3 70.1 225.5 65.4ZM354.5 71.4C353.3 65.5 350.7 57.4 348.8 53.7C347.7 51.5 347.1 49.6 347.3 49.3C348.1 48.6 369.3 54.4 369.7 55.5C369.9 56.3 360.4 68.7 356.0 73.4C355.5 73.9 354.9 73.0 354.5 71.4ZM247.6 32.9C247.3 29.5 247.0 24.0 247.0 20.7C247.0 15.5 247.2 14.9 248.8 15.4C257.9 18.8 269.0 23.5 269.0 23.9C269.0 24.2 266.4 26.0 263.2 27.8C260.1 29.6 255.6 32.8 253.2 35.0C250.8 37.2 248.8 39.0 248.6 39.0C248.4 39.0 248.0 36.2 247.6 32.9ZM334.5 34.4C331.8 32.0 327.1 28.8 324.3 27.3C321.4 25.7 319.0 24.3 319.0 24.0C319.0 22.9 340.3 14.9 341.1 15.7C341.8 16.4 340.6 37.8 339.8 38.5C339.6 38.7 337.2 36.8 334.5 34.4ZM282.5 17.4C283.2 16.3 286.0 11.9 288.6 7.7C291.2 3.5 293.6 0.0 294.1 0.0C294.7 0.0 303.4 13.3 306.3 18.5C306.6 19.1 302.2 19.5 294.0 19.5C281.2 19.5 281.1 19.5 282.5 17.4Z"/></svg><span class="brand-t"><b>Portal de postagens</b><small>Nossa Loja e Prosperar · Instagram e Facebook</small></span></a>
+<a class="brand" href="#calendario" aria-label="Portal de conteúdo da Prosperar, ir para o calendário"><svg class="logo" role="img" aria-label="Prosperar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1033 160"><path fill="currentColor" fill-rule="evenodd" d="M288.5 152.2C285.8 148.0 283.1 143.6 282.4 142.5C281.1 140.5 281.3 140.5 294.0 140.5C301.2 140.5 307.0 140.6 307.0 140.7C307.0 141.5 294.6 160.0 294.1 160.0C293.7 160.0 291.2 156.5 288.5 152.2ZM247.0 139.3C247.0 136.0 247.3 130.6 247.6 127.2L248.3 121.2L255.5 126.9C259.4 130.0 264.1 133.2 265.8 133.9C267.6 134.6 269.0 135.6 269.0 136.0C269.0 136.5 258.6 141.0 248.8 144.6C247.2 145.1 247.0 144.5 247.0 139.3ZM329.2 140.8C323.6 138.5 319.0 136.4 319.0 136.1C319.0 135.8 321.4 134.3 324.3 132.7C327.2 131.2 331.9 128.0 334.7 125.5L339.9 121.0L340.4 126.2C341.5 136.2 341.5 144.3 340.5 144.6C339.9 144.8 334.9 143.0 329.2 140.8ZM423.4 131.1C404.3 128.0 389.8 115.9 387.4 101.1L386.7 97.0L399.6 97.0L412.5 97.0L414.4 100.5C417.3 105.8 424.5 109.0 433.7 109.0C445.8 109.0 451.6 105.2 449.0 99.0C447.5 95.3 442.7 93.1 426.7 88.6C404.6 82.4 397.1 77.9 392.4 68.3C384.6 52.4 392.9 35.6 411.7 29.4C420.6 26.5 442.3 26.8 450.2 29.9C464.9 35.6 472.8 45.1 474.2 58.5L474.5 61.5L462.0 61.5L449.5 61.5L447.9 58.1C445.8 53.6 442.5 51.3 436.4 49.9C425.8 47.5 415.6 51.8 416.2 58.4C416.6 62.7 421.2 64.9 438.3 69.4C467.0 76.9 476.0 84.5 476.0 101.5C476.0 119.8 462.6 129.8 436.3 131.4C432.0 131.7 426.2 131.5 423.4 131.1ZM-0.0 79.9L-0.0 30.9L30.2 31.2C59.1 31.5 60.8 31.6 66.3 33.9C75.3 37.4 80.0 41.6 84.0 49.4C87.3 55.9 87.5 56.9 87.5 65.9C87.5 77.6 85.1 83.8 78.3 90.1C69.4 98.3 59.3 100.9 36.8 101.0L25.0 101.0L25.0 115.0L25.0 129.0L12.5 129.0L0.0 129.0L-0.0 79.9ZM107.0 79.9L107.0 30.9L138.8 31.2C169.4 31.6 170.7 31.6 176.5 33.9C184.7 37.2 193.0 45.5 195.5 52.9C200.2 67.3 193.9 84.9 181.6 91.5C179.6 92.6 178.0 93.8 178.0 94.2C178.0 94.7 183.2 102.5 189.5 111.6C195.8 120.7 201.0 128.3 201.0 128.6C201.0 128.8 194.6 129.0 186.7 129.0L172.4 129.0L161.9 113.5L151.5 98.0L142.2 98.0L133.0 98.0L133.0 113.5L133.0 129.0L120.0 129.0L107.0 129.0L107.0 79.9ZM495.0 80.0L495.0 31.0L522.5 31.0C552.5 31.0 557.4 31.6 566.3 36.3C577.5 42.2 582.5 51.4 582.5 66.0C582.5 77.2 580.4 83.0 573.8 89.7C565.8 97.8 554.5 100.9 532.2 101.0L521.0 101.0L521.0 115.0L521.0 129.0L508.0 129.0L495.0 129.0L495.0 80.0ZM602.0 80.0L602.0 31.0L643.5 31.0L685.0 31.0L685.0 42.5L685.0 54.0L656.5 54.0L628.0 54.0L628.0 61.5L628.0 69.0L652.5 69.0L677.0 69.0L677.0 80.0L677.0 91.0L652.5 91.0L628.0 91.0L628.0 99.0L628.0 107.0L656.5 107.0L685.0 107.0L685.0 118.0L685.0 129.0L643.5 129.0L602.0 129.0L602.0 80.0ZM704.0 80.0L704.0 31.0L732.5 31.0C768.1 31.0 774.7 32.2 784.0 40.6C798.9 54.1 796.7 79.6 779.8 90.5C777.2 92.2 775.1 93.9 775.1 94.3C775.0 94.7 779.9 102.2 785.8 110.8C791.8 119.4 797.0 127.1 797.4 127.8C798.0 128.7 795.0 129.0 783.7 129.0L769.3 129.0L758.9 113.5L748.5 98.1L738.8 98.0L729.0 98.0L729.0 113.5L729.0 129.0L716.5 129.0L704.0 129.0L704.0 80.0ZM813.4 127.2C813.8 126.3 823.2 104.2 834.3 78.3L854.5 31.0L867.4 31.3L880.4 31.5L901.1 79.5C912.5 105.9 921.9 127.8 921.9 128.2C922.0 128.7 915.8 129.0 908.2 129.0L894.5 129.0L891.4 120.8L888.3 112.5L867.3 112.2L846.2 112.0L842.8 120.5L839.5 129.0L826.1 129.0C813.8 129.0 812.8 128.9 813.4 127.2ZM938.0 80.0L938.0 31.0L967.3 31.0C1003.7 31.0 1010.3 32.4 1019.6 41.7C1026.0 48.1 1028.3 54.6 1027.8 65.3C1027.5 71.5 1026.8 75.6 1025.6 77.9C1023.0 82.7 1015.5 90.6 1011.9 92.0C1010.2 92.8 1009.1 93.8 1009.4 94.6C1009.7 95.3 1015.1 103.3 1021.4 112.4L1032.9 129.0L1018.2 129.0L1003.5 128.9L993.1 113.5L982.7 98.0L973.3 98.0L964.0 98.0L964.0 113.5L964.0 129.0L951.0 129.0L938.0 129.0L938.0 80.0ZM283.5 117.7C271.8 113.8 263.7 106.7 258.7 96.2C255.8 90.1 255.5 88.6 255.5 80.0C255.5 71.2 255.8 69.9 258.8 63.8C263.0 55.3 269.3 49.0 277.8 44.8C283.9 41.8 285.2 41.5 294.0 41.5C302.6 41.5 304.1 41.8 310.2 44.7C318.6 48.6 325.7 55.6 329.6 63.5C332.2 69.0 332.5 70.4 332.5 80.0C332.5 89.3 332.2 91.1 329.8 96.3C326.3 103.7 318.1 111.9 310.5 115.5C303.4 118.8 290.2 119.9 283.5 117.7ZM229.0 108.3C223.8 107.0 219.1 105.5 218.6 105.0C217.8 104.2 231.6 86.2 233.1 86.1C233.4 86.0 234.0 88.2 234.3 91.0C234.8 95.1 236.8 100.9 240.7 109.8C241.4 111.4 240.2 111.3 229.0 108.3ZM347.0 110.7C347.0 110.5 347.8 108.6 348.9 106.4C350.7 102.5 353.4 94.3 354.5 88.5L355.2 85.5L356.8 87.7C357.7 88.9 361.2 93.0 364.4 97.0C367.9 101.2 369.9 104.5 369.4 105.0C368.2 106.2 347.0 111.6 347.0 110.7ZM880.0 88.4C880.0 88.1 877.2 81.1 873.8 72.8C869.0 61.0 867.5 58.2 866.7 59.5C866.2 60.5 863.2 67.5 860.0 75.1L854.2 89.0L867.1 89.0C874.2 89.0 880.0 88.7 880.0 88.4ZM57.5 76.6C64.8 73.5 66.3 62.3 60.1 56.8L57.0 54.0L41.0 54.0L25.0 54.0L25.0 65.3C25.0 71.6 25.3 77.0 25.7 77.3C27.0 78.7 53.9 78.1 57.5 76.6ZM165.8 76.0C172.1 72.1 172.8 61.9 167.1 56.8L164.0 54.0L148.5 54.0L133.0 54.0L133.0 66.0L133.0 78.0L147.8 78.0C160.7 78.0 162.9 77.8 165.8 76.0ZM552.5 76.6C559.7 73.6 561.4 63.2 555.6 57.4L552.2 54.0L536.6 54.0L521.0 54.0L521.0 66.0L521.0 78.0L535.0 78.0C544.9 78.0 550.1 77.6 552.5 76.6ZM762.0 76.5C768.5 73.1 769.9 62.5 764.6 57.1C762.0 54.5 761.8 54.5 745.5 54.2L729.0 53.9L729.0 65.3C729.0 71.5 729.3 77.0 729.7 77.3C731.1 78.8 759.0 78.1 762.0 76.5ZM999.1 74.2C1001.4 71.7 1002.0 70.0 1002.0 66.5C1002.0 55.7 998.9 54.0 979.1 54.0L964.0 54.0L964.0 66.1L964.0 78.1L980.1 77.8L996.2 77.5L999.1 74.2ZM225.5 65.4C221.7 60.8 218.5 56.4 218.5 55.8C218.5 54.7 239.8 48.4 240.7 49.3C240.9 49.6 240.3 51.5 239.2 53.7C236.6 58.6 234.0 67.6 234.0 71.2C234.0 72.7 233.7 74.0 233.2 74.0C232.8 73.9 229.3 70.1 225.5 65.4ZM354.5 71.4C353.3 65.5 350.7 57.4 348.8 53.7C347.7 51.5 347.1 49.6 347.3 49.3C348.1 48.6 369.3 54.4 369.7 55.5C369.9 56.3 360.4 68.7 356.0 73.4C355.5 73.9 354.9 73.0 354.5 71.4ZM247.6 32.9C247.3 29.5 247.0 24.0 247.0 20.7C247.0 15.5 247.2 14.9 248.8 15.4C257.9 18.8 269.0 23.5 269.0 23.9C269.0 24.2 266.4 26.0 263.2 27.8C260.1 29.6 255.6 32.8 253.2 35.0C250.8 37.2 248.8 39.0 248.6 39.0C248.4 39.0 248.0 36.2 247.6 32.9ZM334.5 34.4C331.8 32.0 327.1 28.8 324.3 27.3C321.4 25.7 319.0 24.3 319.0 24.0C319.0 22.9 340.3 14.9 341.1 15.7C341.8 16.4 340.6 37.8 339.8 38.5C339.6 38.7 337.2 36.8 334.5 34.4ZM282.5 17.4C283.2 16.3 286.0 11.9 288.6 7.7C291.2 3.5 293.6 0.0 294.1 0.0C294.7 0.0 303.4 13.3 306.3 18.5C306.6 19.1 302.2 19.5 294.0 19.5C281.2 19.5 281.1 19.5 282.5 17.4Z"/></svg><span class="brand-t"><b>Portal de conteúdo</b></span></a>
 <nav class="pages" aria-label="Seções"><button data-pg="cal"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 8.5h14M7 2.8v3.4M13 2.8v3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Calendário</span></button><button data-pg="rel"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 16.5h13M6 13.5V9.5M10 13.5V5.5M14 13.5v-6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg><span>Redes sociais</span></button><button data-pg="prod"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7.5 10 4l6 3.5v6L10 17l-6-3.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M4 7.5 10 11l6-3.5M10 11v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Produtos</span></button></nav>
 <p class="upd" id="upd"></p>
 </div>
-<section class="tray" id="tray" aria-label="Postagens do dia"></section>
 </div></header>
 
 <div id="pg-cal">
@@ -540,10 +599,10 @@ a{color:var(--ouro-ink)}
 <select id="f-status" aria-label="Status"><option value="">Todos os status</option><option>Realizado</option><option>Não saiu</option><option>Aguardando</option><option>Agendado</option><option>Fora do plano</option></select>
 </div>
 </div>
-<div class="key" id="key" aria-label="Legenda"></div>
 <main id="view" aria-live="polite"></main>
 <details class="help">
 <summary>Como ler o calendário</summary>
+<div class="key" id="key" aria-label="Legenda"></div>
 <dl id="help-dl"></dl>
 <p>A cor mostra a rede (rosa é Instagram, azul é Facebook), o ícone mostra o formato e o símbolo à direita mostra o status. NL é Nossa Loja e PR é Prosperar. O nome é o produto divulgado; toque no post para ver a imagem, o texto e os números.</p>
 <p>As miniaturas mostram a imagem publicada. Em stories ainda agendados, quando a arte é conhecida, aparece a arte prevista. Stories do Facebook não têm link, por isso aparecem sem o botão de abrir. As métricas dos stories ficam congeladas depois de 24 horas.</p>
@@ -553,16 +612,21 @@ a{color:var(--ouro-ink)}
 
 <div id="rbar-w" hidden><div class="wrap">
 <div class="print-h" id="print-h"></div>
-<div class="bar rbar" id="rbar">
-<div class="filters">
+<section class="tool" id="rbar" aria-label="Período e filtros">
+<div class="trow filters" id="t-per"><span class="tl">Período</span>
 <span class="grp" id="g-per"><select id="r-per" aria-label="Período"><option value="7">Últimos 7 dias</option><option value="15">Últimos 15 dias</option><option value="30">Últimos 30 dias</option><option value="60">Últimos 60 dias</option><option value="90">Últimos 90 dias</option><option value="custom">Escolher datas…</option></select>
-<span class="dates" id="r-dates" hidden><input type="date" id="r-ini" aria-label="Início do período"><span>a</span><input type="date" id="r-fim" aria-label="Fim do período"></span></span><button type="button" class="btn ftog" id="ftog" aria-expanded="false" aria-controls="rbar">Filtros</button>
-<span class="grp"><select id="r-cmp" aria-label="Comparar com"><option value="prev">Comparar com o período anterior</option><option value="custom">Comparar com outras datas…</option><option value="none">Sem comparação</option></select>
+<span class="dates" id="r-dates" hidden><input type="date" id="r-ini" aria-label="Início do período"><span>a</span><input type="date" id="r-fim" aria-label="Fim do período"></span></span>
+<span class="grp" id="g-cmp"><select id="r-cmp" aria-label="Comparar com"><option value="prev">Comparar com o período anterior</option><option value="custom">Comparar com outras datas…</option><option value="none">Sem comparação</option></select>
 <span class="dates" id="c-dates" hidden><input type="date" id="c-ini" aria-label="Início da comparação"><span>a</span><input type="date" id="c-fim" aria-label="Fim da comparação"></span></span>
-<div class="ms" id="ms-perfil"></div><div class="ms" id="ms-rede"></div><div class="ms" id="ms-fmt"></div><div class="ms" id="ms-cat"></div>
+<button type="button" class="btn ftog" id="ftog" aria-expanded="false" aria-controls="t-fil">Filtros</button>
+<span class="sp"></span>
+<div class="exp"><button type="button" class="btn" id="x-pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0L4.8 6.8M8 10l3.2-3.2M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>PDF</button><button type="button" class="btn" id="x-xls"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0L4.8 6.8M8 10l3.2-3.2M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Excel</button><span class="meta" id="x-msg" role="status"></span></div>
 </div>
+<div class="trow filters" id="t-fil"><span class="tl">Filtrar</span>
+<div class="ms" id="ms-perfil"></div><div class="ms" id="ms-rede"></div><div class="ms" id="ms-fmt"></div><div class="ms" id="ms-cat"></div><div class="ms" id="ms-sit"></div>
 </div>
-<div class="rmeta"><p class="r-when" id="r-when"></p><div class="exp"><button type="button" class="btn" id="x-pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0L4.8 6.8M8 10l3.2-3.2M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>PDF</button><button type="button" class="btn" id="x-xls"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0L4.8 6.8M8 10l3.2-3.2M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Excel</button><span class="meta" id="x-msg" role="status"></span></div></div>
+<p class="r-when" id="r-when"></p>
+</section>
 </div></div>
 
 <div id="pg-rel" hidden>
@@ -588,8 +652,9 @@ a{color:var(--ouro-ink)}
 
 <div id="pg-prod" hidden>
 <div class="wrap">
-<div class="sec"><h2>Produtos</h2><p>Quantos posts falaram de cada produto no período, em todos os formatos, quando foi o último e o que já está agendado. Os menos divulgados aparecem primeiro.</p><span class="sp"></span>
-<div class="bar mini"><select id="r-pord" aria-label="Ordenar produtos"><option value="menos">Menos divulgados primeiro</option><option value="mais">Mais divulgados primeiro</option><option value="antigo">Último post mais antigo primeiro</option></select></div></div>
+<div class="sec"><h2>Produtos</h2><span class="sp"></span>
+<div class="bar mini msort"><select id="r-pord" aria-label="Ordenar produtos"><option value="posts-asc">Menos posts primeiro</option><option value="posts-desc">Mais posts primeiro</option><option value="ult-asc">Último post mais antigo</option><option value="ult-desc">Último post mais recente</option><option value="prox-desc">Nada agendado primeiro</option><option value="nome-asc">Nome, de A a Z</option></select></div>
+<p>Quantos posts falaram de cada produto no período, em todos os formatos, quando foi o último e o que já está agendado. Toque nos números abaixo para filtrar e no título das colunas para ordenar.</p></div>
 <div class="psum" id="r-psum" aria-label="Resumo dos produtos"></div>
 <div class="pkey">Cada quadrinho é um dia do período:<span><i></i>sem post</span><span><i class="c1"></i>1 post</span><span><i class="c2"></i>2 posts</span><span><i class="c3"></i>3 ou mais</span></div>
 <div class="ptab" id="r-prods"></div>
@@ -657,6 +722,16 @@ const CAT = D.produtos || [];
 const CURTO = Object.fromEntries(CAT.map(c => [c.nome, c.curto || c.nome]));
 const curto = n => CURTO[n] || n;
 const prodsDe = p => p.produtos || (p.produto ? [p.produto] : []);
+/* Pastas das artes no Drive, por produto (pasta-mãe 1_lIl_-gUVMM9jfU6WE5rQ7r6HJplIW7I) */
+const PASTA = { 'O Pastorinho': '1-S9TUOqxy7fhHB_0TeSnt9_qyvFg1H8C', 'Os três Reis Magos': '1z3v5stnVpywzo1ZdkwAxCwkPlqdX34Xw', 'A Graça de Maria': '17Sg9lo24ld5cYKKG5WJBiTKINGiz8yFy',
+  'Mestre Janico, um Bom Jardineiro': '1Ezl8Bs-Q4znCq6Mn2btg7I87EeYVHvBs', 'O Exemplo na Vida de Quem Prega': '1XsVebrOccja45PtajFmMP2KxAMmRAkzE', 'Mestre Gabriel O Mensageiro de Deus': '18AqSixDgm-5XkbvfbGZvwyJmorc_jGrD',
+  'Tire a Trave do seu Olho': '1TuQOAc2WaKxYRdMG9SRL58HBI-Qe4GVb', 'O Edificar da Paz': '1tsDaZUQDd9LhbH0U5j8QNa0pzlPRGZPl', 'Mestre Gabriel Coração de Maria e Sua Família de Origem': '1Jv-pT7SlMV-dfJMoTgUCpldGZ6n1pzyQ',
+  'Eu vi a Lua': '1h1NQf_EbfdvDbRcLVlbhbMUh84_koEph', 'Um Segredo para a Coruja': '1gffQKLPy8NXqfUS5Dx883MB_UCokrQwn', 'Mestre Bartolomeu': '19096A58ZEgpVQgKtjt35sLe9b_qpl2Zh',
+  'Canto do Sabiá - Biografia do Mestre Florêncio': '1JzXrrDOW_N9iWrKm7iqgLB3xdPVDmOeA', 'Mestre Manoel Nogueira - Memórias de um Lutador': '1_mNtvdMliR7aHmvksV5qvCGatoCmU7uY' };
+const IC_DRV = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.6 2h4.8l4.1 7.1-2.4 4.1H3.9L1.5 9.1z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M5.6 2l3.6 7.1h5.3M1.5 9.1 5.6 2M3.9 13.2l3.6-6.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>';
+/* Onde ver a peça no Drive: o arquivo da arte, se conhecido; senão, a pasta do produto */
+const driveDe = rs => { const comArq = rs.find(x => safeDrive(x.drive)); if (comArq) return { url: `https://drive.google.com/file/d/${comArq.drive}/view`, lab: 'Ver a arte no Drive' }; for (const x of rs) for (const n of prodsDe(x)) { const f = safeDrive(PASTA[n]); if (f) return { url: `https://drive.google.com/drive/folders/${f}`, lab: 'Abrir a pasta do produto no Drive' }; } return null; };
+const drvBtn = rs => { const d = driveDe(rs); return d ? `<a class="btn drv" href="${esc(d.url)}" target="_blank" rel="noopener">${IC_DRV}${esc(d.lab)}</a>` : ''; };
 const nomeDe = r => (r.produto && curto(r.produto)) || (/^Story com link/.test(r.titulo || '') ? 'Story com link' : r.titulo) || 'Sem título';
 const store = { get(k) { try { return JSON.parse(localStorage.getItem(k) || '{}'); } catch (e) { return {}; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 const markSel = () => { for (const s of document.querySelectorAll('.filters select')) s.classList.toggle('on', s.value !== '' && !/^r-per$|^r-cmp$|^r-ord$|^r-pord$/.test(s.id)); };
@@ -680,7 +755,7 @@ function summary() {
   $('k-alc').textContent = nf(r.reduce((a, x) => a + (Number(x.alcance) || 0), 0));
 }
 function tray() {
-  const el = $('tray');
+  const el = $('tray'); if (!el) return;
   if ($('pg-cal').hidden) { el.hidden = true; return; }
   el.hidden = false;
   const today = ymd(new Date()), map = byDay(rows.filter(base));
@@ -747,7 +822,7 @@ const metHtml = m => { const ks = Object.keys(m || {}); return ks.length ? `<div
 const stPill = s => `<span class="st ${SC[s] || ''}">${sicon(s)}${esc(s)}</span>`;
 function card(r) {
   const l = safeLink(r.link);
-  return `<article class="card ${net(r.rede)}"><button class="im" data-id="${esc(r.id)}" aria-label="Ver detalhes de ${esc(nomeDe(r))}">${img(r.thumb, nomeDe(r), r.drive) || icon(r.formato)}</button><div class="card-b"><div class="hr"><b>${esc(r.hora)}</b>${tag(r.perfil)}${icon(r.formato)}<span class="meta">${esc(r.rede)}, ${esc(grp(r.formato))}</span></div><h3>${esc(nomeDe(r))}</h3>${r.produto && r.titulo !== r.produto ? `<p class="tt">${esc(r.titulo)}</p>` : ''}<div class="mrow">${stPill(r.status)}${r.realizado_em && r.status === 'Realizado' ? `<span>saiu às ${esc(fmtHora(r.realizado_em))}</span>` : ''}<span>agendado por ${esc(r.origem)}</span></div>${metHtml(r.metricas)}${l ? `<div><a class="btn" href="${esc(l)}" target="_blank" rel="noopener">Abrir post</a></div>` : ''}</div></article>`;
+  return `<article class="card ${net(r.rede)}"><button class="im" data-id="${esc(r.id)}" aria-label="Ver detalhes de ${esc(nomeDe(r))}">${img(r.thumb, nomeDe(r), r.drive) || icon(r.formato)}</button><div class="card-b"><div class="hr"><b>${esc(r.hora)}</b>${tag(r.perfil)}${icon(r.formato)}<span class="meta">${esc(r.rede)}, ${esc(grp(r.formato))}</span></div><h3>${esc(nomeDe(r))}</h3>${r.produto && r.titulo !== r.produto ? `<p class="tt">${esc(r.titulo)}</p>` : ''}<div class="mrow">${stPill(r.status)}${r.realizado_em && r.status === 'Realizado' ? `<span>saiu às ${esc(fmtHora(r.realizado_em))}</span>` : ''}<span>agendado por ${esc(r.origem)}</span></div>${metHtml(r.metricas)}<div class="acts">${l ? `<a class="btn" href="${esc(l)}" target="_blank" rel="noopener">Abrir post</a>` : ''}${drvBtn([r])}</div></div></article>`;
 }
 function dia() {
   const k = ymd(st.d); const list = (byDay(filt())[k] || []);
@@ -758,8 +833,8 @@ function lista() {
   const list = filt();
   $('when').textContent = list.length + ' posts';
   const mk = (r, k) => (r.metricas || {})[k];
-  const body = list.map(r => { const l = safeLink(r.link); return `<tr data-id="${esc(r.id)}"><td class="im-c">${img(r.thumb, '', r.drive) || ''}</td><td class="big">${esc(nomeDe(r))}</td><td>${esc(fmtData(r.data))} às ${esc(r.hora)}</td><td>${tag(r.perfil)} ${esc(r.perfil)}</td><td>${esc(r.rede)}, ${esc(grp(r.formato))}</td><td>${stPill(r.status)}</td><td class="num">${nf(mk(r,'Alcance') ?? mk(r,'Impressões'))}</td><td class="num">${nf(mk(r,'Visualizações') ?? mk(r,'Visualizações de vídeo'))}</td><td>${l ? `<a href="${esc(l)}" target="_blank" rel="noopener">Abrir</a>` : ''}</td></tr>`; }).join('');
-  return `<div class="tbl-wrap"><table class="stack"><thead><tr><th><span hidden>Imagem</span></th><th>Produto</th><th>Quando</th><th>Perfil</th><th>Rede e formato</th><th>Status</th><th class="num">Alcance</th><th class="num">Visualizações</th><th>Link</th></tr></thead><tbody>${body || '<tr><td colspan="9" class="empty">Nenhum post com esses filtros.</td></tr>'}</tbody></table></div>`;
+  const body = list.map(r => { const l = safeLink(r.link); return `<tr data-id="${esc(r.id)}"><td class="im-c">${img(r.thumb, '', r.drive) || ''}</td><td class="big">${esc(nomeDe(r))}</td><td>${esc(fmtData(r.data))} às ${esc(r.hora)}</td><td>${tag(r.perfil)} ${esc(r.perfil)}</td><td>${esc(r.rede)}, ${esc(grp(r.formato))}</td><td>${stPill(r.status)}</td><td class="num">${nf(mk(r,'Alcance') ?? mk(r,'Impressões'))}</td><td class="num">${nf(mk(r,'Visualizações') ?? mk(r,'Visualizações de vídeo'))}</td><td>${l ? `<a href="${esc(l)}" target="_blank" rel="noopener">Abrir</a>` : ''}</td><td>${(d => d ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${d.lab.includes('pasta') ? 'Pasta' : 'Arte'}</a>` : '')(driveDe([r]))}</td></tr>`; }).join('');
+  return `<div class="tbl-wrap"><table class="stack"><thead><tr><th><span hidden>Imagem</span></th><th>Produto</th><th>Quando</th><th>Perfil</th><th>Rede e formato</th><th>Status</th><th class="num">Alcance</th><th class="num">Visualizações</th><th>Post</th><th>Drive</th></tr></thead><tbody>${body || '<tr><td colspan="10" class="empty">Nenhum post com esses filtros.</td></tr>'}</tbody></table></div>`;
 }
 function render() {
   for (const b of document.querySelectorAll('.seg button')) b.setAttribute('aria-pressed', b.dataset.v === st.v);
@@ -776,7 +851,7 @@ function openDlg(o) {
   $('d-note').textContent = o.note || '';
   const l = safeLink(o.link);
   const dr = safeDrive(o.drive);
-  $('d-link').innerHTML = (l ? `<a class="btn" href="${esc(l)}" target="_blank" rel="noopener">Abrir post</a>` : (o.semLink ? '<span class="meta">Sem link: a Meta não fornece link para este tipo de post.</span>' : '')) + (dr ? ` <a class="btn" href="https://drive.google.com/file/d/${dr}/view" target="_blank" rel="noopener">Abrir arte no Drive</a>` : '');
+  $('d-link').innerHTML = (l ? `<a class="btn" href="${esc(l)}" target="_blank" rel="noopener">Abrir post</a>` : (o.semLink ? '<span class="meta">Sem link: a Meta não fornece link para este tipo de post.</span>' : '')) + (o.rs ? ' ' + drvBtn(o.rs) : '') + (o.rs && !driveDe(o.rs) && !o.semLink ? ' <span class="meta">Arte ainda não localizada no Drive.</span>' : '');
   const t = safeImg(o.thumb) || (dr ? driveImg(dr) : ''); $('d-fig').hidden = !t; $('d-b').style.gridTemplateColumns = t ? '' : '1fr';
   if (t) { const im = $('d-img'); delete im.dataset.t; if (!safeImg(o.thumb)) im.dataset.t = 1; im.onerror = () => { if (dr && !im.dataset.t) { im.dataset.t = 1; im.src = driveImg(dr); } else { $('d-fig').hidden = true; $('d-b').style.gridTemplateColumns = '1fr'; } }; im.src = t; im.alt = o.titulo; $('d-cap').textContent = o.cap || ''; }
   if (!$('dlg').open) $('dlg').showModal();
@@ -787,7 +862,7 @@ function openG(gid) {
   const ok = rs.filter(x => x.status === 'Realizado' || x.status === 'Fora do plano').length;
   openDlg({ titulo: nomeDe(r), status: s, thumb: th.thumb, drive: th.drive, cap: th.thumb_tipo === 'arte' ? 'Arte prevista' : 'Imagem publicada',
     kv: [['Produto', prodsDe(r).join(', ')], ['Conteúdo', r.titulo !== nomeDe(r) ? r.titulo : ''], ['Formato', grp(r.formato)], ['Previsto', fmtData(r.data) + ' às ' + r.hora], ['Saíram', `${ok} de ${rs.length}`], ['Agendado por', uniq(rs.map(x => x.origem)).join(', ')]],
-    met: {}, note: 'Toque em um lugar para ver a publicação e os números.' });
+    met: {}, rs, note: 'Toque em um lugar para ver a publicação e os números.' });
   $('d-met').innerHTML = `<ul class="plc">${rs.map(x => `<li><button type="button" data-id="${esc(x.id)}">${tag(x.perfil)}<span class="nt ${net(x.rede)}">${esc(x.rede)}</span><small>${x.realizado_em && x.status !== 'Agendado' ? 'saiu às ' + esc(fmtHora(x.realizado_em)) : esc(x.status)}${x.alcance != null ? ' · alcance ' + nf(x.alcance) : ''}</small>${sicon(x.status)}</button></li>`).join('')}</ul>`;
 }
 function open(id) {
@@ -795,7 +870,7 @@ function open(id) {
   const saiu = r.status === 'Realizado' || r.status === 'Fora do plano';
   openDlg({ titulo: nomeDe(r), status: r.status, thumb: r.thumb, drive: r.drive, cap: r.thumb_tipo === 'arte' ? 'Arte prevista' : 'Imagem publicada',
     kv: [['Produto', prodsDe(r).join(', ')], ['Conteúdo', r.titulo !== nomeDe(r) ? r.titulo : ''], ['Perfil', r.perfil], ['Rede', r.rede], ['Formato', grp(r.formato) + (grp(r.formato) !== r.formato ? ' (' + r.formato + ')' : '')], ['Previsto', r.previsto_em ? fmtData(r.data) + ' às ' + r.hora : '—'], ['Saiu', r.realizado_em ? fmtData(r.realizado_em.slice(0, 10)) + ' às ' + fmtHora(r.realizado_em) : '—'], ['Agendado por', r.origem]],
-    met: r.metricas, note: saiu ? (Object.keys(r.metricas || {}).length ? '' : 'Métricas ainda não disponíveis.') : 'As métricas aparecem depois que o post sair.', link: r.link, semLink: saiu });
+    met: r.metricas, rs: [r], note: saiu ? (Object.keys(r.metricas || {}).length ? '' : 'Métricas ainda não disponíveis.') : 'As métricas aparecem depois que o post sair.', link: r.link, semLink: saiu });
 }
 function step(n) {
   const d = new Date(st.d);
@@ -814,7 +889,7 @@ $('view').addEventListener('click', e => {
   const d = e.target.closest('[data-day]'); if (d) goDay(d.dataset.day);
 });
 $('view').addEventListener('keydown', e => { const d = e.target.closest('div[data-day]'); if (d && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); goDay(d.dataset.day); } });
-$('tray').addEventListener('click', e => { const g = e.target.closest('[data-g]'); if (g) return openG(g.dataset.g); const c = e.target.closest('[data-id]'); if (c) open(c.dataset.id); });
+$('tray')?.addEventListener('click', e => { const g = e.target.closest('[data-g]'); if (g) return openG(g.dataset.g); const c = e.target.closest('[data-id]'); if (c) open(c.dataset.id); });
 $('d-met').addEventListener('click', e => { const c = e.target.closest('.plc [data-id]'); if (c) open(c.dataset.id); });
 $('dlg-x').addEventListener('click', () => $('dlg').close());
 $('dlg').addEventListener('click', e => { if (e.target === $('dlg')) $('dlg').close(); });
@@ -836,9 +911,11 @@ const faixa = (a, b) => a ? `${fmtData(a)}${ano(a) !== ano(b) ? '/' + ano(a) : '
 const dBR = s => s ? fmtData(s) + '/' + ano(s) : '';
 
 let pgAtual = 'cal';
-const DEF = { per: '30', ini: '', fim: '', cmp: 'prev', cIni: '', cFim: '', perfil: [], rede: [], fmt: [], cat: [], ord: 'views', pord: 'menos' };
+const DEF = { per: '30', ini: '', fim: '', cmp: 'prev', cIni: '', cFim: '', perfil: [], rede: [], fmt: [], cat: [], sit: [], ord: 'views', pord: 'posts-asc' };
 let rs = Object.assign({}, DEF, store.get('rel-v2'));
-for (const k of ['perfil', 'rede', 'fmt', 'cat']) if (!Array.isArray(rs[k])) rs[k] = rs[k] ? [rs[k]] : [];
+for (const k of ['perfil', 'rede', 'fmt', 'cat', 'sit']) if (!Array.isArray(rs[k])) rs[k] = rs[k] ? [rs[k]] : [];
+rs.pord = ({ menos: 'posts-asc', mais: 'posts-desc', antigo: 'ult-asc' })[rs.pord] || rs.pord;
+if (!/^(posts|ult|prox|nome)-(asc|desc)$/.test(rs.pord)) rs.pord = 'posts-asc';
 const inS = (a, v) => !a.length || a.includes(v);
 const CATS = D.categorias || [];
 const INFO = Object.fromEntries(CAT.map(c => [c.nome, c]));
@@ -850,6 +927,7 @@ const MS = {
   perfil: { all: 'Os dois perfis', n: 'perfis', opts: PERFIS.map(v => ({ v })) },
   rede: { all: 'Instagram e Facebook', n: 'redes', opts: [{ v: 'Instagram' }, { v: 'Facebook' }] },
   fmt: { all: 'Todos os formatos', n: 'formatos', opts: [{ v: 'Feed' }, { v: 'Reels' }, { v: 'Story' }] },
+  sit: { all: 'Qualquer situação', n: 'situações', opts: [{ v: 'Sem posts e nada agendado' }, { v: 'Sem posts no período' }, { v: 'Nada agendado' }, { v: 'Com posts no período' }] },
   cat: { all: 'Todas as categorias', n: 'categorias', opts: [...CATS.flatMap(c => [{ v: c.nome, top: 1 }, ...c.subs.map(s => ({ v: c.nome + ' › ' + s, l: s, sub: 1 }))]), { v: 'Sem categoria', top: 1 }] }
 };
 for (const [k, m] of Object.entries(MS)) {
@@ -890,10 +968,10 @@ function barSync(P) {
   $('r-dates').hidden = rs.per !== 'custom'; $('c-dates').hidden = rs.cmp !== 'custom';
   $('r-ini').value = P.ini; $('r-fim').value = P.fim; $('c-ini').value = P.cIni; $('c-fim').value = P.cFim;
   for (const id of ['r-ini', 'r-fim', 'c-ini', 'c-fim']) $(id).max = ymd(new Date());
-  $('ms-cat').hidden = pgAtual !== 'prod';
+  $('ms-cat').hidden = pgAtual !== 'prod'; $('ms-sit').hidden = pgAtual !== 'prod';
   $('r-when').innerHTML = `Período: <b>${faixa(P.ini, P.fim)}</b> (${P.n} ${P.n === 1 ? 'dia' : 'dias'})` + (P.cIni ? ` · comparando com <b>${faixa(P.cIni, P.cFim)}</b>` : '') + (P.ini < iniDados ? ` · <span class="meta">os dados guardados começam em ${dBR(iniDados)}</span>` : '') + (P.cIni && P.cIni < iniDados && P.ini >= iniDados ? `<span class="meta cmp-note">Sem comparação neste período: os dados guardados começam em ${dBR(iniDados)}. Para comparar agora, escolha 7 ou 15 dias.</span>` : '');
   msSync();
-  const nf_ = ['perfil', 'rede', 'fmt', ...(pgAtual === 'prod' ? ['cat'] : [])].filter(k => rs[k].length).length;
+  const nf_ = ['perfil', 'rede', 'fmt', ...(pgAtual === 'prod' ? ['cat', 'sit'] : [])].filter(k => rs[k].length).length;
   $('ftog').innerHTML = 'Filtros' + (nf_ ? ` <span class="n">${nf_}</span>` : '');
 }
 $('r-per').addEventListener('change', e => { const P = periodo(); rs.per = e.target.value; if (rs.per === 'custom') { rs.ini = rs.ini || P.ini; rs.fim = rs.fim || P.fim; } relRender(); });
@@ -1005,33 +1083,46 @@ function produtos(P) {
   for (const p of hist) for (const n of prodsDe(p)) { if (!okC(n)) continue; const o = get(n); if (p.data > o.ult && p.data <= hoje) o.ult = p.data; if (P.cIni && p.data >= P.cIni && p.data <= P.cFim) o.prev++; }
   for (const p of posts) for (const n of prodsDe(p)) if (okC(n)) get(n).per.push(p);
   for (const r of agenda) for (const n of prodsDe(r)) { if (!okC(n)) continue; const o = get(n); o.nprox++; if (!o.prox || r.data < o.prox) o.prox = r.data; }
-  const L = Object.values(M);
-  const ord = { mais: (a, b) => b.per.length - a.per.length || (b.ult > a.ult ? 1 : -1), antigo: (a, b) => (a.ult || '0') < (b.ult || '0') ? -1 : (a.ult || '0') > (b.ult || '0') ? 1 : a.per.length - b.per.length, menos: (a, b) => a.per.length - b.per.length || ((a.ult || '0') < (b.ult || '0') ? -1 : 1) }[rs.pord] || (() => 0);
-  L.sort(ord);
+  const todos = Object.values(M);
+  for (const o of todos) { o.semPost = !o.per.length; o.semAg = !o.nprox; }
+  const SIT = { 'Sem posts e nada agendado': o => o.semPost && o.semAg, 'Sem posts no período': o => o.semPost, 'Nada agendado': o => o.semAg, 'Com posts no período': o => !o.semPost };
+  const L = rs.sit.length ? todos.filter(o => rs.sit.some(s => SIT[s] && SIT[s](o))) : todos.slice();
+  const [sk, sd] = rs.pord.split('-'), sg = sd === 'desc' ? -1 : 1;
+  const cmpS = (a, b) => a < b ? -1 : a > b ? 1 : 0;
+  const KEY = { posts: o => o.per.length, ult: o => o.ult || '0000', prox: o => o.prox || '9999', nome: o => o.nome.toLocaleLowerCase('pt-BR') };
+  L.sort((a, b) => sg * cmpS(KEY[sk](a), KEY[sk](b)) || cmpS(a.per.length, b.per.length) || cmpS(a.ult || '0', b.ult || '0') || a.nome.localeCompare(b.nome, 'pt-BR'));
   const tot = posts.filter(p => prodsDe(p).some(okC)).length;
   const cf = l => { const c = { Feed: 0, Reels: 0, Story: 0 }; for (const p of l) c[grp(p.formato)]++; return c; };
   const fmtc = l => { const c = cf(l); return [['Feed', 'no feed'], ['Reels', 'reels'], ['Story', 'stories']].filter(([k]) => c[k]).map(([k, t]) => `${c[k]} ${t}`).join(', ') || 'nenhum'; };
   const ha = d => { const n = diasEntre(d, hoje); return n === 0 ? 'hoje' : n === 1 ? 'ontem' : `há ${n} dias`; };
+  const IC_SP = '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 6.5h12M5.5 1.8v2.4M10.5 1.8v2.4M6 9l4 3M10 9l-4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
+  const IC_NA = '<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.8V8l2 1.4M3.6 3.6l8.8 8.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
+  const IC_AT = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 15 14H1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 6.2v3.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="11.8" r=".9" fill="currentColor"/></svg>';
+  const IC_PK = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7.5 10 4l6 3.5v6L10 17l-6-3.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M4 7.5 10 11l6-3.5M10 11v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+  const fotoDe = url => { const h = (url.split('/products/')[1] || '').split(/[?#]/)[0]; return /^[A-Za-z0-9_-]+$/.test(h) ? `thumbs/prod-${h}.jpg` : ''; };
   const row = o => {
-    const c = INFO[o.nome] || {}, n = o.per.length, url = safeLink(c.url);
+    const c = INFO[o.nome] || {}, n = o.per.length, url = safeLink(c.url), foto = url ? fotoDe(url) : '';
     const cnt = {}; for (const p of o.per) cnt[p.data] = (cnt[p.data] || 0) + 1;
     o.comPost = Object.keys(cnt).length;
     const df = comparar && (n || o.prev) ? n - o.prev : null;
-    const flag = !n && !o.nprox ? 'Sem posts no período e nada agendado' : !n ? 'Sem posts no período' : '';
     o.vis = o.per.reduce((a, p) => a + pv(p), 0);
-    const loja = url ? (/nossaloja\.vc/.test(url) ? 'Ver na NossaLoja.vc' : 'Ver a página do curso') : '';
-    return `<article class="prw"><div class="c-n"><h3>${esc(o.nome)}</h3><small>${esc(catLab(o.nome))}</small>${url ? `<a class="lk" href="${esc(url)}" target="_blank" rel="noopener">${loja}</a>` : '<small>sem página de venda</small>'}${flag ? `<span class="flag">${flag}</span>` : ''}</div>
+    const atn = o.semPost && o.semAg;
+    const badges = (o.semPost ? `<span class="bdg sp-b">${IC_SP}Sem posts no período</span>` : '') + (o.semAg ? `<span class="bdg na-b">${IC_NA}Nada agendado</span>` : '');
+    const nome = url ? `<a class="pnm" href="${esc(url)}" target="_blank" rel="noopener" title="Abrir a página do produto">${esc(o.nome)}<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>` : `<span class="pnm">${esc(o.nome)}</span>`;
+    return `<article class="prw${atn ? ' atn' : ''}"><div class="c-n"><span class="pim">${foto ? `<img src="${foto}" alt="" loading="lazy" onerror="this.remove()">` : ''}${IC_PK}</span><div class="pnt">${nome}<small>${esc(catLab(o.nome))}${url ? '' : ' · sem página de venda'}</small>${badges ? `<div class="bdgs">${badges}</div>` : ''}</div></div>
 <div class="c-p"><span class="lbl">Posts</span><span class="num-b">${n}</span>${df == null ? '' : ` <i class="${df > 0 ? 'up' : df < 0 ? 'dn' : ''}" title="em relação a ${faixa(P.cIni, P.cFim)}">${df > 0 ? '+' : ''}${df}</i><small>antes: ${o.prev}</small>`}${n ? `<small>${esc(fmtc(o.per))}</small><small>${nf(o.vis)} visualizações</small>` : ''}</div>
 <div class="c-s"><div class="strip" role="img" aria-label="${o.comPost} de ${dias.length} dias do período com post">${dias.length <= 120 ? dias.map(d => { const k = cnt[d] || 0; return `<i class="${k >= 3 ? 'c3' : k === 2 ? 'c2' : k === 1 ? 'c1' : ''}" title="${fmtData(d)}: ${k} ${k === 1 ? 'post' : 'posts'}"></i>`; }).join('') : ''}</div><small>${o.comPost} de ${dias.length} dias com post${tot && n ? `, ${Math.round(100 * n / tot)}% dos posts do período` : ''}</small></div>
 <div class="c-u"><span class="lbl">Último post</span>${o.ult ? `${fmtData(o.ult)}<small>${ha(o.ult)}</small>` : '<span class="meta">nenhum registrado</span>'}</div>
-<div class="c-x"><span class="lbl">Próximo</span>${o.prox ? `${fmtData(o.prox)}${o.nprox > 1 ? `<small>e mais ${o.nprox - 1}</small>` : ''}` : '<span class="meta">nada agendado</span>'}</div></article>`;
+<div class="c-x"><span class="lbl">Próximo</span>${o.prox ? `${fmtData(o.prox)}${o.nprox > 1 ? `<small>e mais ${o.nprox - 1}</small>` : ''}` : `<span class="na-t">${IC_NA}nada agendado</span>`}</div></article>`;
   };
-  $('r-prods').innerHTML = L.length ? `<div class="pt-h"><span>Produto</span><span>Posts no período${comparar ? ' (diferença)' : ''}</span><span>Presença no período (${faixa(P.ini, P.fim)})</span><span>Último post</span><span>Próximo agendado</span></div>` + L.map(row).join('') : '<p class="empty" style="padding:16px">Nenhum produto identificado nos posts desse período com esses filtros.</p>';
-  const sem = rs.cat.length ? 0 : posts.filter(p => !prodsDe(p).length).length;
+  const th = (k, lab) => { const on = sk === k; return `<button type="button" class="srt${on ? ' on' : ''}" data-sort="${k}" aria-label="Ordenar por ${lab}${on ? (sd === 'asc' ? ', crescente' : ', decrescente') : ''}">${lab}<span aria-hidden="true">${on ? (sd === 'asc' ? '▲' : '▼') : '↕'}</span></button>`; };
+  $('r-prods').innerHTML = L.length ? `<div class="pt-h">${th('nome', 'Produto')}${th('posts', 'Posts no período' + (comparar ? ' (diferença)' : ''))}<span>Presença no período (${faixa(P.ini, P.fim)})</span>${th('ult', 'Último post')}${th('prox', 'Próximo agendado')}</div>` + L.map(row).join('') : '<p class="empty" style="padding:16px">Nenhum produto com esses filtros.</p>';
+  const sem = rs.cat.length || rs.sit.length ? 0 : posts.filter(p => !prodsDe(p).length).length;
   $('r-semprod').textContent = sem ? `${sem} ${sem === 1 ? 'post do período não tem produto identificado' : 'posts do período não têm produto identificado'} (por exemplo, stories com link sem o produto anotado ou posts institucionais).` : '';
   const nunca = CAT.filter(c => c.venda && !M[c.nome] && okC(c.nome));
-  const divul = L.filter(o => o.per.length).length, parados = L.filter(o => !o.per.length).length;
-  $('r-psum').innerHTML = `<div><b>${divul}</b><span>produtos com pelo menos um post no período</span></div><div class="${parados ? 'warn' : ''}"><b>${parados}</b><span>já divulgados antes, mas sem post no período</span></div><div class="${nunca.length ? 'warn' : ''}"><b>${nunca.length}</b><span>à venda e nunca divulgados (lista no fim da página)</span></div>`;
+  const q = { com: todos.filter(o => !o.semPost).length, sp: todos.filter(o => o.semPost).length, na: todos.filter(o => o.semAg).length, at: todos.filter(o => o.semPost && o.semAg).length };
+  const card = (s, n, lab, cls, ic) => `<button type="button" class="${cls}${rs.sit.length === 1 && rs.sit[0] === s ? ' sel' : ''}" data-sit="${esc(s)}" aria-pressed="${rs.sit.length === 1 && rs.sit[0] === s}"><b>${ic || ''}${n}</b><span>${lab}</span></button>`;
+  $('r-psum').innerHTML = card('Com posts no período', q.com, 'com posts no período', 'ok') + card('Sem posts no período', q.sp, 'sem posts no período', 'sp', IC_SP) + card('Nada agendado', q.na, 'sem nada agendado', 'na', IC_NA) + card('Sem posts e nada agendado', q.at, 'sem posts e nada agendado: precisam de atenção', 'at', IC_AT);
   $('r-nunca').innerHTML = nunca.length ? `<summary>Produtos à venda sem nenhum post registrado (${nunca.length})</summary><div class="semp">${nunca.map(c => safeLink(c.url) ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.nome)}</a>` : `<span>${esc(c.nome)}</span>`).join('')}</div>` : '';
   LAST.prod = { P, L, comparar, nunca, cf };
 }
@@ -1045,6 +1136,8 @@ function relRender() {
 $('r-more').addEventListener('click', () => { tudo = !tudo; relRender(); });
 $('r-ord').addEventListener('change', e => { rs.ord = e.target.value; relRender(); });
 $('r-pord').addEventListener('change', e => { rs.pord = e.target.value; relRender(); });
+$('r-prods').addEventListener('click', e => { const b = e.target.closest('[data-sort]'); if (!b) return; const k = b.dataset.sort, [ck, cd] = rs.pord.split('-'); rs.pord = k + '-' + (ck === k ? (cd === 'asc' ? 'desc' : 'asc') : (k === 'prox' ? 'desc' : 'asc')); relRender(); });
+$('r-psum').addEventListener('click', e => { const b = e.target.closest('[data-sit]'); if (!b) return; const s = b.dataset.sit; rs.sit = rs.sit.length === 1 && rs.sit[0] === s ? [] : [s]; relRender(); });
 for (const pg of ['pg-rel', 'pg-prod']) $(pg).addEventListener('click', e => {
   if (e.target.closest('a')) return;
   const c = e.target.closest('[data-post]'); if (!c) return;
@@ -1053,7 +1146,7 @@ for (const pg of ['pg-rel', 'pg-prod']) $(pg).addEventListener('click', e => {
 });
 
 /* ---------- Exportar: PDF (impressão do navegador) e Excel (.xlsx gerado aqui mesmo) ---------- */
-const filtrosTxt = () => [['Perfis', rs.perfil.join(', ') || 'Os dois perfis'], ['Redes', rs.rede.join(', ') || 'Instagram e Facebook'], ['Formatos', rs.fmt.join(', ') || 'Todos'], ...(pgAtual === 'prod' ? [['Categorias', rs.cat.join(', ') || 'Todas']] : [])];
+const filtrosTxt = () => [['Perfis', rs.perfil.join(', ') || 'Os dois perfis'], ['Redes', rs.rede.join(', ') || 'Instagram e Facebook'], ['Formatos', rs.fmt.join(', ') || 'Todos'], ...(pgAtual === 'prod' ? [['Categorias', rs.cat.join(', ') || 'Todas'], ['Situação', rs.sit.join(', ') || 'Qualquer']] : [])];
 function printHead() {
   const P = periodo();
   $('print-h').innerHTML = `<h1>${pgAtual === 'prod' ? 'Relatório de produtos' : 'Relatório das redes sociais'}</h1><p>Nossa Loja e Prosperar · período ${faixa(P.ini, P.fim)}${P.cIni ? ` · comparação ${faixa(P.cIni, P.cFim)}` : ''}</p><p>${filtrosTxt().map(([a, b]) => `${a}: ${esc(b)}`).join(' · ')} · gerado em ${dBR(ymd(new Date()))}</p>`;
