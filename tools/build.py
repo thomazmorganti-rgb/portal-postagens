@@ -59,6 +59,41 @@ CATALOGO = load('produtos.json', [], base=os.path.dirname(os.path.abspath(__file
 def norm(t):
     t = unicodedata.normalize('NFKD', (t or '').lower()).encode('ascii', 'ignore').decode()
     return re.sub(r'[^a-z0-9()]+', ' ', t).strip()
+# Categorias: as mesmas do menu da NossaLoja.vc (lidas das coleções da loja em 17/12/2026), mais os infoprodutos da Prosperar.
+CAT_TREE = [('Livros', ['Biografias', 'Institucional', 'Literatura', 'Infantil']),
+            ('Vestuário', ['Camisetas', 'Camisetas Infantil', 'Kit Plantio', 'Acessórios']),
+            ('Papelaria e Presentes', ['Agendas', 'Cartões e Posters', 'Presentes']),
+            ('Infoprodutos', ['Cursos', 'Documentários'])]
+CAT_LOJA = {"a-espiritualidade-de-machado-de-assis-1":"Livros|Livros › Literatura","a-graca-de-maria-1":"Livros|Livros › Literatura","agenda-2016":"Livros|Papelaria e Presentes|Papelaria e Presentes › Agendas","agenda-60-anos-ingles-1":"Papelaria e Presentes|Papelaria e Presentes › Agendas","agenda-60-anos-portugues-1":"Papelaria e Presentes|Papelaria e Presentes › Agendas","agenda-enverdecer-2024":"Papelaria e Presentes|Papelaria e Presentes › Agendas","avental-1":"Vestuário|Vestuário › Kit Plantio","bone-1":"Vestuário|Vestuário › Kit Plantio","bone-infanto-juvenil-1":"Vestuário|Vestuário › Acessórios|Vestuário › Kit Plantio","calca-cargo-caqui-1":"Vestuário|Vestuário › Kit Plantio","calca-cargo-verde-1":"Vestuário|Vestuário › Kit Plantio","calca-infantil-bege-1":"Vestuário|Vestuário › Kit Plantio","calca-infantil-verde-1":"Vestuário|Vestuário › Kit Plantio","camiseta-a-corda-do-meu-coracao-azul-marinho-1":"Vestuário|Vestuário › Camisetas","camiseta-a-corda-do-meu-coracao-baby-look-azul-marinho":"Vestuário|Vestuário › Camisetas","camiseta-ajgc-1":"Vestuário|Vestuário › Camisetas","camiseta-canario-manga-curta-babylook-1":"Vestuário|Vestuário › Camisetas","camiseta-canario-manga-curta-tradicional-1":"Vestuário|Vestuário › Camisetas","camiseta-canario-manga-longa-babylook-1":"Vestuário|Vestuário › Camisetas","camiseta-canario-manga-longa-tradicional-1":"Vestuário|Vestuário › Camisetas","camiseta-casinha-de-caboclo-bege":"Vestuário|Vestuário › Camisetas","camiseta-casinha-de-caboclo-branca-1":"Vestuário|Vestuário › Camisetas","camiseta-deus-e-a-luz-do-meu-caminhao-1":"Vestuário|Vestuário › Camisetas","camiseta-felicidade":"Vestuário|Vestuário › Camisetas","camiseta-globo-bege-1":"Vestuário|Vestuário › Camisetas","camiseta-globo-branca":"Vestuário|Vestuário › Camisetas","camiseta-igrejinha-gg":"Vestuário|Vestuário › Camisetas","camiseta-infantil-agulha-de-marear-1":"Vestuário|Vestuário › Camisetas|Vestuário › Camisetas Infantil","camiseta-infantil-florestal-1":"Vestuário|Vestuário › Camisetas|Vestuário › Kit Plantio","camiseta-infantil-manga-curta-verde-1":"Vestuário|Vestuário › Camisetas|Vestuário › Kit Plantio","camiseta-manga-curta-bege-1":"Vestuário|Vestuário › Camisetas|Vestuário › Kit Plantio","camiseta-manga-curta-verde-1":"Vestuário|Vestuário › Camisetas|Vestuário › Kit Plantio","camiseta-manga-longa-bege-1":"Vestuário|Vestuário › Camisetas|Vestuário › Kit Plantio","camiseta-manga-longa-branca-1":"Vestuário|Vestuário › Camisetas","camiseta-manga-longa-verde-1":"Vestuário|Vestuário › Camisetas|Vestuário › Kit Plantio","camiseta-ne-apui-1":"Vestuário|Vestuário › Camisetas","camiseta-ne-breuzinho-1":"Vestuário|Vestuário › Camisetas","camiseta-ne-castanheira-1":"Vestuário|Vestuário › Camisetas","camiseta-ne-imburana-de-cheiro-1":"Vestuário|Vestuário › Camisetas","camiseta-ne-macaranduba-1":"Vestuário|Vestuário › Camisetas","camiseta-ne-mulateiro-1":"Vestuário|Vestuário › Camisetas","camiseta-ne-organico-adulto-1":"Vestuário|Vestuário › Camisetas","camiseta-ne-organico-infantil":"Vestuário|Vestuário › Camisetas|Vestuário › Camisetas Infantil","camiseta-nosso-mercado-1":"Vestuário|Vestuário › Camisetas","camiseta-oracoes-azul-1":"Vestuário|Vestuário › Camisetas","camiseta-oracoes-verde-1":"Vestuário|Vestuário › Camisetas","camiseta-passarinhos-baby-look-1":"Vestuário|Vestuário › Camisetas","camiseta-passarinhos-padrao-1":"Vestuário|Vestuário › Camisetas","camiseta-paz-no-mundo-p":"Vestuário|Vestuário › Camisetas","camiseta-polo-amarela-prosperar-1":"Vestuário|Vestuário › Camisetas","camiseta-polo-azul-prosperar-1":"Vestuário|Vestuário › Camisetas","camiseta-polo-prosperar-bank-1":"Vestuário|Vestuário › Camisetas","camiseta-som-da-natureza":"Vestuário|Vestuário › Camisetas","camiseta-vitoria":"Vestuário|Vestuário › Camisetas","canto-do-sabia-biografia-do-mestre-florencio":"Livros|Livros › Biografias","contemplando-os-encantos":"Livros","cores-da-floresta-altura-rag-fine-art-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","cores-da-floresta-escada-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","cores-da-floresta-espelho-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","cores-da-floresta-florando-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","cores-da-floresta-igarape-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","cores-da-floresta-luz-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","cores-da-floresta-rainha-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","cores-da-floresta-reflexo-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","cores-da-floresta-rei-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","cores-da-floresta-seringal-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","cores-da-floresta-verde-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","curando-a-tireoide-com-ayurveda-1":"Livros|Livros › Literatura","encantos-da-natureza-1":"Livros|Livros › Infantil","eu-vi-a-lua-1":"Livros|Livros › Biografias|Livros › Institucional","familia-rodas-de-conversas-1":"Livros|Livros › Institucional","gravura-seringal-casa-de-caboclo-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","gravura-seringal-madeira-mamore-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","gravura-seringal-onde-moram-as-andorinhas-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","gravura-seringal-recriacao":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","gravura-seringal-rio-abuna-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","gravura-seringal-sultao-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","gravura-seringal-vila-placido-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","haicai-brasil-1":"Livros|Livros › Literatura","haicai-para-criancas-1":"Livros|Livros › Infantil","hoasca-ciencia-sociedade-e-meio-ambiente-1":"Livros|Livros › Institucional","ima-sg":"Papelaria e Presentes|Papelaria e Presentes › Presentes","jose-o-menino-de-coracao-de-maria-1":"Livros|Livros › Infantil","mestre-adamir-um-pacificador-1":"Livros|Livros › Biografias","mestre-cicero-siga-sua-missao-1":"Livros|Livros › Biografias","mestre-gabriel-coracao-de-maria-e-sua-familia-de-origem-1":"Livros|Livros › Biografias|Livros › Institucional","mestre-gabriel-o-mensageiro-de-deus-1":"Livros|Livros › Biografias|Livros › Institucional","mestre-herculano-o-amansador-1":"Livros|Livros › Biografias","mestre-janico-um-bom-jardineiro-1":"Livros|Livros › Biografias","mestre-manoel-nogueira-memorias-de-um-lutador-1":"Livros|Livros › Biografias","meu-livro-de-oracoes-sao-cosmo-e-sao-damiao-1":"Livros|Livros › Infantil","o-edificar-da-paz-1":"Livros|Livros › Institucional","o-exemplo-na-vida-de-quem-prega-1":"Livros|Livros › Institucional","o-homem-e-o-que-pensa-1":"Livros|Livros › Literatura","o-homem-mais-rico-da-babilonia-1":"Livros|Livros › Literatura","o-indiozinho-tuturutu-1":"Livros|Livros › Infantil","o-milagre-das-plantas-1":"Livros|Livros › Literatura","o-pastorinho-1":"Livros|Livros › Infantil","os-tres-reis-magos-1":"Livros|Livros › Infantil","pacote-com-10-unid-meu-livro-de-oracoes-1":"Livros|Livros › Infantil","pacote-com-25-unid-meu-livro-de-oracoes-1":"Livros|Livros › Infantil","poster-colheita-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","poster-encantos-da-natureza-divina-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","poster-luz-na-terra-1":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","poster-rei-dos-encantos-detalhe-3":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","poster-rei-dos-encantos-detalhe-4":"Papelaria e Presentes|Papelaria e Presentes › Cartões e Posters","revista-institucional-1":"Livros|Livros › Institucional","sementes-germinadas-1":"Livros|Livros › Literatura","subindo-a-escada-do-convento-a-floresta-1":"Livros|Livros › Literatura","tire-a-trave-do-seu-olho":"Livros|Livros › Literatura","um-novo-olhar-1":"Livros|Livros › Literatura","um-segredo-para-a-coruja":"Livros|Livros › Infantil","uniao-do-vegetal-hoasca-fundamentos-e-objetivos-1":"Livros|Livros › Institucional","varadouro-a-historia-de-maria-mulher-seringueira-1":"Livros|Livros › Biografias","vestido-infantil-bege-1":"Vestuário|Vestuário › Kit Plantio","vestido-infantil-verde-1":"Vestuário|Vestuário › Kit Plantio"}
+INFO = [  # infoprodutos (substituem os nomes antigos do catálogo, quando existiam)
+    dict(antigo='Liderança: A Arte de Servir', nome='Curso Liderança - A Arte de Servir com Simplicidade', curto='Curso Liderança',
+         url='https://lideranca.prosperar.org.br/', venda=True, cats=['Infoprodutos', 'Infoprodutos › Cursos'],
+         alias=r'a arte de servir|lideranca prosperar|lideranca com amor|story lideranca|um lider tem que'),
+    dict(antigo='Mestre Ramos', nome='Documentário O Reinado do Mestre Ramos', curto='O Reinado do Mestre Ramos',
+         url='', venda=True, cats=['Infoprodutos', 'Infoprodutos › Documentários'], alias=r'mestre ramos'),
+    dict(antigo='Mapas Mentais para Negócios', nome='Curso Mapas Mentais para Negócios', curto='Curso Mapas Mentais',
+         url='https://mapasmentais.prosperar.org.br/', venda=True, cats=['Infoprodutos', 'Infoprodutos › Cursos'], alias=r'mapas mentais'),
+    dict(antigo='', nome='Curso Cozinha com Béia', curto='Cozinha com Béia',
+         url='https://cozinhacombeia.prosperar.org.br/', venda=True, cats=['Infoprodutos', 'Infoprodutos › Cursos'],
+         alias=r'cozinha com beia|cozinhacombeia'),
+]
+CAT_EXTRA = {'Mestre Bartolomeu': ['Livros', 'Livros › Biografias'], 'Livros de Natal': ['Livros', 'Livros › Infantil']}
+RENOMEIA = {'Reis Magos': 'Os três Reis Magos', 'Tire a Trave': 'Tire a Trave do seu Olho', 'O Exemplo': 'O Exemplo na Vida de Quem Prega',
+            'O Canto do Sabiá': 'Canto do Sabiá - Biografia do Mestre Florêncio', 'Agenda Enverdecer': 'Agenda Enverdecer - 2023'}
+for i in INFO:
+    a = i.pop('antigo')
+    pos = next((k for k, c in enumerate(CATALOGO) if c['nome'] in (a, i['nome'])), None)
+    if pos is None:
+        CATALOGO.append(i)
+    else:
+        CATALOGO[pos] = i
+    if a:
+        RENOMEIA[a] = i['nome']
+for c in CATALOGO:
+    if not c.get('cats'):
+        h = (c.get('url') or '').rsplit('/', 1)[-1]
+        c['cats'] = CAT_EXTRA.get(c['nome']) or (CAT_LOJA[h].split('|') if h in CAT_LOJA else [])
+ren = lambda l: list(dict.fromkeys(RENOMEIA.get(x, x) for x in (l or [])))
 REGRAS = []
 for c in CATALOGO:
     alvos = [c['alias']] if c.get('alias') else []
@@ -67,8 +102,7 @@ for c in CATALOGO:
         alvos.append(r'\b' + re.escape(t) + r'\b')
     if alvos:
         REGRAS.append((c['nome'], re.compile('|'.join(alvos))))
-RENOMEIA = {'Reis Magos': 'Os três Reis Magos', 'Tire a Trave': 'Tire a Trave do seu Olho', 'O Exemplo': 'O Exemplo na Vida de Quem Prega',
-            'O Canto do Sabiá': 'Canto do Sabiá - Biografia do Mestre Florêncio', 'Agenda Enverdecer': 'Agenda Enverdecer - 2023'}
+
 def produtos_de(*txt):
     t = ' ' + norm(' '.join(x or '' for x in txt)) + ' '
     return [nome for nome, rx in REGRAS if rx.search(t)][:3]
@@ -125,7 +159,7 @@ def thumb(rid, url):
 
 # ---------- Previsto ----------
 plan = []
-def add(perfil, rede, formato, quando, titulo, origem, texto='', produto=''):
+def add(perfil, rede, formato, quando, titulo, origem, texto='', produto='', cod=''):
     if quando < INI or quando > FIM:
         return
     kind = 'story' if formato == 'Story' else 'feed'
@@ -136,7 +170,7 @@ def add(perfil, rede, formato, quando, titulo, origem, texto='', produto=''):
         pid = f"{base}-{n}"; n += 1
     prods = [produto] if produto else produtos_de(titulo, texto)
     plan.append(dict(id=pid, perfil=perfil, rede=rede, formato=formato, kind=kind,
-                     quando=quando, titulo=titulo, origem=origem, produto=prods[0] if prods else '', produtos=prods))
+                     quando=quando, titulo=titulo, origem=origem, produto=prods[0] if prods else '', produtos=prods, cod=cod))
 
 PERF = {'Nossa Loja': 'Nossa Loja', 'Prosperar': 'Prosperar'}
 
@@ -159,7 +193,7 @@ for m in re.finditer(r'^\| (\d\d)/(\d\d) \| (\d\d):(\d\d) \| ([^|]+?) \| ([^|]+?
         nome = f'Story "Tire a Trave": {nome}'
     for r in redes:
         item_txt = 'tire a trave' if re.match(r'(v|i)\d|trailer$', item) else 'o exemplo na vida' if item == 'extrailer' else f'({item})'
-        add(PERF.get(perfil.strip(), perfil.strip()), r, formato, q, nome, 'Agenda automática', item_txt)
+        add(PERF.get(perfil.strip(), perfil.strip()), r, formato, q, nome, 'Agenda automática', item_txt, cod=item.strip())
 
 # 2. Agenda automática: cortes de "O Exemplo"
 co = load('agenda_cortes.md', '')
@@ -168,13 +202,13 @@ for s in re.split(r'^## ', co, flags=re.M):
     if s.startswith('Tarefa A'):
         for m in re.finditer(r'^\| (\d{4})-(\d\d)-(\d\d) \| [^|]+ \| (L\d\d) \|$', s, re.M):
             q = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), 12, 0, tzinfo=TZ)
-            add('Nossa Loja', 'Instagram', 'Reel/vídeo', q, 'Corte: ' + leg.get(m.group(4), m.group(4)), 'Agenda automática')
+            add('Nossa Loja', 'Instagram', 'Reel/vídeo', q, 'Corte: ' + leg.get(m.group(4), m.group(4)), 'Agenda automática', cod=m.group(4))
     elif s.startswith('Tarefa B') or s.startswith('Tarefa C'):
         perfil, hh = ('Prosperar', 10) if s.startswith('Tarefa B') else ('Nossa Loja', 19)
         for m in re.finditer(r'^\| (\d{4})-(\d\d)-(\d\d) \| [^|]+ \| ([^|]+?) \|$', s, re.M):
             q = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), hh, 0, tzinfo=TZ)
             for r in ('Instagram', 'Facebook'):
-                add(perfil, r, 'Story', q, 'Story corte: ' + m.group(4).strip(), 'Agenda automática')
+                add(perfil, r, 'Story', q, 'Story corte: ' + m.group(4).strip(), 'Agenda automática', cod=m.group(4).strip()[:3])
 
 # 3. vidIQ (Instagram da Prosperar)
 vq = load('vidiq.json', {}) or {}
@@ -198,7 +232,7 @@ for fn, perfil in (('fb_sched_nl.json', 'Nossa Loja'), ('fb_sched_pr.json', 'Pro
 # 5. Business Suite (stories com link, lista mantida no Projeto)
 for p in (load('plano_bs.json', []) or []):
     q = datetime.fromisoformat(p['quando']).replace(tzinfo=TZ)
-    add(p['perfil'], p['rede'], 'Story', q, p.get('titulo') or 'Story com link', 'Business Suite', '', p.get('produto') or '')
+    add(p['perfil'], p['rede'], 'Carrossel' if (p.get('titulo') or '').startswith('Carrossel') else 'Story', q, p.get('titulo') or 'Story com link', 'Business Suite', '', p.get('produto') or '')
 
 # Histórico: o que já passou fica como estava no arquivo anterior (dados.json do repositório)
 ant = load('dados.json', {}, base=repo) or load('anterior.json', {}) or {}
@@ -209,7 +243,7 @@ if os.environ.get('MANTER_PLANO'):   # reconstrução sem as agendas: mantém to
     cut = FIM + timedelta(days=1)
 def prods_hist(r):
     if r.get('produtos') is not None and 'produtos' in r:
-        return r['produtos']
+        return ren(r['produtos'])
     l = produtos_de(r.get('titulo'))
     old = r.get('produto') or ''
     if not l and old and (old != 'O Exemplo' or r.get('origem') == 'Agenda automática'):
@@ -253,8 +287,8 @@ def post(rid, perfil, rede, formato, q, link, titulo, img, met, texto=''):
                       thumb=thumb(rid, img) or old.get('thumb', ''), met=m)
 
 for p in ant_rel.get('posts', []):   # histórico primeiro; o que vier das fontes agora substitui
-    if 'produtos' not in p:   # histórico gravado antes do catálogo: refaz pelo título
-        p['produtos'] = prods_hist(p); p['produto'] = p['produtos'][0] if p['produtos'] else ''
+    p['produtos'] = prods_hist(p)   # histórico gravado antes do catálogo é refeito pelo título; nomes antigos são renomeados
+    p['produto'] = p['produtos'][0] if p['produtos'] else ''
     posts[p['id']] = p
 
 for r in (load('ig_media.json', []) or []):
@@ -338,10 +372,66 @@ for r in ant_rows:   # realizados registrados antes do histórico de posts exist
                          produto='', produtos=[]))
         seen.add(r['realizado_id'])
 
-def arte(titulo):
-    m = re.search(r'\((ex0\d)\)', titulo or '')
-    f = f'thumbs/arte-{m.group(1)}.jpg' if m else ''
-    return f if f and os.path.exists(os.path.join(repo, f)) else ''
+# ---------- Arte prevista dos posts agendados ----------
+# Miniatura de cada conteúdo antes de sair: thumbs/arte-CHAVE.jpg (quadro do vídeo no vidIQ ou imagem do Drive, 360 px).
+# A chave vem do código do item (agendas, "(pas03)" no título) ou do título do conteúdo. Se o arquivo não estiver
+# no repositório, a página tenta a miniatura do Drive (só aparece para quem tem acesso ao arquivo no Drive).
+ARTES_FEITAS = set("""v01 v02 v05 v06 v07 v08 v12 v13 v15 i1 i2 i3 trailer extrailer reisreel reis01 reis02 reis03 reis05
+    L03 L05 L07 L09 L11 L13 L15 s05 s07 s09 s11 s12 s13 s14 s15 s16 pas03 pas04 pas05 gra02 gra03 gra04 gra05
+    rei02 rei03 rei04 rei05 jan-car jan01 pas-car gra-car rei-car ex01 ex02 ex03 ex04 ex05 ex06""".split())
+ARTE_DRIVE = {  # arquivo de origem no Google Drive (para abrir a arte e para a miniatura do Drive)
+    'pas03': '1TZQkSpJmXvQsasK8kdVvZMRcJ9T136if', 'pas04': '1scSkc7Wy5v8tBSYpxlw968cZZC-JUv6S', 'pas05': '11la6XgI-eAgWaAUSRXr1YLlyV9FCmZmw',
+    'gra02': '1wTWG0WhLkD8IeP9eAVXunZ4uFAN1IM1-', 'gra03': '16byRrgNCOmZIP79EX99XVbvNk18nmj9m', 'gra04': '1xC750talM3P39YaOjpXHej07LKyohuId',
+    'gra05': '1SxT4FFnkrEVKPvrOEVQg5TEiMQzYGEry', 'rei02': '1KMVGcfK9YiJMyUvTXTg_B_PzVkvzT6At', 'rei03': '1xrPjnbDoaj0Xmhx5y19WqckvfaB2GPX8',
+    'rei04': '1fo9UaJxXWkcIJWs6c9VJ0T4gUf9y3Ds3', 'rei05': '1XzK1Tj-SmvLA6lMEeXQTI7ghPBVviZ1i', 'jan-car': '1FuMCCES3Sx-jbF8cwTqNctiyWQNukgP9',
+    'jan01': '1U1mcr9akeQOsoI_Mi5uyNk1qtQ9Iiqz9', 'pas-car': '1qHIXYL0VL7MwSP1r-RsnfAX15niLicQn', 'gra-car': '1vlyYd-UHMXjsn1hZXCuFWQFPE0uesBD4',
+    'rei-car': '1jFBvZx7Uw9qy2zOUWRDaO4LFlToi5wTA',
+    'L03': '1ikxxRt3lngNMNT2q-s1TbuFptKD8Owtx', 'L05': '1Gl4plDfWD-eDY2FabL3n_k_sZk8zolrj', 'L07': '1GTMEYrgKzlAdouDdkWn2IhIU4qI-hyhp',
+    'L09': '1OYaNb9P9o1iVfSGi7dtDTb9E1Asr1tfX', 'L11': '1y0nx3kjnvu9OITfmSZi6mrluNKtBnpHO', 'L13': '15dOS3UCBC-0nSBLlnkhty5FjIKS0ukoW',
+    'L15': '18LngOh_5CVkaA4ujn2ot5Zu4L2ejGdPK'}
+CORTE_DRIVE = {  # vídeos do Drive sem quadro guardado (cortes do vidIQ e do Facebook da Prosperar)
+    'o exemplo que atravessa geracoes': '1k1MCFTEVayIqnBvjSb6yij5PRSlyof2M', 'do norte para todo o brasil': '1gbHgoBxriNzu5fRKaOKUXF_2Xva3KXVi',
+    'mestre gabriel praticava o que pregava': '1Djf1a_Dnja4xLc7eCP5mFx-3EUGvQ9jJ', 'mestre gabriel cedeu casa para a religiao': '1HGGQy8KqkrWroQbA3H4gEagzFTcsi5hB',
+    'um desobediente se tornou mestre da udv': '1EMs-XnDMKAnkBGzdU-q79xZyzQ4EZua9', 'judeu buscador encontrou o vegetal': '1X3ZnFzACwtlD1Ub1P37NvcVnRrDmYupg',
+    'o trabalho voluntario surpreende': '143TuI2f8HSks2tP_CSeutlhw0QszR2nI', 'o que mudou na segunda edicao': '1OwlRDTq2ABPSmW2Rut79wdmDAUGm9Bfl'}
+TITULO_ARTE = {norm(k): v for k, v in {
+    'Uma mensagem do autor': 'v01', 'O autor apresenta o livro': 'v02', 'Apresentação do livro': 'v05', 'Muitos temas em um só livro': 'v06',
+    'Um presente de Natal para a família': 'v07', 'Um livro para todas as pessoas': 'v08', 'Como surgiu o livro': 'v12',
+    'Uma forma de apoiar a Prosperar': 'v13', 'Os ensinamentos de Jesus continuam vivos': 'i1', 'Jesus veio para auxiliar todos nós': 'i2',
+    'Diretamente ligado a um ensinamento de Jesus': 'i3', 'Quem você julgou hoje?': 'trailer', 'Trailer "Tire a Trave do Seu Olho"': 'trailer',
+    'Se alguém seguisse o seu exemplo, aonde chegaria?': 'extrailer', 'Trailer "O Exemplo na Vida de Quem Prega"': 'extrailer',
+    'Seguiram uma estrela. Encontraram o Caminho.': 'reisreel', 'Reel "Os Três Reis Magos"': 'reisreel',
+    'A história por trás da legalização': 'L03', 'A primeira semente fora do Brasil': 'L05', 'Mestre Gabriel tratava todos como especiais': 'L07',
+    'Mestre Gabriel está na altura de Buda': 'L09', 'História inspiradora de superação da UDV': 'L11', 'Me senti especial pesquisando a UDV': 'L13',
+    'O livro tem presença espiritual': 'L15', 'Carrossel Mestre Janico': 'jan-car', 'Story Mestre Janico com link (01)': 'jan01',
+    'De onde vinha a luz que acendeu o céu de Belém?': 'pas-car', 'Onde começa uma oração?': 'gra-car',
+    'Entre tantas estrelas, como saber qual seguir?': 'rei-car'}.items()}
+def tnorm(t):
+    t = re.sub(r'^(Corte: |Story "Tire a Trave": |Story corte: )', '', t or '')
+    return re.sub(r'[()]', '', norm(first_line(t))).strip()
+def chave_arte(p):
+    m = re.search(r'\(((?:pas|gra|rei|reis|ex)\d\d)\)', p.get('titulo') or '')
+    if m:
+        return m.group(1)
+    c = (p.get('cod') or '').strip()
+    if c in ARTES_FEITAS or c in ARTE_DRIVE:
+        return c
+    t = tnorm(p.get('titulo'))
+    if t in ARTES_FEITAS:
+        return t
+    return TITULO_ARTE.get(t, '') or TITULO_ARTE.get(norm(p.get('titulo') or ''), '')
+TITULO_POST = {}   # conteúdo já publicado em outra rede ou perfil: a imagem real serve de prévia
+for o in posts.values():
+    if o.get('thumb') and o['formato'] != 'Story' and o.get('titulo'):
+        TITULO_POST.setdefault(tnorm(o['titulo']), o['thumb'])
+def arte(p):
+    """Devolve (miniatura, id no Drive) da arte prevista de um item do plano."""
+    k = chave_arte(p)
+    drive = ARTE_DRIVE.get(k, '') or CORTE_DRIVE.get(tnorm(p.get('titulo')), '')
+    f = f'thumbs/arte-{k}.jpg' if k and re.fullmatch(r'[A-Za-z0-9_-]+', k) else ''
+    if f and (k in ARTES_FEITAS or os.path.exists(os.path.join(repo, f))):
+        return f, drive
+    return TITULO_POST.get(tnorm(p.get('titulo')), ''), drive
 
 # Casamento previsto x realizado (mesmo perfil, rede e tipo; de 30 min antes a 4 h depois)
 plan.sort(key=lambda p: p['quando'])
@@ -368,7 +458,8 @@ for p in plan:
                      realizado_em=m['quando'].isoformat() if m else '', realizado_id=m['rid'] if m else '',
                      link=m['link'] if m else '', titulo_realizado=m['titulo'] if m else '',
                      alcance=m['alcance'] if m else None, visualizacoes=m['views'] if m else None, metricas=m['met'] if m else {},
-                     thumb=(m['thumb'] if m else '') or arte(p['titulo']), thumb_tipo='post' if (m and m['thumb']) else 'arte'))
+                     thumb=(m['thumb'] if m else '') or arte(p)[0], drive=arte(p)[1],
+                     thumb_tipo='post' if (m and m['thumb']) else 'arte'))
 for d in done:
     if d['rid'] in used:
         continue
@@ -416,8 +507,8 @@ rel = dict(dias=[dias[k] for k in sorted(dias)], contas=[contas[k] for k in sort
 meta = [{'label': 'Entradas', 'value': 'Agendas automáticas do Projeto, vidIQ, Facebook agendado, lista de stories do Business Suite, Windsor.ai (Instagram e Facebook), artes do Google Drive'},
         {'label': 'Atualizado em', 'value': now.isoformat()},
         {'label': 'Regra', 'value': 'Realizado = post do mesmo perfil, rede e tipo entre 30 min antes e 4 h depois do horário previsto.'}]
-catalogo = [dict(nome=c['nome'], curto=c.get('curto') or '', url=c.get('url') or '', venda=c.get('venda')) for c in CATALOGO]
-out = {'rows': rows, 'rel': rel, 'meta': meta, 'produtos': catalogo}
+catalogo = [dict(nome=c['nome'], curto=c.get('curto') or '', url=c.get('url') or '', venda=c.get('venda'), cats=c.get('cats') or []) for c in CATALOGO]
+out = {'rows': rows, 'rel': rel, 'meta': meta, 'produtos': catalogo, 'categorias': [dict(nome=a, subs=b) for a, b in CAT_TREE]}
 json.dump(out, open(os.path.join(repo, 'dados.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 js = json.dumps(out, ensure_ascii=False).replace('</', '<\\/')
 t = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'template.html'), encoding='utf-8').read()
