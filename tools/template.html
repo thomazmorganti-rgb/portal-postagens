@@ -377,6 +377,10 @@ h1,h2,h3{font-family:var(--sans);font-weight:800;letter-spacing:-.01em;line-heig
 .pages button:hover{color:var(--ink)}
 .pages button[aria-pressed=true]{background:var(--ouro);color:#1D1D1B}
 .upd{color:var(--mut);font-size:12.5px;margin:0}
+.upd{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:center;justify-content:flex-end;line-height:1.5}
+.upd b{color:var(--ink);font-weight:700}
+.upd-late{color:var(--bad);font-weight:700;background:light-dark(#FCEDEA,#33201D);border-radius:999px;padding:1px 9px}
+@media(max-width:900px){.upd{justify-content:flex-start}}
 @media(max-width:900px){.top-h{justify-content:flex-start}.upd{width:100%;order:3}}
 @media(max-width:600px){.brand-t small{display:none}.brand .logo{height:22px}.pages{width:100%}.pages button{flex:1;justify-content:center;padding:0 6px;font-size:13px;gap:5px}.pages button svg{width:15px;height:15px}.sol-bg{width:280px;right:-110px}}
 @media(max-width:380px){.pages button svg{display:none}}
@@ -1389,7 +1393,22 @@ function page(pg, push) {
 for (const b of document.querySelectorAll('.pages button')) b.addEventListener('click', () => page(b.dataset.pg, true));
 addEventListener('hashchange', () => page(pgDe(location.hash)));
 addEventListener('keydown', e => { if ($('dlg').open || $('pg-cal').hidden || /SELECT|INPUT/.test(document.activeElement.tagName)) return; if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
-if (meta['Atualizado em']) { const t = meta['Atualizado em']; $('upd').textContent = 'Atualizado em ' + fmtData(t.slice(0, 10)) + ' às ' + t.slice(11, 16); }
+/* Última e próxima atualização (a tarefa roda às 9h41, 13h41, 17h41 e 22h41, horário de Brasília) */
+const HORARIOS = ['09:41', '13:41', '17:41', '22:41'];
+function updInfo() {
+  const sp = new Date(Date.now() - 3 * 3600e3), hojeSP = sp.toISOString().slice(0, 10), agora = sp.toISOString().slice(11, 16);
+  const ontemSP = new Date(sp - 864e5).toISOString().slice(0, 10), amanhaSP = new Date(+sp + 864e5).toISOString().slice(0, 10);
+  const hm = s => s.replace(':', 'h');
+  const quando = d => d === hojeSP ? 'hoje' : d === ontemSP ? 'ontem' : d === amanhaSP ? 'amanhã' : fmtData(d);
+  const prox = HORARIOS.find(h => h > agora), proxD = prox ? hojeSP : amanhaSP, proxH = prox || HORARIOS[0];
+  /* a última execução que já devia ter terminado (cada uma leva uns 15 minutos) */
+  const lim = new Date(+sp - 15 * 60e3).toISOString(), limD = lim.slice(0, 10), limH = lim.slice(11, 16);
+  const antes = HORARIOS.filter(h => h <= limH), devD = antes.length ? limD : new Date(new Date(limD) - 864e5).toISOString().slice(0, 10), devH = antes.length ? antes[antes.length - 1] : HORARIOS[HORARIOS.length - 1];
+  const t = meta['Atualizado em'] || '', ultD = t.slice(0, 10), ultH = t.slice(11, 16);
+  const atraso = t && (ultD + ' ' + ultH) < (devD + ' ' + devH);
+  $('upd').innerHTML = (t ? `<span>Última atualização: <b>${quando(ultD)} às ${hm(ultH)}</b></span>` : '') + `<span>Próxima: <b>${quando(proxD)} às ${hm(proxH)}</b></span>` + (atraso ? `<span class="upd-late" title="A atualização automática de ${quando(devD)} às ${hm(devH)} não chegou ao site">Atualização atrasada</span>` : '');
+}
+updInfo(); setInterval(updInfo, 60e3);
 page(pgDe(location.hash));
 }
 </script>
