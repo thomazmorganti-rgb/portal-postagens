@@ -3,7 +3,7 @@ import { usuarioDaSessao, json } from '../lib/auth.js';
 // Tudo no site exige login, menos a tela de entrar e a API de login.
 const LIVRE = new Set(['/login', '/login.html', '/api/login', '/favicon.ico']);
 const SO_ADMIN = ['/usuarios', '/usuarios.html', '/api/usuarios'];
-const BLOQ = /^\/(lib|functions|tools)\//;   // código-fonte nunca é servido
+const BLOQ = /^\/(lib|functions|tools|servidor)\//;   // código-fonte nunca é servido
 
 export async function onRequest(ctx) {
   const { request, env } = ctx, url = new URL(request.url), p = url.pathname;
