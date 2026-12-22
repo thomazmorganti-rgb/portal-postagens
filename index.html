@@ -1480,13 +1480,24 @@ updInfo(); setInterval(updInfo, 60e3);
         const c = e && e.code;
         if (c === 'recente') { store.set('portal-upd', { em: e.em }); mostra(); msg(`Já foi pedida uma atualização às ${hm(e.em)}. Leva uns 5 minutos: depois recarregue a página.`); return; }
         b.classList.remove('busy');
-        msg(c === 'limite' ? 'Muitas atualizações na última hora. Tente de novo mais tarde.' : c === 'cancelled' ? 'Atualização cancelada.' : 'Não foi possível pedir a atualização agora. Tente de novo em instantes.');
+        msg(c === 'codigo' ? 'Código de acesso incorreto.' : c === 'limite' ? 'Muitas atualizações na última hora. Tente de novo mais tarde.' : c === 'cancelled' ? 'Atualização cancelada.' : 'Não foi possível pedir a atualização agora. Tente de novo em instantes.');
       }
     };
     b.addEventListener('click', dispara);
     b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); dispara(); } });
   };
-  if (noClaude) liga(async () => {
+  /* Site público (GitHub Pages): relé no Google Apps Script, que guarda o token da tarefa e pede um código de acesso */
+  const RELE = '';   // URL do app da Web do Apps Script (termina em /exec)
+  const pedirRele = async () => {
+    let cod = store.get('portal-cod').c;
+    if (!cod) { cod = (prompt('Código de acesso para atualizar o portal:') || '').trim(); if (!cod) throw { code: 'cancelled' }; }
+    const j = await (await fetch(RELE + '?acao=atualizar&codigo=' + encodeURIComponent(cod))).json();
+    if (j.ok) { store.set('portal-cod', { c: cod }); return Date.now(); }
+    if (j.motivo === 'codigo') { store.set('portal-cod', {}); throw { code: 'codigo' }; }
+    throw { code: j.motivo || 'erro', em: j.ultimo };
+  };
+  if (/github\.io$/.test(location.hostname) && /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(RELE)) liga(pedirRele);
+  else if (noClaude) liga(async () => {
     const mcp = await window.claude.use('mcp'); if (!mcp) throw { code: 'sem_acesso' };
     const s = await mcp.server('Claude Code Remote'); await s.fire_trigger({ trigger_id: TAREFA }); return Date.now();
   });
