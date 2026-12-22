@@ -1,6 +1,66 @@
 {
 "rows": [
 {
+"id": "extra-2000897580127454_1045196648618348",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"titulo": "Sua segunda-feira custa caro quando tudo precisa do seu “ok”.",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-14",
+"hora": "08:56",
+"status": "Fora do plano",
+"realizado_em": "2026-12-14T08:56:37-03:00",
+"realizado_id": "2000897580127454_1045196648618348",
+"link": "https://www.facebook.com/reel/1807551890347912/",
+"titulo_realizado": "Sua segunda-feira custa caro quando tudo precisa do seu “ok”.",
+"alcance": null,
+"visualizacoes": 51.0,
+"metricas": {
+"Impressões": 51.0,
+"Visualizações de vídeo": 1.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+},
+"thumb": "thumbs/2000897580127454_1045196648618348.jpg",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-17898113355436628",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"titulo": "Sua segunda-feira custa caro quando tudo precisa do seu “ok”.",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-14",
+"hora": "08:56",
+"status": "Fora do plano",
+"realizado_em": "2026-12-14T08:56:31-03:00",
+"realizado_id": "17898113355436628",
+"link": "https://www.instagram.com/reel/Dg7ZWa6of8T/",
+"titulo_realizado": "Sua segunda-feira custa caro quando tudo precisa do seu “ok”.",
+"alcance": 143.0,
+"visualizacoes": 181.0,
+"metricas": {
+"Alcance": 143.0,
+"Visualizações": 181.0,
+"Curtidas": 2.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+},
+"thumb": "thumbs/17898113355436628.jpg",
+"thumb_tipo": "post"
+},
+{
 "id": "extra-102535111443034_1762011542603154",
 "perfil": "Nossa Loja",
 "rede": "Facebook",
@@ -52,16 +112,76 @@
 "link": "https://www.instagram.com/reel/Dg8zfDHBOyu/",
 "titulo_realizado": "Clóvis Cavalieri traz neste vídeo uma mensagem importante sobre os ensinamentos de Jesus e",
 "alcance": 6292.0,
-"visualizacoes": 10333.0,
+"visualizacoes": 10336.0,
 "metricas": {
 "Alcance": 6292.0,
-"Visualizações": 10333.0,
-"Curtidas": 954.0,
+"Visualizações": 10336.0,
+"Curtidas": 955.0,
 "Comentários": 42.0,
 "Salvamentos": 28.0,
 "Compartilhamentos": 77.0
 },
 "thumb": "thumbs/18141560293734082.jpg",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-2000897580127454_1046413645163315",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"titulo": "Você já fez as metas de 2027. Agora abre o WhatsApp e olha as decisões que mais voltaram p",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-15",
+"hora": "11:36",
+"status": "Fora do plano",
+"realizado_em": "2026-12-15T11:36:32-03:00",
+"realizado_id": "2000897580127454_1046413645163315",
+"link": "https://www.facebook.com/1034536949684318/posts/1046413645163315",
+"titulo_realizado": "Você já fez as metas de 2027. Agora abre o WhatsApp e olha as decisões que mais voltaram p",
+"alcance": null,
+"visualizacoes": 2.0,
+"metricas": {
+"Impressões": 2.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+},
+"thumb": "thumbs/2000897580127454_1046413645163315.jpg",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-18030575240951244",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Carrossel",
+"titulo": "Você já fez as metas de 2027. Agora abre o WhatsApp e olha as decisões que mais voltaram p",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-15",
+"hora": "11:36",
+"status": "Fora do plano",
+"realizado_em": "2026-12-15T11:36:35-03:00",
+"realizado_id": "18030575240951244",
+"link": "https://www.instagram.com/p/Dg-QhXFBT3n/",
+"titulo_realizado": "Você já fez as metas de 2027. Agora abre o WhatsApp e olha as decisões que mais voltaram p",
+"alcance": 76.0,
+"visualizacoes": 169.0,
+"metricas": {
+"Alcance": 76.0,
+"Visualizações": 169.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+},
+"thumb": "thumbs/18030575240951244.jpg",
 "thumb_tipo": "post"
 },
 {
@@ -387,12 +507,12 @@
 "realizado_id": "18234469252333650",
 "link": "https://www.instagram.com/reel/DhA4YSBNfA7/",
 "titulo_realizado": "O que mudou na segunda edição",
-"alcance": 6813.0,
-"visualizacoes": 10920.0,
+"alcance": 6831.0,
+"visualizacoes": 10945.0,
 "metricas": {
-"Alcance": 6813.0,
-"Visualizações": 10920.0,
-"Curtidas": 956.0,
+"Alcance": 6831.0,
+"Visualizações": 10945.0,
+"Curtidas": 957.0,
 "Comentários": 51.0,
 "Salvamentos": 37.0,
 "Compartilhamentos": 97.0
@@ -426,6 +546,66 @@
 "thumb": "thumbs/102535111443034_1763018372502471.jpg",
 "drive": "1OwlRDTq2ABPSmW2Rut79wdmDAUGm9Bfl",
 "thumb_tipo": "arte"
+},
+{
+"id": "extra-2000897580127454_1047789421692404",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"titulo": "Presença não se compra no excesso.",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-16",
+"hora": "18:50",
+"status": "Fora do plano",
+"realizado_em": "2026-12-16T18:50:25-03:00",
+"realizado_id": "2000897580127454_1047789421692404",
+"link": "https://www.facebook.com/reel/2274036153183874/",
+"titulo_realizado": "Presença não se compra no excesso.",
+"alcance": null,
+"visualizacoes": 7.0,
+"metricas": {
+"Impressões": 7.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+},
+"thumb": "",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-17920107957589375",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"titulo": "Presença não se compra no excesso.",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-16",
+"hora": "18:50",
+"status": "Fora do plano",
+"realizado_em": "2026-12-16T18:50:30-03:00",
+"realizado_id": "17920107957589375",
+"link": "https://www.instagram.com/reel/DhBm7h2Eugw/",
+"titulo_realizado": "Presença não se compra no excesso.",
+"alcance": 51.0,
+"visualizacoes": 76.0,
+"metricas": {
+"Alcance": 51.0,
+"Visualizações": 76.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+},
+"thumb": "",
+"thumb_tipo": "post"
 },
 {
 "id": "No-Fa-story-202612161900-Bus",
@@ -627,11 +807,11 @@
 "realizado_id": "18013164165006544",
 "link": "https://www.instagram.com/reel/DhDATrXzoZ8/",
 "titulo_realizado": "Um presente de Natal para a família",
-"alcance": 1512.0,
-"visualizacoes": 1978.0,
+"alcance": 1514.0,
+"visualizacoes": 1981.0,
 "metricas": {
-"Alcance": 1512.0,
-"Visualizações": 1978.0,
+"Alcance": 1514.0,
+"Visualizações": 1981.0,
 "Curtidas": 102.0,
 "Comentários": 3.0,
 "Salvamentos": 1.0,
@@ -764,6 +944,36 @@
 "thumb_tipo": "post"
 },
 {
+"id": "extra-18068185754717229",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"titulo": "Se você vai esperar o Brasil ficar estável pra planejar o futuro da sua empresa, em que an",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-17",
+"hora": "12:55",
+"status": "Fora do plano",
+"realizado_em": "2026-12-17T12:55:40-03:00",
+"realizado_id": "18068185754717229",
+"link": "https://www.instagram.com/reel/DhDiyPOIrUh/",
+"titulo_realizado": "Se você vai esperar o Brasil ficar estável pra planejar o futuro da sua empresa, em que an",
+"alcance": 95.0,
+"visualizacoes": 117.0,
+"metricas": {
+"Alcance": 95.0,
+"Visualizações": 117.0,
+"Curtidas": 3.0,
+"Comentários": 1.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 1.0
+},
+"thumb": "thumbs/18068185754717229.jpg",
+"thumb_tipo": "post"
+},
+{
 "id": "Pr-Fa-feed-202612171300-Fac",
 "perfil": "Prosperar",
 "rede": "Facebook",
@@ -815,11 +1025,11 @@
 "realizado_id": "17897126478653374",
 "link": "https://www.instagram.com/reel/DhDkUBpNHrF/",
 "titulo_realizado": "Quem você julgou hoje?",
-"alcance": 481.0,
-"visualizacoes": 718.0,
+"alcance": 484.0,
+"visualizacoes": 720.0,
 "metricas": {
-"Alcance": 481.0,
-"Visualizações": 718.0,
+"Alcance": 484.0,
+"Visualizações": 720.0,
 "Curtidas": 41.0,
 "Comentários": 1.0,
 "Salvamentos": 1.0,
@@ -914,11 +1124,11 @@
 "realizado_id": "17940686967413176",
 "link": "https://www.instagram.com/reel/DhEJilAKOgM/",
 "titulo_realizado": "Quem tem liberdade para dizer a você que você errou?",
-"alcance": 298.0,
-"visualizacoes": 382.0,
+"alcance": 299.0,
+"visualizacoes": 383.0,
 "metricas": {
-"Alcance": 298.0,
-"Visualizações": 382.0,
+"Alcance": 299.0,
+"Visualizações": 383.0,
 "Curtidas": 14.0,
 "Comentários": 0.0,
 "Salvamentos": 0.0,
@@ -1084,12 +1294,12 @@
 "realizado_id": "18116982250882568",
 "link": "https://www.instagram.com/reel/DhEWH-ataak/",
 "titulo_realizado": "Quem você julgou hoje?",
-"alcance": 1378.0,
-"visualizacoes": 1707.0,
+"alcance": 1380.0,
+"visualizacoes": 1712.0,
 "metricas": {
-"Alcance": 1378.0,
-"Visualizações": 1707.0,
-"Curtidas": 120.0,
+"Alcance": 1380.0,
+"Visualizações": 1712.0,
+"Curtidas": 121.0,
 "Comentários": 0.0,
 "Salvamentos": 9.0,
 "Compartilhamentos": 9.0
@@ -1118,10 +1328,10 @@
 "link": "https://www.instagram.com/p/DhEXNxhFjdl/",
 "titulo_realizado": "De onde vinha a luz que acendeu o céu de Belém?",
 "alcance": 1173.0,
-"visualizacoes": 2768.0,
+"visualizacoes": 2774.0,
 "metricas": {
 "Alcance": 1173.0,
-"Visualizações": 2768.0,
+"Visualizações": 2774.0,
 "Curtidas": 121.0,
 "Comentários": 1.0,
 "Salvamentos": 3.0,
@@ -1287,11 +1497,11 @@
 "realizado_id": "18175033720475672",
 "link": "https://www.instagram.com/reel/DhGB7LJJhO_/",
 "titulo_realizado": "O exemplo que atravessa gerações",
-"alcance": 521.0,
-"visualizacoes": 713.0,
+"alcance": 522.0,
+"visualizacoes": 714.0,
 "metricas": {
-"Alcance": 521.0,
-"Visualizações": 713.0,
+"Alcance": 522.0,
+"Visualizações": 714.0,
 "Curtidas": 51.0,
 "Comentários": 3.0,
 "Salvamentos": 0.0,
@@ -1385,12 +1595,12 @@
 "realizado_id": "18117221060147144",
 "link": "https://www.instagram.com/reel/DhGHb2msJeo/",
 "titulo_realizado": "Se alguém seguisse o seu exemplo, aonde chegaria?",
-"alcance": 661.0,
-"visualizacoes": 1054.0,
+"alcance": 664.0,
+"visualizacoes": 1057.0,
 "metricas": {
-"Alcance": 661.0,
-"Visualizações": 1054.0,
-"Curtidas": 54.0,
+"Alcance": 664.0,
+"Visualizações": 1057.0,
+"Curtidas": 55.0,
 "Comentários": 0.0,
 "Salvamentos": 2.0,
 "Compartilhamentos": 2.0
@@ -1451,11 +1661,11 @@
 "realizado_id": "18484376152138631",
 "link": "https://www.instagram.com/reel/DhGIzp6MKNX/",
 "titulo_realizado": "Natal, tempo de lembrar Jesus",
-"alcance": 1046.0,
-"visualizacoes": 1591.0,
+"alcance": 1054.0,
+"visualizacoes": 1604.0,
 "metricas": {
-"Alcance": 1046.0,
-"Visualizações": 1591.0,
+"Alcance": 1054.0,
+"Visualizações": 1604.0,
 "Curtidas": 130.0,
 "Comentários": 1.0,
 "Salvamentos": 2.0,
@@ -1549,11 +1759,11 @@
 "realizado_id": "18030488546941553",
 "link": "https://www.instagram.com/p/DhGuRP-CZJh/",
 "titulo_realizado": "Já aconteceu de você acertar o que ia responder e errar o que a pessoa queria dizer?",
-"alcance": 403.0,
-"visualizacoes": 1005.0,
+"alcance": 406.0,
+"visualizacoes": 1010.0,
 "metricas": {
-"Alcance": 403.0,
-"Visualizações": 1005.0,
+"Alcance": 406.0,
+"Visualizações": 1010.0,
 "Curtidas": 23.0,
 "Comentários": 0.0,
 "Salvamentos": 0.0,
@@ -1719,17 +1929,77 @@
 "realizado_id": "17906860749612013",
 "link": "https://www.instagram.com/reel/DhG8CZkh6jq/",
 "titulo_realizado": "🔊 Aumente o som. Dá pra ouvir uma estampa?",
-"alcance": 828.0,
-"visualizacoes": 1299.0,
+"alcance": 831.0,
+"visualizacoes": 1305.0,
 "metricas": {
-"Alcance": 828.0,
-"Visualizações": 1299.0,
+"Alcance": 831.0,
+"Visualizações": 1305.0,
 "Curtidas": 59.0,
 "Comentários": 0.0,
 "Salvamentos": 1.0,
 "Compartilhamentos": 1.0
 },
 "thumb": "thumbs/17906860749612013.jpg",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-2000897580127454_1050432624761417",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"titulo": "A inteligência artificial não vai salvar uma empresa que não sabe para onde está indo.",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-19",
+"hora": "08:57",
+"status": "Fora do plano",
+"realizado_em": "2026-12-19T08:57:42-03:00",
+"realizado_id": "2000897580127454_1050432624761417",
+"link": "https://www.facebook.com/reel/1188468727452257/",
+"titulo_realizado": "A inteligência artificial não vai salvar uma empresa que não sabe para onde está indo.",
+"alcance": null,
+"visualizacoes": 12.0,
+"metricas": {
+"Impressões": 12.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+},
+"thumb": "thumbs/2000897580127454_1050432624761417.jpg",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-18131460190931938",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"titulo": "A inteligência artificial não vai salvar uma empresa que não sabe para onde está indo.",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-19",
+"hora": "08:57",
+"status": "Fora do plano",
+"realizado_em": "2026-12-19T08:57:45-03:00",
+"realizado_id": "18131460190931938",
+"link": "https://www.instagram.com/reel/DhIRdSbDGTC/",
+"titulo_realizado": "A inteligência artificial não vai salvar uma empresa que não sabe para onde está indo.",
+"alcance": 72.0,
+"visualizacoes": 110.0,
+"metricas": {
+"Alcance": 72.0,
+"Visualizações": 110.0,
+"Curtidas": 2.0,
+"Comentários": 1.0,
+"Salvamentos": 2.0,
+"Compartilhamentos": 0.0
+},
+"thumb": "thumbs/18131460190931938.jpg",
 "thumb_tipo": "post"
 },
 {
@@ -1888,12 +2158,12 @@
 "realizado_id": "17967690975235233",
 "link": "https://www.instagram.com/reel/DhIsNWWypA2/",
 "titulo_realizado": "Seguiram uma estrela. Encontraram o Caminho.",
-"alcance": 2556.0,
-"visualizacoes": 3972.0,
+"alcance": 2580.0,
+"visualizacoes": 4011.0,
 "metricas": {
-"Alcance": 2556.0,
-"Visualizações": 3972.0,
-"Curtidas": 366.0,
+"Alcance": 2580.0,
+"Visualizações": 4011.0,
+"Curtidas": 370.0,
 "Comentários": 8.0,
 "Salvamentos": 11.0,
 "Compartilhamentos": 36.0
@@ -1921,18 +2191,108 @@
 "realizado_id": "18176142382478335",
 "link": "https://www.instagram.com/p/DhItmZnFrvG/",
 "titulo_realizado": "Onde começa uma oração?",
-"alcance": 1930.0,
-"visualizacoes": 4134.0,
+"alcance": 2038.0,
+"visualizacoes": 4327.0,
 "metricas": {
-"Alcance": 1930.0,
-"Visualizações": 4134.0,
-"Curtidas": 167.0,
+"Alcance": 2038.0,
+"Visualizações": 4327.0,
+"Curtidas": 183.0,
 "Comentários": 0.0,
 "Salvamentos": 18.0,
 "Compartilhamentos": 17.0
 },
 "thumb": "thumbs/18176142382478335.jpg",
 "drive": "1vlyYd-UHMXjsn1hZXCuFWQFPE0uesBD4",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-18127179151945919",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Imagem",
+"titulo": "O futuro de uma empresa é construído e saber fazer isso dentro de um cenário de incertezas",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-19",
+"hora": "13:17",
+"status": "Fora do plano",
+"realizado_em": "2026-12-19T13:17:38-03:00",
+"realizado_id": "18127179151945919",
+"link": "https://www.instagram.com/p/DhIvQVFoj7f/",
+"titulo_realizado": "O futuro de uma empresa é construído e saber fazer isso dentro de um cenário de incertezas",
+"alcance": 858.0,
+"visualizacoes": 1417.0,
+"metricas": {
+"Alcance": 858.0,
+"Visualizações": 1417.0,
+"Curtidas": 13.0,
+"Comentários": 4.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 2.0
+},
+"thumb": "thumbs/18127179151945919.jpg",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-2000897580127454_1050731784731501",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"titulo": "Seu cliente está em vários lugares. Mas será que a sua equipe comercial está onde ele está",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-19",
+"hora": "15:00",
+"status": "Fora do plano",
+"realizado_em": "2026-12-19T15:00:27-03:00",
+"realizado_id": "2000897580127454_1050731784731501",
+"link": "https://www.facebook.com/reel/1533807155231527/",
+"titulo_realizado": "Seu cliente está em vários lugares. Mas será que a sua equipe comercial está onde ele está",
+"alcance": null,
+"visualizacoes": 31.0,
+"metricas": {
+"Impressões": 31.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+},
+"thumb": "thumbs/2000897580127454_1050731784731501.jpg",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-18141268153676531",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"titulo": "Seu cliente está em vários lugares. Mas será que a sua equipe comercial está onde ele está",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-19",
+"hora": "15:00",
+"status": "Fora do plano",
+"realizado_em": "2026-12-19T15:00:54-03:00",
+"realizado_id": "18141268153676531",
+"link": "https://www.instagram.com/reel/DhI7BX3FDcr/",
+"titulo_realizado": "Seu cliente está em vários lugares. Mas será que a sua equipe comercial está onde ele está",
+"alcance": 43.0,
+"visualizacoes": 66.0,
+"metricas": {
+"Alcance": 43.0,
+"Visualizações": 66.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+},
+"thumb": "thumbs/18141268153676531.jpg",
 "thumb_tipo": "post"
 },
 {
@@ -2018,12 +2378,12 @@
 "realizado_id": "18511235320103421",
 "link": "https://www.instagram.com/reel/DhJTHHCN3bQ/",
 "titulo_realizado": "“Como vai, príncipe? E o Reinado, prosperando?”",
-"alcance": 7054.0,
-"visualizacoes": 12883.0,
+"alcance": 7135.0,
+"visualizacoes": 13092.0,
 "metricas": {
-"Alcance": 7054.0,
-"Visualizações": 12883.0,
-"Curtidas": 1126.0,
+"Alcance": 7135.0,
+"Visualizações": 13092.0,
+"Curtidas": 1147.0,
 "Comentários": 4.0,
 "Salvamentos": 81.0,
 "Compartilhamentos": 139.0
@@ -2133,6 +2493,126 @@
 "metricas": {},
 "thumb": "thumbs/arte-rei03.jpg",
 "drive": "1xrPjnbDoaj0Xmhx5y19WqckvfaB2GPX8",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-2000897580127454_1050879104716769",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"titulo": "O planejamento não pode se tornar uma desculpa sofisticada para não executar.",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-19",
+"hora": "19:01",
+"status": "Fora do plano",
+"realizado_em": "2026-12-19T19:01:01-03:00",
+"realizado_id": "2000897580127454_1050879104716769",
+"link": "https://www.facebook.com/reel/1071064712688539/",
+"titulo_realizado": "O planejamento não pode se tornar uma desculpa sofisticada para não executar.",
+"alcance": null,
+"visualizacoes": 40.0,
+"metricas": {
+"Impressões": 40.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+},
+"thumb": "thumbs/2000897580127454_1050879104716769.jpg",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-18119702267125545",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"titulo": "O planejamento não pode se tornar uma desculpa sofisticada para não executar.",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-19",
+"hora": "19:01",
+"status": "Fora do plano",
+"realizado_em": "2026-12-19T19:01:41-03:00",
+"realizado_id": "18119702267125545",
+"link": "https://www.instagram.com/reel/DhJWkFDir30/",
+"titulo_realizado": "O planejamento não pode se tornar uma desculpa sofisticada para não executar.",
+"alcance": 56.0,
+"visualizacoes": 73.0,
+"metricas": {
+"Alcance": 56.0,
+"Visualizações": 73.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+},
+"thumb": "thumbs/18119702267125545.jpg",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-2000897580127454_1051376431333703",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"titulo": "Quanto dinheiro você está deixando de ganhar por ocupar o seu tempo com tarefas que outra ",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-20",
+"hora": "08:00",
+"status": "Fora do plano",
+"realizado_em": "2026-12-20T08:00:49-03:00",
+"realizado_id": "2000897580127454_1051376431333703",
+"link": "https://www.facebook.com/reel/1325511166411254/",
+"titulo_realizado": "Quanto dinheiro você está deixando de ganhar por ocupar o seu tempo com tarefas que outra ",
+"alcance": null,
+"visualizacoes": 118.0,
+"metricas": {
+"Impressões": 118.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+},
+"thumb": "thumbs/2000897580127454_1051376431333703.jpg",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-18119080685168454",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"titulo": "Quanto dinheiro você está deixando de ganhar por ocupar o seu tempo com tarefas que outra ",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-20",
+"hora": "08:01",
+"status": "Fora do plano",
+"realizado_em": "2026-12-20T08:01:13-03:00",
+"realizado_id": "18119080685168454",
+"link": "https://www.instagram.com/reel/DhKvyvpknVw/",
+"titulo_realizado": "Quanto dinheiro você está deixando de ganhar por ocupar o seu tempo com tarefas que outra ",
+"alcance": 63.0,
+"visualizacoes": 86.0,
+"metricas": {
+"Alcance": 63.0,
+"Visualizações": 86.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 1.0,
+"Compartilhamentos": 0.0
+},
+"thumb": "thumbs/18119080685168454.jpg",
 "thumb_tipo": "post"
 },
 {
@@ -2273,6 +2753,36 @@
 "thumb_tipo": "post"
 },
 {
+"id": "extra-2000897580127454_1051573074647372",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"titulo": "De que adianta analisar onde sua empresa está se você ainda não definiu onde quer chegar?",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-20",
+"hora": "12:00",
+"status": "Fora do plano",
+"realizado_em": "2026-12-20T12:00:56-03:00",
+"realizado_id": "2000897580127454_1051573074647372",
+"link": "https://www.facebook.com/reel/1749116200121622/",
+"titulo_realizado": "De que adianta analisar onde sua empresa está se você ainda não definiu onde quer chegar?",
+"alcance": null,
+"visualizacoes": 204.0,
+"metricas": {
+"Impressões": 204.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+},
+"thumb": "thumbs/2000897580127454_1051573074647372.jpg",
+"thumb_tipo": "post"
+},
+{
 "id": "No-In-feed-202612201200-Age",
 "perfil": "Nossa Loja",
 "rede": "Instagram",
@@ -2291,18 +2801,48 @@
 "realizado_id": "18095638685711514",
 "link": "https://www.instagram.com/reel/DhLLap9xHhF/",
 "titulo_realizado": "A história por trás da legalização",
-"alcance": 951.0,
-"visualizacoes": 1380.0,
+"alcance": 961.0,
+"visualizacoes": 1390.0,
 "metricas": {
-"Alcance": 951.0,
-"Visualizações": 1380.0,
-"Curtidas": 86.0,
+"Alcance": 961.0,
+"Visualizações": 1390.0,
+"Curtidas": 87.0,
 "Comentários": 0.0,
 "Salvamentos": 1.0,
 "Compartilhamentos": 1.0
 },
 "thumb": "thumbs/18095638685711514.jpg",
 "drive": "1ikxxRt3lngNMNT2q-s1TbuFptKD8Owtx",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-18149800231609954",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"titulo": "De que adianta analisar onde sua empresa está se você ainda não definiu onde quer chegar?",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-20",
+"hora": "12:01",
+"status": "Fora do plano",
+"realizado_em": "2026-12-20T12:01:29-03:00",
+"realizado_id": "18149800231609954",
+"link": "https://www.instagram.com/reel/DhLLRb6ju-K/",
+"titulo_realizado": "De que adianta analisar onde sua empresa está se você ainda não definiu onde quer chegar?",
+"alcance": 78.0,
+"visualizacoes": 104.0,
+"metricas": {
+"Alcance": 78.0,
+"Visualizações": 104.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+},
+"thumb": "thumbs/18149800231609954.jpg",
 "thumb_tipo": "post"
 },
 {
@@ -2324,14 +2864,14 @@
 "realizado_id": "18651190225028943",
 "link": "https://www.instagram.com/p/DhLSLd9FO2r/",
 "titulo_realizado": "Entre tantas estrelas, como saber qual seguir?",
-"alcance": 3624.0,
-"visualizacoes": 7198.0,
+"alcance": 3770.0,
+"visualizacoes": 7511.0,
 "metricas": {
-"Alcance": 3624.0,
-"Visualizações": 7198.0,
-"Curtidas": 422.0,
+"Alcance": 3770.0,
+"Visualizações": 7511.0,
+"Curtidas": 445.0,
 "Comentários": 1.0,
-"Salvamentos": 21.0,
+"Salvamentos": 23.0,
 "Compartilhamentos": 26.0
 },
 "thumb": "thumbs/18651190225028943.jpg",
@@ -2461,6 +3001,66 @@
 "thumb_tipo": "post"
 },
 {
+"id": "extra-2000897580127454_1051909731280373",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"titulo": "Enquanto você procura uma fórmula revolucionária para aumentar o faturamento, talvez estej",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-20",
+"hora": "20:00",
+"status": "Fora do plano",
+"realizado_em": "2026-12-20T20:00:45-03:00",
+"realizado_id": "2000897580127454_1051909731280373",
+"link": "https://www.facebook.com/reel/1695157972353416/",
+"titulo_realizado": "Enquanto você procura uma fórmula revolucionária para aumentar o faturamento, talvez estej",
+"alcance": null,
+"visualizacoes": 208.0,
+"metricas": {
+"Impressões": 208.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+},
+"thumb": "thumbs/2000897580127454_1051909731280373.jpg",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-18169593913489587",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"titulo": "Enquanto você procura uma fórmula revolucionária para aumentar o faturamento, talvez estej",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-20",
+"hora": "20:01",
+"status": "Fora do plano",
+"realizado_em": "2026-12-20T20:01:18-03:00",
+"realizado_id": "18169593913489587",
+"link": "https://www.instagram.com/reel/DhMCMdyAE8A/",
+"titulo_realizado": "Enquanto você procura uma fórmula revolucionária para aumentar o faturamento, talvez estej",
+"alcance": 65.0,
+"visualizacoes": 79.0,
+"metricas": {
+"Alcance": 65.0,
+"Visualizações": 79.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+},
+"thumb": "thumbs/18169593913489587.jpg",
+"thumb_tipo": "post"
+},
+{
 "id": "No-Fa-feed-202612202030-Bus",
 "perfil": "Nossa Loja",
 "rede": "Facebook",
@@ -2512,18 +3112,48 @@
 "realizado_id": "17983924650135829",
 "link": "https://www.instagram.com/p/DhMFjdYyL8N/",
 "titulo_realizado": "Você reparou no pássaro. Mas viu o que tem nas costas? 👀",
-"alcance": 2132.0,
-"visualizacoes": 5654.0,
+"alcance": 2152.0,
+"visualizacoes": 5744.0,
 "metricas": {
-"Alcance": 2132.0,
-"Visualizações": 5654.0,
-"Curtidas": 109.0,
+"Alcance": 2152.0,
+"Visualizações": 5744.0,
+"Curtidas": 110.0,
 "Comentários": 0.0,
 "Salvamentos": 3.0,
 "Compartilhamentos": 3.0
 },
 "thumb": "thumbs/17983924650135829.jpg",
 "drive": "",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-18006873093042181",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Carrossel",
+"titulo": "Se tem uma coisa que eu considero dever de pai e mãe é criar memórias com os filhos. É iss",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-20",
+"hora": "22:33",
+"status": "Fora do plano",
+"realizado_em": "2026-12-20T22:33:29-03:00",
+"realizado_id": "18006873093042181",
+"link": "https://www.instagram.com/p/DhMTq9OEeRD/",
+"titulo_realizado": "Se tem uma coisa que eu considero dever de pai e mãe é criar memórias com os filhos. É iss",
+"alcance": 142.0,
+"visualizacoes": 315.0,
+"metricas": {
+"Alcance": 142.0,
+"Visualizações": 315.0,
+"Curtidas": 12.0,
+"Comentários": 1.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+},
+"thumb": "thumbs/18006873093042181.jpg",
 "thumb_tipo": "post"
 },
 {
@@ -2575,11 +3205,11 @@
 "realizado_id": "2540528056356254",
 "link": "",
 "titulo_realizado": "Story",
-"alcance": 31.0,
-"visualizacoes": 32.0,
+"alcance": 34.0,
+"visualizacoes": 35.0,
 "metricas": {
-"Alcance": 31.0,
-"Visualizações": 32.0
+"Alcance": 34.0,
+"Visualizações": 35.0
 },
 "thumb": "thumbs/2540528056356254.jpg",
 "thumb_tipo": "post"
@@ -2603,18 +3233,78 @@
 "realizado_id": "17892540990622192",
 "link": "https://www.instagram.com/reel/DhN1yvmhVT6/",
 "titulo_realizado": "Apresentação do livro",
-"alcance": 1820.0,
-"visualizacoes": 2909.0,
+"alcance": 1877.0,
+"visualizacoes": 2989.0,
 "metricas": {
-"Alcance": 1820.0,
-"Visualizações": 2909.0,
-"Curtidas": 162.0,
+"Alcance": 1877.0,
+"Visualizações": 2989.0,
+"Curtidas": 166.0,
 "Comentários": 0.0,
 "Salvamentos": 6.0,
 "Compartilhamentos": 2.0
 },
 "thumb": "thumbs/17892540990622192.jpg",
 "drive": "",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-2000897580127454_1052652957872717",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"titulo": "Talvez o problema não seja a nova geração. Talvez seja a sua empresa tentando liderar pess",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-21",
+"hora": "13:52",
+"status": "Fora do plano",
+"realizado_em": "2026-12-21T13:52:45-03:00",
+"realizado_id": "2000897580127454_1052652957872717",
+"link": "https://www.facebook.com/reel/1175862561828735/",
+"titulo_realizado": "Talvez o problema não seja a nova geração. Talvez seja a sua empresa tentando liderar pess",
+"alcance": null,
+"visualizacoes": 63.0,
+"metricas": {
+"Impressões": 63.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+},
+"thumb": "thumbs/2000897580127454_1052652957872717.jpg",
+"thumb_tipo": "post"
+},
+{
+"id": "extra-18121781339602800",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"titulo": "Talvez o problema não seja a nova geração. Talvez seja a sua empresa tentando liderar pess",
+"produto": "",
+"produtos": [],
+"origem": "Fora do plano",
+"previsto_em": "",
+"data": "2026-12-21",
+"hora": "13:52",
+"status": "Fora do plano",
+"realizado_em": "2026-12-21T13:52:54-03:00",
+"realizado_id": "18121781339602800",
+"link": "https://www.instagram.com/reel/DhN80JhAtNa/",
+"titulo_realizado": "Talvez o problema não seja a nova geração. Talvez seja a sua empresa tentando liderar pess",
+"alcance": 54.0,
+"visualizacoes": 75.0,
+"metricas": {
+"Alcance": 54.0,
+"Visualizações": 75.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 1.0
+},
+"thumb": "thumbs/18121781339602800.jpg",
 "thumb_tipo": "post"
 },
 {
@@ -2636,11 +3326,11 @@
 "realizado_id": "1685517336400476",
 "link": "",
 "titulo_realizado": "Story",
-"alcance": 17.0,
-"visualizacoes": 17.0,
+"alcance": 20.0,
+"visualizacoes": 20.0,
 "metricas": {
-"Alcance": 17.0,
-"Visualizações": 17.0
+"Alcance": 20.0,
+"Visualizações": 20.0
 },
 "thumb": "thumbs/1685517336400476.jpg",
 "drive": "1fo9UaJxXWkcIJWs6c9VJ0T4gUf9y3Ds3",
@@ -2665,14 +3355,14 @@
 "realizado_id": "18082315532438079",
 "link": "https://www.instagram.com/stories/nossalojaudv/4057321268467023710",
 "titulo_realizado": "Story",
-"alcance": 224.0,
-"visualizacoes": 250.0,
+"alcance": 235.0,
+"visualizacoes": 267.0,
 "metricas": {
-"Alcance": 224.0,
-"Visualizações": 250.0,
+"Alcance": 235.0,
+"Visualizações": 267.0,
 "Respostas": 0.0,
 "Compartilhamentos": 0.0,
-"Interações": 5.0
+"Interações": 6.0
 },
 "thumb": "thumbs/18082315532438079.jpg",
 "drive": "1fo9UaJxXWkcIJWs6c9VJ0T4gUf9y3Ds3",
@@ -2726,11 +3416,11 @@
 "realizado_id": "18131865166933077",
 "link": "https://www.instagram.com/stories/prosperar.negocios/4057321283265330581",
 "titulo_realizado": "Story",
-"alcance": 109.0,
-"visualizacoes": 130.0,
+"alcance": 121.0,
+"visualizacoes": 145.0,
 "metricas": {
-"Alcance": 109.0,
-"Visualizações": 130.0,
+"Alcance": 121.0,
+"Visualizações": 145.0,
 "Respostas": 0.0,
 "Compartilhamentos": 0.0,
 "Interações": 2.0
@@ -2823,14 +3513,14 @@
 "realizado_id": "18123284260792670",
 "link": "https://www.instagram.com/reel/DhOqWUetgO2/",
 "titulo_realizado": "Se alguém seguisse o seu exemplo, aonde chegaria?",
-"alcance": 324.0,
-"visualizacoes": 471.0,
+"alcance": 360.0,
+"visualizacoes": 529.0,
 "metricas": {
-"Alcance": 324.0,
-"Visualizações": 471.0,
-"Curtidas": 13.0,
+"Alcance": 360.0,
+"Visualizações": 529.0,
+"Curtidas": 19.0,
 "Comentários": 0.0,
-"Salvamentos": 0.0,
+"Salvamentos": 1.0,
 "Compartilhamentos": 0.0
 },
 "thumb": "thumbs/arte-extrailer.jpg",
@@ -2854,11 +3544,11 @@
 "realizado_id": "18137861968689765",
 "link": "https://www.instagram.com/stories/prosperar.negocios/4057493851052197389",
 "titulo_realizado": "Story",
-"alcance": 57.0,
-"visualizacoes": 60.0,
+"alcance": 72.0,
+"visualizacoes": 81.0,
 "metricas": {
-"Alcance": 57.0,
-"Visualizações": 60.0,
+"Alcance": 72.0,
+"Visualizações": 81.0,
 "Respostas": 0.0,
 "Compartilhamentos": 0.0,
 "Interações": 0.0
@@ -2911,11 +3601,11 @@
 "realizado_id": "1029175926439166",
 "link": "",
 "titulo_realizado": "Story",
-"alcance": 2.0,
-"visualizacoes": 2.0,
+"alcance": 5.0,
+"visualizacoes": 5.0,
 "metricas": {
-"Alcance": 2.0,
-"Visualizações": 2.0
+"Alcance": 5.0,
+"Visualizações": 5.0
 },
 "thumb": "thumbs/1029175926439166.jpg",
 "drive": "",
@@ -2940,11 +3630,11 @@
 "realizado_id": "18122299361591326",
 "link": "https://www.instagram.com/stories/nossalojaudv/4057714006852361221",
 "titulo_realizado": "Story",
-"alcance": 51.0,
-"visualizacoes": 74.0,
+"alcance": 97.0,
+"visualizacoes": 116.0,
 "metricas": {
-"Alcance": 51.0,
-"Visualizações": 74.0,
+"Alcance": 97.0,
+"Visualizações": 116.0,
 "Respostas": 0.0,
 "Compartilhamentos": 0.0,
 "Interações": 0.0
@@ -3001,11 +3691,11 @@
 "realizado_id": "18152054314575207",
 "link": "https://www.instagram.com/stories/prosperar.negocios/4057713926161459151",
 "titulo_realizado": "Story",
-"alcance": 26.0,
-"visualizacoes": 32.0,
+"alcance": 42.0,
+"visualizacoes": 53.0,
 "metricas": {
-"Alcance": 26.0,
-"Visualizações": 32.0,
+"Alcance": 42.0,
+"Visualizações": 53.0,
 "Respostas": 0.0,
 "Compartilhamentos": 0.0,
 "Interações": 0.0
@@ -7969,6 +8659,110 @@
 "origem": "Business Suite",
 "previsto_em": "2027-01-17T19:00:00-03:00",
 "data": "2027-01-17",
+"hora": "19:00",
+"status": "Agendado",
+"realizado_em": "",
+"realizado_id": "",
+"link": "",
+"titulo_realizado": "",
+"alcance": null,
+"visualizacoes": null,
+"metricas": {},
+"thumb": "",
+"drive": "",
+"thumb_tipo": "arte"
+},
+{
+"id": "No-Fa-story-202701181900-Bus",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Story",
+"titulo": "Story Mestre Adamir com link (01)",
+"produto": "Mestre Adamir",
+"produtos": [
+"Mestre Adamir"
+],
+"origem": "Business Suite",
+"previsto_em": "2027-01-18T19:00:00-03:00",
+"data": "2027-01-18",
+"hora": "19:00",
+"status": "Agendado",
+"realizado_em": "",
+"realizado_id": "",
+"link": "",
+"titulo_realizado": "",
+"alcance": null,
+"visualizacoes": null,
+"metricas": {},
+"thumb": "",
+"drive": "",
+"thumb_tipo": "arte"
+},
+{
+"id": "No-In-story-202701181900-Bus",
+"perfil": "Nossa Loja",
+"rede": "Instagram",
+"formato": "Story",
+"titulo": "Story Mestre Adamir com link (01)",
+"produto": "Mestre Adamir",
+"produtos": [
+"Mestre Adamir"
+],
+"origem": "Business Suite",
+"previsto_em": "2027-01-18T19:00:00-03:00",
+"data": "2027-01-18",
+"hora": "19:00",
+"status": "Agendado",
+"realizado_em": "",
+"realizado_id": "",
+"link": "",
+"titulo_realizado": "",
+"alcance": null,
+"visualizacoes": null,
+"metricas": {},
+"thumb": "",
+"drive": "",
+"thumb_tipo": "arte"
+},
+{
+"id": "Pr-Fa-story-202701181900-Bus",
+"perfil": "Prosperar",
+"rede": "Facebook",
+"formato": "Story",
+"titulo": "Story Mestre Adamir com link (01)",
+"produto": "Mestre Adamir",
+"produtos": [
+"Mestre Adamir"
+],
+"origem": "Business Suite",
+"previsto_em": "2027-01-18T19:00:00-03:00",
+"data": "2027-01-18",
+"hora": "19:00",
+"status": "Agendado",
+"realizado_em": "",
+"realizado_id": "",
+"link": "",
+"titulo_realizado": "",
+"alcance": null,
+"visualizacoes": null,
+"metricas": {},
+"thumb": "",
+"drive": "",
+"thumb_tipo": "arte"
+},
+{
+"id": "Pr-In-story-202701181900-Bus",
+"perfil": "Prosperar",
+"rede": "Instagram",
+"formato": "Story",
+"titulo": "Story Mestre Adamir com link (01)",
+"produto": "Mestre Adamir",
+"produtos": [
+"Mestre Adamir"
+],
+"origem": "Business Suite",
+"previsto_em": "2027-01-18T19:00:00-03:00",
+"data": "2027-01-18",
 "hora": "19:00",
 "status": "Agendado",
 "realizado_em": "",
@@ -15715,9 +16509,9 @@
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 515.0,
-"inter": 28.0,
-"seg": 2804.0
+"views": 356.0,
+"inter": 2.0,
+"seg": 478.0
 },
 {
 "d": "2026-11-23",
@@ -15750,14 +16544,24 @@
 "contas": 34.0
 },
 {
+"d": "2026-11-23",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 3.0,
+"alcance": 1119.0,
+"views": 1741.0,
+"inter": 147.0,
+"contas": 127.0
+},
+{
 "d": "2026-11-24",
 "p": "Nossa Loja",
 "r": "Facebook",
 "novos": 2.0,
 "alcance": null,
-"views": 439.0,
-"inter": 26.0,
-"seg": 2805.0
+"views": 419.0,
+"inter": 4.0,
+"seg": 480.0
 },
 {
 "d": "2026-11-24",
@@ -15790,14 +16594,24 @@
 "contas": 62.0
 },
 {
+"d": "2026-11-24",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 4.0,
+"alcance": 1236.0,
+"views": 1761.0,
+"inter": 153.0,
+"contas": 131.0
+},
+{
 "d": "2026-11-25",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 2.0,
+"novos": 1.0,
 "alcance": null,
-"views": 293.0,
-"inter": 19.0,
-"seg": 2807.0
+"views": 386.0,
+"inter": 4.0,
+"seg": 480.0
 },
 {
 "d": "2026-11-25",
@@ -15830,14 +16644,24 @@
 "contas": 71.0
 },
 {
+"d": "2026-11-25",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 1.0,
+"alcance": 1203.0,
+"views": 1745.0,
+"inter": 138.0,
+"contas": 120.0
+},
+{
 "d": "2026-11-26",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 3.0,
+"novos": 0.0,
 "alcance": null,
-"views": 421.0,
-"inter": 10.0,
-"seg": 2810.0
+"views": 255.0,
+"inter": 0.0,
+"seg": 480.0
 },
 {
 "d": "2026-11-26",
@@ -15870,14 +16694,24 @@
 "contas": 807.0
 },
 {
+"d": "2026-11-26",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 6.0,
+"alcance": 1430.0,
+"views": 2281.0,
+"inter": 160.0,
+"contas": 141.0
+},
+{
 "d": "2026-11-27",
 "p": "Nossa Loja",
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 60.0,
+"views": 214.0,
 "inter": 2.0,
-"seg": 2810.0
+"seg": 480.0
 },
 {
 "d": "2026-11-27",
@@ -15910,14 +16744,24 @@
 "contas": 214.0
 },
 {
+"d": "2026-11-27",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 2.0,
+"alcance": 1343.0,
+"views": 2209.0,
+"inter": 121.0,
+"contas": 97.0
+},
+{
 "d": "2026-11-28",
 "p": "Nossa Loja",
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 143.0,
-"inter": 6.0,
-"seg": 2810.0
+"views": 248.0,
+"inter": 0.0,
+"seg": 480.0
 },
 {
 "d": "2026-11-28",
@@ -15950,14 +16794,24 @@
 "contas": 1036.0
 },
 {
+"d": "2026-11-28",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 3.0,
+"alcance": 974.0,
+"views": 1854.0,
+"inter": 98.0,
+"contas": 69.0
+},
+{
 "d": "2026-11-29",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 1.0,
+"novos": 0.0,
 "alcance": null,
-"views": 77.0,
-"inter": 4.0,
-"seg": 2811.0
+"views": 212.0,
+"inter": 1.0,
+"seg": 480.0
 },
 {
 "d": "2026-11-29",
@@ -15990,14 +16844,24 @@
 "contas": 267.0
 },
 {
+"d": "2026-11-29",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 1.0,
+"alcance": 1288.0,
+"views": 3101.0,
+"inter": 95.0,
+"contas": 86.0
+},
+{
 "d": "2026-11-30",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 1.0,
+"novos": 7.0,
 "alcance": null,
-"views": 60.0,
-"inter": 3.0,
-"seg": 2812.0
+"views": 5957.0,
+"inter": 75.0,
+"seg": 487.0
 },
 {
 "d": "2026-11-30",
@@ -16030,14 +16894,24 @@
 "contas": 124.0
 },
 {
+"d": "2026-11-30",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 3.0,
+"alcance": 1110.0,
+"views": 1967.0,
+"inter": 150.0,
+"contas": 131.0
+},
+{
 "d": "2026-12-01",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 0.0,
+"novos": 1.0,
 "alcance": null,
-"views": 31.0,
-"inter": 0.0,
-"seg": 2812.0
+"views": 432.0,
+"inter": 5.0,
+"seg": 488.0
 },
 {
 "d": "2026-12-01",
@@ -16070,14 +16944,24 @@
 "contas": 70.0
 },
 {
+"d": "2026-12-01",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 2.0,
+"alcance": 1507.0,
+"views": 2746.0,
+"inter": 243.0,
+"contas": 190.0
+},
+{
 "d": "2026-12-02",
 "p": "Nossa Loja",
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 20.0,
-"inter": 2.0,
-"seg": 2811.0
+"views": 211.0,
+"inter": 0.0,
+"seg": 487.0
 },
 {
 "d": "2026-12-02",
@@ -16110,14 +16994,24 @@
 "contas": 760.0
 },
 {
+"d": "2026-12-02",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 6.0,
+"alcance": 1554.0,
+"views": 2815.0,
+"inter": 211.0,
+"contas": 186.0
+},
+{
 "d": "2026-12-03",
 "p": "Nossa Loja",
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 113.0,
+"views": 9.0,
 "inter": 0.0,
-"seg": 2811.0
+"seg": 487.0
 },
 {
 "d": "2026-12-03",
@@ -16150,14 +17044,24 @@
 "contas": 560.0
 },
 {
+"d": "2026-12-03",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 2.0,
+"alcance": 1601.0,
+"views": 2525.0,
+"inter": 175.0,
+"contas": 153.0
+},
+{
 "d": "2026-12-04",
 "p": "Nossa Loja",
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 149.0,
-"inter": 5.0,
-"seg": 2811.0
+"views": 47.0,
+"inter": 0.0,
+"seg": 487.0
 },
 {
 "d": "2026-12-04",
@@ -16190,14 +17094,24 @@
 "contas": 238.0
 },
 {
+"d": "2026-12-04",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 2.0,
+"alcance": 1316.0,
+"views": 2140.0,
+"inter": 151.0,
+"contas": 138.0
+},
+{
 "d": "2026-12-05",
 "p": "Nossa Loja",
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 412.0,
-"inter": 12.0,
-"seg": 2811.0
+"views": 6.0,
+"inter": 1.0,
+"seg": 487.0
 },
 {
 "d": "2026-12-05",
@@ -16230,14 +17144,24 @@
 "contas": 124.0
 },
 {
+"d": "2026-12-05",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 3.0,
+"alcance": 1801.0,
+"views": 2518.0,
+"inter": 241.0,
+"contas": 210.0
+},
+{
 "d": "2026-12-06",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 9.0,
+"novos": 0.0,
 "alcance": null,
-"views": 6042.0,
-"inter": 125.0,
-"seg": 2819.0
+"views": 2.0,
+"inter": 0.0,
+"seg": 487.0
 },
 {
 "d": "2026-12-06",
@@ -16270,14 +17194,24 @@
 "contas": 113.0
 },
 {
+"d": "2026-12-06",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 2.0,
+"alcance": 843.0,
+"views": 1258.0,
+"inter": 126.0,
+"contas": 113.0
+},
+{
 "d": "2026-12-07",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 1.0,
+"novos": 0.0,
 "alcance": null,
-"views": 707.0,
-"inter": 51.0,
-"seg": 2820.0
+"views": 6.0,
+"inter": 0.0,
+"seg": 487.0
 },
 {
 "d": "2026-12-07",
@@ -16310,14 +17244,24 @@
 "contas": 56.0
 },
 {
+"d": "2026-12-07",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 3.0,
+"alcance": 638.0,
+"views": 952.0,
+"inter": 70.0,
+"contas": 64.0
+},
+{
 "d": "2026-12-08",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 4.0,
+"novos": 0.0,
 "alcance": null,
-"views": 470.0,
-"inter": 32.0,
-"seg": 2824.0
+"views": 19.0,
+"inter": 0.0,
+"seg": 487.0
 },
 {
 "d": "2026-12-08",
@@ -16350,14 +17294,24 @@
 "contas": 85.0
 },
 {
+"d": "2026-12-08",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 0.0,
+"alcance": 550.0,
+"views": 835.0,
+"inter": 58.0,
+"contas": 53.0
+},
+{
 "d": "2026-12-09",
 "p": "Nossa Loja",
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 281.0,
-"inter": 15.0,
-"seg": 2824.0
+"views": 2.0,
+"inter": 0.0,
+"seg": 487.0
 },
 {
 "d": "2026-12-09",
@@ -16390,14 +17344,24 @@
 "contas": 70.0
 },
 {
+"d": "2026-12-09",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 2.0,
+"alcance": 338.0,
+"views": 556.0,
+"inter": 28.0,
+"contas": 25.0
+},
+{
 "d": "2026-12-10",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 1.0,
+"novos": 0.0,
 "alcance": null,
-"views": 272.0,
-"inter": 22.0,
-"seg": 2825.0
+"views": 2.0,
+"inter": 0.0,
+"seg": 486.0
 },
 {
 "d": "2026-12-10",
@@ -16430,14 +17394,24 @@
 "contas": 38.0
 },
 {
+"d": "2026-12-10",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 0.0,
+"alcance": 261.0,
+"views": 412.0,
+"inter": 36.0,
+"contas": 30.0
+},
+{
 "d": "2026-12-11",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 1.0,
+"novos": 0.0,
 "alcance": null,
-"views": 1203.0,
-"inter": 98.0,
-"seg": 2826.0
+"views": 113.0,
+"inter": 1.0,
+"seg": 486.0
 },
 {
 "d": "2026-12-11",
@@ -16470,14 +17444,24 @@
 "contas": 50.0
 },
 {
+"d": "2026-12-11",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 0.0,
+"alcance": 547.0,
+"views": 3030.0,
+"inter": 205.0,
+"contas": 54.0
+},
+{
 "d": "2026-12-12",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 2.0,
+"novos": 0.0,
 "alcance": null,
-"views": 891.0,
-"inter": 24.0,
-"seg": 2828.0
+"views": 6.0,
+"inter": 0.0,
+"seg": 486.0
 },
 {
 "d": "2026-12-12",
@@ -16510,14 +17494,24 @@
 "contas": 48.0
 },
 {
+"d": "2026-12-12",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 1.0,
+"alcance": 719.0,
+"views": 3328.0,
+"inter": 73.0,
+"contas": 42.0
+},
+{
 "d": "2026-12-13",
 "p": "Nossa Loja",
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 190.0,
-"inter": 8.0,
-"seg": 2828.0
+"views": 8.0,
+"inter": 0.0,
+"seg": 486.0
 },
 {
 "d": "2026-12-13",
@@ -16550,14 +17544,24 @@
 "contas": 90.0
 },
 {
+"d": "2026-12-13",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 1.0,
+"alcance": 483.0,
+"views": 1021.0,
+"inter": 36.0,
+"contas": 26.0
+},
+{
 "d": "2026-12-14",
 "p": "Nossa Loja",
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 334.0,
-"inter": 25.0,
-"seg": 2828.0
+"views": 56.0,
+"inter": 0.0,
+"seg": 486.0
 },
 {
 "d": "2026-12-14",
@@ -16590,14 +17594,24 @@
 "contas": 286.0
 },
 {
+"d": "2026-12-14",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 1.0,
+"alcance": 3397.0,
+"views": 4211.0,
+"inter": 34.0,
+"contas": 29.0
+},
+{
 "d": "2026-12-15",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 2.0,
+"novos": 0.0,
 "alcance": null,
-"views": 1344.0,
-"inter": 39.0,
-"seg": 2830.0
+"views": 3.0,
+"inter": 0.0,
+"seg": 486.0
 },
 {
 "d": "2026-12-15",
@@ -16630,14 +17644,24 @@
 "contas": 538.0
 },
 {
+"d": "2026-12-15",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 1.0,
+"alcance": 961.0,
+"views": 2268.0,
+"inter": 114.0,
+"contas": 67.0
+},
+{
 "d": "2026-12-16",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 1.0,
+"novos": 0.0,
 "alcance": null,
-"views": 1660.0,
-"inter": 48.0,
-"seg": 2831.0
+"views": 7.0,
+"inter": 0.0,
+"seg": 486.0
 },
 {
 "d": "2026-12-16",
@@ -16670,14 +17694,24 @@
 "contas": 101.0
 },
 {
+"d": "2026-12-16",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 1.0,
+"alcance": 749.0,
+"views": 1506.0,
+"inter": 53.0,
+"contas": 36.0
+},
+{
 "d": "2026-12-17",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 3.0,
+"novos": 0.0,
 "alcance": null,
-"views": 4693.0,
-"inter": 120.0,
-"seg": 2834.0
+"views": 2.0,
+"inter": 0.0,
+"seg": 485.0
 },
 {
 "d": "2026-12-17",
@@ -16710,14 +17744,24 @@
 "contas": 136.0
 },
 {
+"d": "2026-12-17",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 2.0,
+"alcance": 484.0,
+"views": 639.0,
+"inter": 46.0,
+"contas": 44.0
+},
+{
 "d": "2026-12-18",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 1.0,
+"novos": 0.0,
 "alcance": null,
-"views": 1069.0,
-"inter": 23.0,
-"seg": 2835.0
+"views": 3.0,
+"inter": 0.0,
+"seg": 485.0
 },
 {
 "d": "2026-12-18",
@@ -16750,14 +17794,24 @@
 "contas": 172.0
 },
 {
+"d": "2026-12-18",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 1.0,
+"alcance": 272.0,
+"views": 446.0,
+"inter": 34.0,
+"contas": 30.0
+},
+{
 "d": "2026-12-19",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 1.0,
+"novos": 0.0,
 "alcance": null,
-"views": 354.0,
-"inter": 15.0,
-"seg": 2835.0
+"views": 82.0,
+"inter": 0.0,
+"seg": 485.0
 },
 {
 "d": "2026-12-19",
@@ -16790,14 +17844,24 @@
 "contas": 543.0
 },
 {
+"d": "2026-12-19",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 0.0,
+"alcance": 568.0,
+"views": 1310.0,
+"inter": 23.0,
+"contas": 16.0
+},
+{
 "d": "2026-12-20",
 "p": "Nossa Loja",
 "r": "Facebook",
-"novos": 1.0,
+"novos": 0.0,
 "alcance": null,
-"views": 403.0,
-"inter": 32.0,
-"seg": 2836.0
+"views": 513.0,
+"inter": 0.0,
+"seg": 485.0
 },
 {
 "d": "2026-12-20",
@@ -16830,14 +17894,24 @@
 "contas": 992.0
 },
 {
+"d": "2026-12-20",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 4.0,
+"alcance": 591.0,
+"views": 1345.0,
+"inter": 38.0,
+"contas": 30.0
+},
+{
 "d": "2026-12-21",
 "p": "Nossa Loja",
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 781.0,
-"inter": 41.0,
-"seg": 2836.0
+"views": 91.0,
+"inter": 0.0,
+"seg": 485.0
 },
 {
 "d": "2026-12-21",
@@ -16870,14 +17944,24 @@
 "contas": 342.0
 },
 {
+"d": "2026-12-21",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 0.0,
+"alcance": 294.0,
+"views": 562.0,
+"inter": 12.0,
+"contas": 11.0
+},
+{
 "d": "2026-12-22",
 "p": "Nossa Loja",
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 77.0,
-"inter": 3.0,
-"seg": 2836.0
+"views": 0.0,
+"inter": 0.0,
+"seg": 485.0
 },
 {
 "d": "2026-12-22",
@@ -16908,13 +17992,23 @@
 "views": 675.0,
 "inter": 27.0,
 "contas": 22.0
+},
+{
+"d": "2026-12-22",
+"p": "thomazmorganti",
+"r": "Instagram",
+"novos": 0.0,
+"alcance": 47.0,
+"views": 82.0,
+"inter": 0.0,
+"contas": 0.0
 }
 ],
 "contas": [
 {
 "perfil": "Nossa Loja",
 "rede": "Facebook",
-"seguidores": 2836.0,
+"seguidores": 485.0,
 "em": "2026-12-22"
 },
 {
@@ -16933,6 +18027,12 @@
 "perfil": "Prosperar",
 "rede": "Instagram",
 "seguidores": 7104.0,
+"em": "2026-12-22"
+},
+{
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"seguidores": 7236.0,
 "em": "2026-12-22"
 }
 ],
@@ -18641,6 +19741,94 @@
 }
 },
 {
+"id": "17968436775248573",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-23T08:27:20-03:00",
+"data": "2026-11-23",
+"hora": "08:27",
+"titulo": "Informação demais também pode travar o crescimento da sua empresa.",
+"link": "https://www.instagram.com/reel/DgFRVASREbw/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/17968436775248573.jpg",
+"met": {
+"Alcance": 157.0,
+"Visualizações": 207.0,
+"Curtidas": 6.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1022418690896144",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-23T08:27:30-03:00",
+"data": "2026-11-23",
+"hora": "08:27",
+"titulo": "Informação demais também pode travar o crescimento da sua empresa.",
+"link": "https://www.facebook.com/reel/1361687843704339/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1022418690896144.jpg",
+"met": {
+"Impressões": 206.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18115764014124151",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Carrossel",
+"quando": "2026-11-23T11:49:30-03:00",
+"data": "2026-11-23",
+"hora": "11:49",
+"titulo": "A qualidade está nos detalhes. O estilo, na simplicidade.",
+"link": "https://www.instagram.com/p/DgFogswkdq6/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18115764014124151.jpg",
+"met": {
+"Alcance": 42.0,
+"Visualizações": 97.0,
+"Curtidas": 2.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1022592914212055",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-11-23T11:49:38-03:00",
+"data": "2026-11-23",
+"hora": "11:49",
+"titulo": "A qualidade está nos detalhes. O estilo, na simplicidade.",
+"link": "https://www.facebook.com/1034536949684318/posts/1022592914212055",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1022592914212055.jpg",
+"met": {
+"Impressões": 9.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
 "id": "18472688527136261",
 "perfil": "Nossa Loja",
 "rede": "Instagram",
@@ -18665,6 +19853,270 @@
 }
 },
 {
+"id": "18033869507912545",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-23T14:48:04-03:00",
+"data": "2026-11-23",
+"hora": "14:48",
+"titulo": "Você dedica horas trabalhando na sua empresa. Mas quanto tempo dedica a pensar no futuro d",
+"link": "https://www.instagram.com/reel/DgF8BjkRzQT/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18033869507912545.jpg",
+"met": {
+"Alcance": 64.0,
+"Visualizações": 79.0,
+"Curtidas": 2.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1022743880863625",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-23T14:48:18-03:00",
+"data": "2026-11-23",
+"hora": "14:48",
+"titulo": "Você dedica horas trabalhando na sua empresa. Mas quanto tempo dedica a pensar no futuro d",
+"link": "https://www.facebook.com/reel/1720230149737868/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1022743880863625.jpg",
+"met": {
+"Impressões": 149.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18002085872824817",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-24T10:20:30-03:00",
+"data": "2026-11-24",
+"hora": "10:20",
+"titulo": "Estar ocupado o dia inteiro não significa estar construindo uma empresa melhor.",
+"link": "https://www.instagram.com/reel/DgIDD9SxZ3q/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18002085872824817.jpg",
+"met": {
+"Alcance": 130.0,
+"Visualizações": 169.0,
+"Curtidas": 4.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1023558077448872",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-24T10:20:39-03:00",
+"data": "2026-11-24",
+"hora": "10:20",
+"titulo": "Estar ocupado o dia inteiro não significa estar construindo uma empresa melhor.",
+"link": "https://www.facebook.com/reel/1726327488941790/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1023558077448872.jpg",
+"met": {
+"Impressões": 205.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 1.0
+}
+},
+{
+"id": "18086253380711035",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-24T14:36:21-03:00",
+"data": "2026-11-24",
+"hora": "14:36",
+"titulo": "A inteligência artificial pode devolver ao empresário um dos seus recursos mais valiosos: ",
+"link": "https://www.instagram.com/reel/DgIgWF5oTwy/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18086253380711035.jpg",
+"met": {
+"Alcance": 91.0,
+"Visualizações": 112.0,
+"Curtidas": 5.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1023819990756014",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-24T14:36:29-03:00",
+"data": "2026-11-24",
+"hora": "14:36",
+"titulo": "A inteligência artificial pode devolver ao empresário um dos seus recursos mais valiosos: ",
+"link": "https://www.facebook.com/reel/1687951066197295/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1023819990756014.jpg",
+"met": {
+"Impressões": 211.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18612924706071317",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Imagem",
+"quando": "2026-11-24T18:19:40-03:00",
+"data": "2026-11-24",
+"hora": "18:19",
+"titulo": "Básico é aquilo que funciona, combina com tudo e facilita a rotina.",
+"link": "https://www.instagram.com/p/DgI58asoyPX/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18612924706071317.jpg",
+"met": {
+"Alcance": 37.0,
+"Visualizações": 65.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1023998750738138",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-11-24T18:19:40-03:00",
+"data": "2026-11-24",
+"hora": "18:19",
+"titulo": "Básico é aquilo que funciona, combina com tudo e facilita a rotina.",
+"link": "https://www.facebook.com/1034536949684318/posts/1023998750738138",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1023998750738138.jpg",
+"met": {
+"Impressões": 0.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18124760167747028",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-25T09:59:45-03:00",
+"data": "2026-11-25",
+"hora": "09:59",
+"titulo": "O perigo de usar a inteligência artificial é transformar uma hipótese ruim em uma certeza ",
+"link": "https://www.instagram.com/reel/DgKleG1RdiT/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18124760167747028.jpg",
+"met": {
+"Alcance": 69.0,
+"Visualizações": 95.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1024672767337403",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-25T09:59:55-03:00",
+"data": "2026-11-25",
+"hora": "09:59",
+"titulo": "O perigo de usar a inteligência artificial é transformar uma hipótese ruim em uma certeza ",
+"link": "https://www.facebook.com/reel/2082755709068549/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1024672767337403.jpg",
+"met": {
+"Impressões": 23.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18291523903294269",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-25T10:36:28-03:00",
+"data": "2026-11-25",
+"hora": "10:36",
+"titulo": "Você não faz ideia do que a IA é capaz de fazer pela sua empresa e eu tenho cada vez mais ",
+"link": "https://www.instagram.com/reel/DgKpkRLRCo8/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18291523903294269.jpg",
+"met": {
+"Alcance": 75.0,
+"Visualizações": 109.0,
+"Curtidas": 2.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1024706514000695",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-25T10:36:36-03:00",
+"data": "2026-11-25",
+"hora": "10:36",
+"titulo": "Você não faz ideia do que a IA é capaz de fazer pela sua empresa e eu tenho cada vez mais ",
+"link": "https://www.facebook.com/reel/1122865180564460/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1024706514000695.jpg",
+"met": {
+"Impressões": 156.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
 "id": "18078011618468436",
 "perfil": "Nossa Loja",
 "rede": "Instagram",
@@ -18681,11 +20133,143 @@
 "thumb": "thumbs/18078011618468436.jpg",
 "met": {
 "Alcance": 6350.0,
-"Visualizações": 13962.0,
+"Visualizações": 13963.0,
 "Curtidas": 1041.0,
 "Comentários": 7.0,
 "Salvamentos": 34.0,
 "Compartilhamentos": 36.0
+}
+},
+{
+"id": "18159915922481199",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-25T18:15:12-03:00",
+"data": "2026-11-25",
+"hora": "18:15",
+"titulo": "De que adianta construir uma grande empresa sem saber o que se quer construir na vida?",
+"link": "https://www.instagram.com/reel/DgLeJ8zIP1q/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18159915922481199.jpg",
+"met": {
+"Alcance": 79.0,
+"Visualizações": 99.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1025073507297329",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-25T18:15:22-03:00",
+"data": "2026-11-25",
+"hora": "18:15",
+"titulo": "De que adianta construir uma grande empresa sem saber o que se quer construir na vida?",
+"link": "https://www.facebook.com/reel/30182184581388095/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1025073507297329.jpg",
+"met": {
+"Impressões": 206.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 1.0
+}
+},
+{
+"id": "18037959749849437",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-26T09:20:26-03:00",
+"data": "2026-11-26",
+"hora": "09:20",
+"titulo": "A inteligência artificial pode transformar uma empresa. Mas tudo depende da forma como ela",
+"link": "https://www.instagram.com/reel/DgNFxwsId1m/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18037959749849437.jpg",
+"met": {
+"Alcance": 75.0,
+"Visualizações": 108.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1025703483900998",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-26T09:20:36-03:00",
+"data": "2026-11-26",
+"hora": "09:20",
+"titulo": "A inteligência artificial pode transformar uma empresa. Mas tudo depende da forma como ela",
+"link": "https://www.facebook.com/reel/1155941560178151/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1025703483900998.jpg",
+"met": {
+"Impressões": 16.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18604130089066039",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-26T10:13:33-03:00",
+"data": "2026-11-26",
+"hora": "10:13",
+"titulo": "Estilo também é uma decisão estratégica.",
+"link": "https://www.instagram.com/reel/DgNL2NPIFIq/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18604130089066039.jpg",
+"met": {
+"Alcance": 212.0,
+"Visualizações": 352.0,
+"Curtidas": 4.0,
+"Comentários": 2.0,
+"Salvamentos": 3.0,
+"Compartilhamentos": 2.0
+}
+},
+{
+"id": "2000897580127454_1025754133895933",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-26T10:13:44-03:00",
+"data": "2026-11-26",
+"hora": "10:13",
+"titulo": "Estilo também é uma decisão estratégica.",
+"link": "https://www.facebook.com/reel/1457145042563495/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1025754133895933.jpg",
+"met": {
+"Impressões": 26.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
 }
 },
 {
@@ -18704,12 +20288,232 @@
 ],
 "thumb": "thumbs/17923185666462475.jpg",
 "met": {
-"Alcance": 8007.0,
-"Visualizações": 16832.0,
-"Curtidas": 1149.0,
+"Alcance": 8018.0,
+"Visualizações": 16840.0,
+"Curtidas": 1151.0,
 "Comentários": 7.0,
-"Salvamentos": 72.0,
+"Salvamentos": 71.0,
 "Compartilhamentos": 75.0
+}
+},
+{
+"id": "17921846127523640",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-26T17:09:15-03:00",
+"data": "2026-11-26",
+"hora": "17:09",
+"titulo": "Quantos sonhos ficam adormecidos enquanto um empresário tenta dar conta de tudo?",
+"link": "https://www.instagram.com/reel/DgN7a6HIfEu/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/17921846127523640.jpg",
+"met": {
+"Alcance": 90.0,
+"Visualizações": 125.0,
+"Curtidas": 2.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1026103650527648",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-26T17:09:22-03:00",
+"data": "2026-11-26",
+"hora": "17:09",
+"titulo": "Quantos sonhos ficam adormecidos enquanto um empresário tenta dar conta de tudo?",
+"link": "https://www.facebook.com/reel/2152998318633773/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1026103650527648.jpg",
+"met": {
+"Impressões": 212.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18139366372709149",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-27T08:52:00-03:00",
+"data": "2026-11-27",
+"hora": "08:52",
+"titulo": "Aprender IA ou contratar alguém que saiba? Essa é uma das grandes decisões que os empresár",
+"link": "https://www.instagram.com/reel/DgPnUzWxVK5/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18139366372709149.jpg",
+"met": {
+"Alcance": 154.0,
+"Visualizações": 201.0,
+"Curtidas": 8.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1026735400464473",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-27T08:52:06-03:00",
+"data": "2026-11-27",
+"hora": "08:52",
+"titulo": "Aprender IA ou contratar alguém que saiba? Essa é uma das grandes decisões que os empresár",
+"link": "https://www.facebook.com/reel/1467480292173903/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1026735400464473.jpg",
+"met": {
+"Impressões": 210.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 1.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18502901872102784",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Imagem",
+"quando": "2026-11-27T14:31:29-03:00",
+"data": "2026-11-27",
+"hora": "14:31",
+"titulo": "A Black Friday chegou, e essa é a oportunidade de renovar o guarda-roupa com qualidade, co",
+"link": "https://www.instagram.com/p/DgQOOD0xsov/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18502901872102784.jpg",
+"met": {
+"Alcance": 87.0,
+"Visualizações": 137.0,
+"Curtidas": 5.0,
+"Comentários": 1.0,
+"Salvamentos": 1.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1027034783767868",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-11-27T14:31:29-03:00",
+"data": "2026-11-27",
+"hora": "14:31",
+"titulo": "A Black Friday chegou, e essa é a oportunidade de renovar o guarda-roupa com qualidade, co",
+"link": "https://www.facebook.com/1034536949684318/posts/1027034783767868",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1027034783767868.jpg",
+"met": {
+"Impressões": 1.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18214423222371474",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Carrossel",
+"quando": "2026-11-27T23:23:21-03:00",
+"data": "2026-11-27",
+"hora": "23:23",
+"titulo": "Tua Black Friday já acabou por ai? Bora fazer as contas se valeu a pena essa queima toda d",
+"link": "https://www.instagram.com/p/DgRLGF6kSF-/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18214423222371474.jpg",
+"met": {
+"Alcance": 43.0,
+"Visualizações": 87.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 1.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1027389280399085",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-11-27T23:23:36-03:00",
+"data": "2026-11-27",
+"hora": "23:23",
+"titulo": "Tua Black Friday já acabou por ai? Bora fazer as contas se valeu a pena essa queima toda d",
+"link": "https://www.facebook.com/1034536949684318/posts/1027389280399085",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1027389280399085.jpg",
+"met": {
+"Impressões": 2.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18417283795089299",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-28T10:29:57-03:00",
+"data": "2026-11-28",
+"hora": "10:29",
+"titulo": "Quando alguém vende, outra pessoa entrega. Quando entrega com erro, alguém corrige. Quando",
+"link": "https://www.instagram.com/reel/DgSXSFixGwe/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18417283795089299.jpg",
+"met": {
+"Alcance": 147.0,
+"Visualizações": 178.0,
+"Curtidas": 2.0,
+"Comentários": 2.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1027881927016487",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-28T10:30:14-03:00",
+"data": "2026-11-28",
+"hora": "10:30",
+"titulo": "Quando alguém vende, outra pessoa entrega. Quando entrega com erro, alguém corrige. Quando",
+"link": "https://www.facebook.com/reel/2274044750178051/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1027881927016487.jpg",
+"met": {
+"Impressões": 32.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
 }
 },
 {
@@ -18728,8 +20532,8 @@
 ],
 "thumb": "thumbs/18141013672658367.jpg",
 "met": {
-"Alcance": 10342.0,
-"Visualizações": 24841.0,
+"Alcance": 10345.0,
+"Visualizações": 24847.0,
 "Curtidas": 1509.0,
 "Comentários": 13.0,
 "Salvamentos": 32.0,
@@ -18752,7 +20556,7 @@
 ],
 "thumb": "thumbs/18652470850046228.jpg",
 "met": {
-"Alcance": 1670.0,
+"Alcance": 1673.0,
 "Visualizações": 4817.0,
 "Curtidas": 120.0,
 "Comentários": 6.0,
@@ -18785,6 +20589,314 @@
 }
 },
 {
+"id": "18024373361943726",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-28T16:27:14-03:00",
+"data": "2026-11-28",
+"hora": "16:27",
+"titulo": "Muita gente administra a empresa pelo humor do saldo: a conta engorda, o dia é bom; a cont",
+"link": "https://www.instagram.com/reel/DgTANEQo073/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18024373361943726.jpg",
+"met": {
+"Alcance": 148.0,
+"Visualizações": 196.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 7.0
+}
+},
+{
+"id": "2000897580127454_1028175600320453",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-28T16:27:28-03:00",
+"data": "2026-11-28",
+"hora": "16:27",
+"titulo": "Muita gente administra a empresa pelo humor do saldo: a conta engorda, o dia é bom; a cont",
+"link": "https://www.facebook.com/reel/2231775061081272/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1028175600320453.jpg",
+"met": {
+"Impressões": 217.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18028697888945850",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-29T08:23:10-03:00",
+"data": "2026-11-29",
+"hora": "08:23",
+"titulo": "No fim do dia, você não vende: você torce.",
+"link": "https://www.instagram.com/reel/DgUtlgeo6EN/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18028697888945850.jpg",
+"met": {
+"Alcance": 176.0,
+"Visualizações": 211.0,
+"Curtidas": 2.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1028807830257230",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-29T08:23:17-03:00",
+"data": "2026-11-29",
+"hora": "08:23",
+"titulo": "No fim do dia, você não vende: você torce.",
+"link": "https://www.facebook.com/reel/1434488465513277/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1028807830257230.jpg",
+"met": {
+"Impressões": 207.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18081027629454275",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Carrossel",
+"quando": "2026-11-30T09:40:12-03:00",
+"data": "2026-11-30",
+"hora": "09:40",
+"titulo": "Agenda cheia, equipe sobrecarregada, faturamento crescendo… e o lucro continua no mesmo lu",
+"link": "https://www.instagram.com/p/DgXbR1ukQao/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18081027629454275.jpg",
+"met": {
+"Alcance": 85.0,
+"Visualizações": 182.0,
+"Curtidas": 2.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1029920423479304",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-11-30T09:40:21-03:00",
+"data": "2026-11-30",
+"hora": "09:40",
+"titulo": "Agenda cheia, equipe sobrecarregada, faturamento crescendo… e o lucro continua no mesmo lu",
+"link": "https://www.facebook.com/1034536949684318/posts/1029920423479304",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1029920423479304.jpg",
+"met": {
+"Impressões": 0.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "17959541397300474",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-30T11:49:06-03:00",
+"data": "2026-11-30",
+"hora": "11:49",
+"titulo": "O empresário acorda querendo desistir e, depois do primeiro café, já está planejando como ",
+"link": "https://www.instagram.com/reel/DgXp9UTRkyl/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/17959541397300474.jpg",
+"met": {
+"Alcance": 174.0,
+"Visualizações": 245.0,
+"Curtidas": 0.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1030032120134801",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-30T11:49:20-03:00",
+"data": "2026-11-30",
+"hora": "11:49",
+"titulo": "O empresário acorda querendo desistir e, depois do primeiro café, já está planejando como ",
+"link": "https://www.facebook.com/reel/4762948607268503/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1030032120134801.jpg",
+"met": {
+"Impressões": 5901.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 2.0,
+"Cliques": 6.0
+}
+},
+{
+"id": "18641883088029294",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-30T14:56:10-03:00",
+"data": "2026-11-30",
+"hora": "14:56",
+"titulo": "Por trás de cada empresário que decide transformar sua empresa, existe uma história que me",
+"link": "https://www.instagram.com/reel/DgX_Zb-o8Id/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18641883088029294.jpg",
+"met": {
+"Alcance": 93.0,
+"Visualizações": 127.0,
+"Curtidas": 2.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1030191356785544",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-30T14:56:19-03:00",
+"data": "2026-11-30",
+"hora": "14:56",
+"titulo": "Por trás de cada empresário que decide transformar sua empresa, existe uma história que me",
+"link": "https://www.facebook.com/reel/1191412973309694/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1030191356785544.jpg",
+"met": {
+"Impressões": 28.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18116934731147430",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Imagem",
+"quando": "2026-11-30T15:06:32-03:00",
+"data": "2026-11-30",
+"hora": "15:06",
+"titulo": "Toda decisão adiada tem um preço. E, dentro de uma empresa, essa conta costuma chegar em f",
+"link": "https://www.instagram.com/p/DgYAjgUI6QR/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18116934731147430.jpg",
+"met": {
+"Alcance": 83.0,
+"Visualizações": 136.0,
+"Curtidas": 2.0,
+"Comentários": 0.0,
+"Salvamentos": 1.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1030198840118129",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-11-30T15:06:43-03:00",
+"data": "2026-11-30",
+"hora": "15:06",
+"titulo": "Toda decisão adiada tem um preço. E, dentro de uma empresa, essa conta costuma chegar em f",
+"link": "https://www.facebook.com/1034536949684318/posts/1030198840118129",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1030198840118129.jpg",
+"met": {
+"Impressões": 2.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18198356266396581",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-11-30T18:30:30-03:00",
+"data": "2026-11-30",
+"hora": "18:30",
+"titulo": "Toda grande transformação começa com a coragem de olhar para a realidade e a clareza de en",
+"link": "https://www.instagram.com/reel/DgYX2SsIrN6/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18198356266396581.jpg",
+"met": {
+"Alcance": 70.0,
+"Visualizações": 101.0,
+"Curtidas": 4.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1030337583437588",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-11-30T18:30:41-03:00",
+"data": "2026-11-30",
+"hora": "18:30",
+"titulo": "Toda grande transformação começa com a coragem de olhar para a realidade e a clareza de en",
+"link": "https://www.facebook.com/reel/2581915688966489/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1030337583437588.jpg",
+"met": {
+"Impressões": 71.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
 "id": "18129637535475892",
 "perfil": "Nossa Loja",
 "rede": "Instagram",
@@ -18800,12 +20912,232 @@
 ],
 "thumb": "thumbs/18129637535475892.jpg",
 "met": {
-"Alcance": 1794.0,
+"Alcance": 1796.0,
 "Visualizações": 3826.0,
 "Curtidas": 177.0,
 "Comentários": 7.0,
 "Salvamentos": 4.0,
 "Compartilhamentos": 0.0
+}
+},
+{
+"id": "18143091121726434",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Imagem",
+"quando": "2026-12-01T09:31:14-03:00",
+"data": "2026-12-01",
+"hora": "09:31",
+"titulo": "15 minutos por dia. Parece pouco, até que o tempo revela o poder da consistência.",
+"link": "https://www.instagram.com/p/DgZ_Bk3Rjhd/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18143091121726434.jpg",
+"met": {
+"Alcance": 82.0,
+"Visualizações": 164.0,
+"Curtidas": 4.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1030968520041161",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-12-01T09:31:24-03:00",
+"data": "2026-12-01",
+"hora": "09:31",
+"titulo": "15 minutos por dia. Parece pouco, até que o tempo revela o poder da consistência.",
+"link": "https://www.facebook.com/1034536949684318/posts/1030968520041161",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1030968520041161.jpg",
+"met": {
+"Impressões": 7.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "17949846561370264",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-01T10:31:59-03:00",
+"data": "2026-12-01",
+"hora": "10:31",
+"titulo": "Uma empresa pode vender muito e, ainda assim, não ter dinheiro para pagar suas contas.",
+"link": "https://www.instagram.com/reel/DgaF5gAgSxu/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/17949846561370264.jpg",
+"met": {
+"Alcance": 96.0,
+"Visualizações": 133.0,
+"Curtidas": 4.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1031134193357927",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-01T12:36:32-03:00",
+"data": "2026-12-01",
+"hora": "12:36",
+"titulo": "Uma empresa pode vender muito e, ainda assim, não ter dinheiro para pagar suas contas.",
+"link": "https://www.facebook.com/reel/1687704433011221/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1031134193357927.jpg",
+"met": {
+"Impressões": 537.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "2000897580127454_1031492453322101",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-12-01T21:02:02-03:00",
+"data": "2026-12-01",
+"hora": "21:02",
+"titulo": "O cliente paga em dia, o contrato está ativo, a equipe trabalha sem parar… e a empresa per",
+"link": "https://www.facebook.com/1034536949684318/posts/1031492453322101",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1031492453322101.jpg",
+"met": {
+"Impressões": 0.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18222827488351049",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Carrossel",
+"quando": "2026-12-01T21:02:57-03:00",
+"data": "2026-12-01",
+"hora": "21:02",
+"titulo": "O cliente paga em dia, o contrato está ativo, a equipe trabalha sem parar… e a empresa per",
+"link": "https://www.instagram.com/p/DgbOGRUDvET/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18222827488351049.jpg",
+"met": {
+"Alcance": 83.0,
+"Visualizações": 237.0,
+"Curtidas": 2.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "17980388058172549",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Carrossel",
+"quando": "2026-12-01T22:16:43-03:00",
+"data": "2026-12-01",
+"hora": "22:16",
+"titulo": "Hoje é o dia dela, dessa belezura de filha que há 18 anos mudou totalmente meu sentido de ",
+"link": "https://www.instagram.com/p/DgbWpnxkdlc/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/17980388058172549.jpg",
+"met": {
+"Alcance": 1303.0,
+"Visualizações": 2883.0,
+"Curtidas": 123.0,
+"Comentários": 14.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1031538703317476",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-12-01T22:16:55-03:00",
+"data": "2026-12-01",
+"hora": "22:16",
+"titulo": "Hoje é o dia dela, dessa belezura de filha que há 18 anos mudou totalmente meu sentido de ",
+"link": "https://www.facebook.com/1034536949684318/posts/1031538703317476",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1031538703317476.jpg",
+"met": {
+"Impressões": 16.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 1.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 2.0
+}
+},
+{
+"id": "18347472877257672",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-02T08:27:01-03:00",
+"data": "2026-12-02",
+"hora": "08:27",
+"titulo": "Dentro de toda empresa existem duas cadeiras: a do operacional e a do estratégico.",
+"link": "https://www.instagram.com/reel/DgccY_fhaZU/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18347472877257672.jpg",
+"met": {
+"Alcance": 99.0,
+"Visualizações": 115.0,
+"Curtidas": 4.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1031971056607574",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-02T08:27:45-03:00",
+"data": "2026-12-02",
+"hora": "08:27",
+"titulo": "Dentro de toda empresa existem duas cadeiras: a do operacional e a do estratégico.",
+"link": "https://www.facebook.com/reel/1684328423173931/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1031971056607574.jpg",
+"met": {
+"Impressões": 9.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
 }
 },
 {
@@ -18824,12 +21156,100 @@
 ],
 "thumb": "thumbs/18123982646275518.jpg",
 "met": {
-"Alcance": 13257.0,
-"Visualizações": 27161.0,
-"Curtidas": 2476.0,
+"Alcance": 13269.0,
+"Visualizações": 27173.0,
+"Curtidas": 2480.0,
 "Comentários": 54.0,
 "Salvamentos": 119.0,
-"Compartilhamentos": 164.0
+"Compartilhamentos": 165.0
+}
+},
+{
+"id": "2000897580127454_1032051496599530",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-12-02T10:00:03-03:00",
+"data": "2026-12-02",
+"hora": "10:00",
+"titulo": "Faturar muito e lucrar pouco. Vender mais e continuar sem dinheiro no caixa. Trabalhar o m",
+"link": "https://www.facebook.com/1034536949684318/posts/1032051496599530",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1032051496599530.jpg",
+"met": {
+"Impressões": 1.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18127101439940086",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Imagem",
+"quando": "2026-12-02T10:23:58-03:00",
+"data": "2026-12-02",
+"hora": "10:23",
+"titulo": "Faturar muito e lucrar pouco. Vender mais e continuar sem dinheiro no caixa. Trabalhar o m",
+"link": "https://www.instagram.com/p/Dgcpw8bjDJ3/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18127101439940086.jpg",
+"met": {
+"Alcance": 63.0,
+"Visualizações": 105.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "18122872525976595",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-02T12:02:00-03:00",
+"data": "2026-12-02",
+"hora": "12:02",
+"titulo": "No final, vão dizer que foi sorte.",
+"link": "https://www.instagram.com/reel/Dgc0_IHKvVs/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18122872525976595.jpg",
+"met": {
+"Alcance": 135.0,
+"Visualizações": 172.0,
+"Curtidas": 4.0,
+"Comentários": 1.0,
+"Salvamentos": 2.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1032164619921551",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-02T12:02:27-03:00",
+"data": "2026-12-02",
+"hora": "12:02",
+"titulo": "No final, vão dizer que foi sorte.",
+"link": "https://www.facebook.com/reel/1677610600580645/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1032164619921551.jpg",
+"met": {
+"Impressões": 13.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
 }
 },
 {
@@ -18849,11 +21269,99 @@
 "thumb": "thumbs/18122691679965571.jpg",
 "met": {
 "Alcance": 7932.0,
-"Visualizações": 16850.0,
-"Curtidas": 991.0,
+"Visualizações": 16854.0,
+"Curtidas": 992.0,
 "Comentários": 6.0,
 "Salvamentos": 82.0,
 "Compartilhamentos": 63.0
+}
+},
+{
+"id": "17970245799207503",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-03T10:39:01-03:00",
+"data": "2026-12-03",
+"hora": "10:39",
+"titulo": "O sonho era ter liberdade. A realidade é ter 15 problemas novos antes das 9h. 😂",
+"link": "https://www.instagram.com/reel/DgfQUYnAUzx/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/17970245799207503.jpg",
+"met": {
+"Alcance": 219.0,
+"Visualizações": 336.0,
+"Curtidas": 5.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 2.0
+}
+},
+{
+"id": "2000897580127454_1033129766491703",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-03T10:39:22-03:00",
+"data": "2026-12-03",
+"hora": "10:39",
+"titulo": "O sonho era ter liberdade. A realidade é ter 15 problemas novos antes das 9h. 😂",
+"link": "https://www.facebook.com/reel/2714264479052934/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1033129766491703.jpg",
+"met": {
+"Impressões": 2.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "17971475265232862",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-04T10:52:01-03:00",
+"data": "2026-12-04",
+"hora": "10:52",
+"titulo": "9,4 milhões de empresas estão inadimplentes no Brasil, e 95% são micro e pequenas (Serasa,",
+"link": "https://www.instagram.com/reel/Dgh2lERTJkx/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/17971475265232862.jpg",
+"met": {
+"Alcance": 61.0,
+"Visualizações": 79.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1034221173049229",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-04T10:53:02-03:00",
+"data": "2026-12-04",
+"hora": "10:53",
+"titulo": "9,4 milhões de empresas estão inadimplentes no Brasil, e 95% são micro e pequenas (Serasa,",
+"link": "https://www.facebook.com/reel/1626328675908623/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1034221173049229.jpg",
+"met": {
+"Impressões": 45.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
 }
 },
 {
@@ -18873,7 +21381,7 @@
 "thumb": "thumbs/18137345236756858.jpg",
 "met": {
 "Alcance": 4142.0,
-"Visualizações": 7205.0,
+"Visualizações": 7206.0,
 "Curtidas": 468.0,
 "Comentários": 10.0,
 "Salvamentos": 28.0,
@@ -18929,6 +21437,72 @@
 }
 },
 {
+"id": "18146776165615372",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Carrossel",
+"quando": "2026-12-05T16:33:58-03:00",
+"data": "2026-12-05",
+"hora": "16:33",
+"titulo": "Um único cliente pode ser responsável pelo sucesso de uma empresa. E também pelo seu maior",
+"link": "https://www.instagram.com/p/DglCf7cFZRY/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18146776165615372.jpg",
+"met": {
+"Alcance": 54.0,
+"Visualizações": 123.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1035661752905171",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-12-05T16:34:03-03:00",
+"data": "2026-12-05",
+"hora": "16:34",
+"titulo": "Um único cliente pode ser responsável pelo sucesso de uma empresa. E também pelo seu maior",
+"link": "https://www.facebook.com/1034536949684318/posts/1035661752905171",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1035661752905171.jpg",
+"met": {
+"Impressões": 1.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "17941528008126629",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Imagem",
+"quando": "2026-12-05T17:31:57-03:00",
+"data": "2026-12-05",
+"hora": "17:31",
+"titulo": "Quando a falta de gestão vira rotina, o excesso de trabalho parece normal.",
+"link": "https://www.instagram.com/p/DglJIRzlatr/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/17941528008126629.jpg",
+"met": {
+"Alcance": 74.0,
+"Visualizações": 109.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 1.0
+}
+},
+{
 "id": "18111255737313343",
 "perfil": "Nossa Loja",
 "rede": "Instagram",
@@ -18944,9 +21518,9 @@
 ],
 "thumb": "thumbs/18111255737313343.jpg",
 "met": {
-"Alcance": 2566.0,
-"Visualizações": 3762.0,
-"Curtidas": 244.0,
+"Alcance": 2570.0,
+"Visualizações": 3767.0,
+"Curtidas": 245.0,
 "Comentários": 8.0,
 "Salvamentos": 4.0,
 "Compartilhamentos": 6.0
@@ -18977,6 +21551,94 @@
 }
 },
 {
+"id": "2000897580127454_1037766952694651",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-12-07T12:30:03-03:00",
+"data": "2026-12-07",
+"hora": "12:30",
+"titulo": "A inteligência artificial não veio apenas para acelerar tarefas. Veio para mudar a lógica ",
+"link": "https://www.facebook.com/1034536949684318/posts/1037766952694651",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1037766952694651.jpg",
+"met": {
+"Impressões": 2.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "17917790103580147",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Carrossel",
+"quando": "2026-12-07T12:30:58-03:00",
+"data": "2026-12-07",
+"hora": "12:30",
+"titulo": "A inteligência artificial não veio apenas para acelerar tarefas. Veio para mudar a lógica ",
+"link": "https://www.instagram.com/p/DgpwRnxFeXS/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/17917790103580147.jpg",
+"met": {
+"Alcance": 69.0,
+"Visualizações": 165.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1038888365915843",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-08T12:38:53-03:00",
+"data": "2026-12-08",
+"hora": "12:38",
+"titulo": "Cultura é tudo aquilo que acontece na sua empresa quando você não está vendo.",
+"link": "https://www.facebook.com/reel/1630836158338618/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1038888365915843.jpg",
+"met": {
+"Impressões": 18.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18405609961200047",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-08T12:39:02-03:00",
+"data": "2026-12-08",
+"hora": "12:39",
+"titulo": "Cultura é tudo aquilo que acontece na sua empresa quando você não está vendo.",
+"link": "https://www.instagram.com/reel/DgsWA6VyNXh/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18405609961200047.jpg",
+"met": {
+"Alcance": 138.0,
+"Visualizações": 163.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
 "id": "17938250223418135",
 "perfil": "Prosperar",
 "rede": "Instagram",
@@ -18992,12 +21654,34 @@
 ],
 "thumb": "thumbs/17938250223418135.jpg",
 "met": {
-"Alcance": 710.0,
-"Visualizações": 1852.0,
+"Alcance": 711.0,
+"Visualizações": 1853.0,
 "Curtidas": 26.0,
 "Comentários": 1.0,
 "Salvamentos": 1.0,
 "Compartilhamentos": 4.0
+}
+},
+{
+"id": "18345914653274634",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Imagem",
+"quando": "2026-12-09T09:24:59-03:00",
+"data": "2026-12-09",
+"hora": "09:24",
+"titulo": "Tem empresário que só consegue olhar os números da empresa depois que todo mundo vai embor",
+"link": "https://www.instagram.com/p/Dgukk_ykp4U/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18345914653274634.jpg",
+"met": {
+"Alcance": 44.0,
+"Visualizações": 88.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 1.0,
+"Compartilhamentos": 0.0
 }
 },
 {
@@ -19018,9 +21702,9 @@
 ],
 "thumb": "thumbs/18125701402947213.jpg",
 "met": {
-"Alcance": 1682.0,
-"Visualizações": 4196.0,
-"Curtidas": 169.0,
+"Alcance": 1688.0,
+"Visualizações": 4202.0,
+"Curtidas": 170.0,
 "Comentários": 0.0,
 "Salvamentos": 4.0,
 "Compartilhamentos": 7.0
@@ -19068,8 +21752,8 @@
 ],
 "thumb": "thumbs/18102657119555777.jpg",
 "met": {
-"Alcance": 3521.0,
-"Visualizações": 9446.0,
+"Alcance": 3527.0,
+"Visualizações": 9460.0,
 "Curtidas": 529.0,
 "Comentários": 2.0,
 "Salvamentos": 19.0,
@@ -19101,6 +21785,94 @@
 }
 },
 {
+"id": "2000897580127454_1042027305601949",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-11T10:50:40-03:00",
+"data": "2026-12-11",
+"hora": "10:50",
+"titulo": "O básico só dá resultado quando vira rotina.",
+"link": "https://www.facebook.com/reel/4298716896927523/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1042027305601949.jpg",
+"met": {
+"Impressões": 104.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "17947426356380344",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-11T10:50:46-03:00",
+"data": "2026-12-11",
+"hora": "10:50",
+"titulo": "O básico só dá resultado quando vira rotina.",
+"link": "https://www.instagram.com/reel/Dgz4DRbgCZE/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/17947426356380344.jpg",
+"met": {
+"Alcance": 82.0,
+"Visualizações": 104.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 1.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1042241938913819",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-12-11T14:48:45-03:00",
+"data": "2026-12-11",
+"hora": "14:48",
+"titulo": "Uma boa camiseta preta é aquela que você vestiu ontem e já quer usar de novo.",
+"link": "https://www.facebook.com/1034536949684318/posts/1042241938913819",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1042241938913819.jpg",
+"met": {
+"Impressões": 1.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18114919040192533",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Carrossel",
+"quando": "2026-12-11T14:48:47-03:00",
+"data": "2026-12-11",
+"hora": "14:48",
+"titulo": "Uma boa camiseta preta é aquela que você vestiu ontem e já quer usar de novo.",
+"link": "https://www.instagram.com/p/Dg0TVl4BSw5/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18114919040192533.jpg",
+"met": {
+"Alcance": 82.0,
+"Visualizações": 193.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
 "id": "17896504413457687",
 "perfil": "Nossa Loja",
 "rede": "Instagram",
@@ -19116,9 +21888,9 @@
 ],
 "thumb": "thumbs/17896504413457687.jpg",
 "met": {
-"Alcance": 1634.0,
-"Visualizações": 2624.0,
-"Curtidas": 143.0,
+"Alcance": 1639.0,
+"Visualizações": 2629.0,
+"Curtidas": 144.0,
 "Comentários": 0.0,
 "Salvamentos": 5.0,
 "Compartilhamentos": 9.0
@@ -19188,8 +21960,8 @@
 ],
 "thumb": "thumbs/18136499819506659.jpg",
 "met": {
-"Alcance": 1756.0,
-"Visualizações": 2816.0,
+"Alcance": 1760.0,
+"Visualizações": 2819.0,
 "Curtidas": 216.0,
 "Comentários": 1.0,
 "Salvamentos": 11.0,
@@ -19221,6 +21993,94 @@
 }
 },
 {
+"id": "2000897580127454_1044125948725418",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-12-13T08:30:33-03:00",
+"data": "2026-12-13",
+"hora": "08:30",
+"titulo": "Se eu pudesse voltar ao meu primeiro dia como empresário, eu diria a mim mesmo uma coisa q",
+"link": "https://www.facebook.com/1034536949684318/posts/1044125948725418",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1044125948725418.jpg",
+"met": {
+"Impressões": 14.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18174478537476454",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Imagem",
+"quando": "2026-12-13T08:30:35-03:00",
+"data": "2026-12-13",
+"hora": "08:30",
+"titulo": "Se eu pudesse voltar ao meu primeiro dia como empresário, eu diria a mim mesmo uma coisa q",
+"link": "https://www.instagram.com/p/Dg4xpJXn6uy/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18174478537476454.jpg",
+"met": {
+"Alcance": 69.0,
+"Visualizações": 126.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "17898113355436628",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-14T08:56:31-03:00",
+"data": "2026-12-14",
+"hora": "08:56",
+"titulo": "Sua segunda-feira custa caro quando tudo precisa do seu “ok”.",
+"link": "https://www.instagram.com/reel/Dg7ZWa6of8T/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/17898113355436628.jpg",
+"met": {
+"Alcance": 143.0,
+"Visualizações": 181.0,
+"Curtidas": 2.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1045196648618348",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-14T08:56:37-03:00",
+"data": "2026-12-14",
+"hora": "08:56",
+"titulo": "Sua segunda-feira custa caro quando tudo precisa do seu “ok”.",
+"link": "https://www.facebook.com/reel/1807551890347912/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1045196648618348.jpg",
+"met": {
+"Impressões": 51.0,
+"Visualizações de vídeo": 1.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
 "id": "18141560293734082",
 "perfil": "Nossa Loja",
 "rede": "Instagram",
@@ -19237,8 +22097,8 @@
 "thumb": "thumbs/18141560293734082.jpg",
 "met": {
 "Alcance": 6292.0,
-"Visualizações": 10333.0,
-"Curtidas": 954.0,
+"Visualizações": 10336.0,
+"Curtidas": 955.0,
 "Comentários": 42.0,
 "Salvamentos": 28.0,
 "Compartilhamentos": 77.0
@@ -19266,6 +22126,50 @@
 "Comentários": 3.0,
 "Compartilhamentos": 1.0,
 "Cliques": 16.0
+}
+},
+{
+"id": "2000897580127454_1046413645163315",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Post",
+"quando": "2026-12-15T11:36:32-03:00",
+"data": "2026-12-15",
+"hora": "11:36",
+"titulo": "Você já fez as metas de 2027. Agora abre o WhatsApp e olha as decisões que mais voltaram p",
+"link": "https://www.facebook.com/1034536949684318/posts/1046413645163315",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1046413645163315.jpg",
+"met": {
+"Impressões": 2.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18030575240951244",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Carrossel",
+"quando": "2026-12-15T11:36:35-03:00",
+"data": "2026-12-15",
+"hora": "11:36",
+"titulo": "Você já fez as metas de 2027. Agora abre o WhatsApp e olha as decisões que mais voltaram p",
+"link": "https://www.instagram.com/p/Dg-QhXFBT3n/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18030575240951244.jpg",
+"met": {
+"Alcance": 76.0,
+"Visualizações": 169.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
 }
 },
 {
@@ -19498,12 +22402,56 @@
 ],
 "thumb": "thumbs/18234469252333650.jpg",
 "met": {
-"Alcance": 6813.0,
-"Visualizações": 10920.0,
-"Curtidas": 956.0,
+"Alcance": 6831.0,
+"Visualizações": 10945.0,
+"Curtidas": 957.0,
 "Comentários": 51.0,
 "Salvamentos": 37.0,
 "Compartilhamentos": 97.0
+}
+},
+{
+"id": "2000897580127454_1047789421692404",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-16T18:50:25-03:00",
+"data": "2026-12-16",
+"hora": "18:50",
+"titulo": "Presença não se compra no excesso.",
+"link": "https://www.facebook.com/reel/2274036153183874/",
+"produto": "",
+"produtos": [],
+"thumb": "",
+"met": {
+"Impressões": 7.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "17920107957589375",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-16T18:50:30-03:00",
+"data": "2026-12-16",
+"hora": "18:50",
+"titulo": "Presença não se compra no excesso.",
+"link": "https://www.instagram.com/reel/DhBm7h2Eugw/",
+"produto": "",
+"produtos": [],
+"thumb": "",
+"met": {
+"Alcance": 51.0,
+"Visualizações": 76.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
 }
 },
 {
@@ -19608,8 +22556,8 @@
 ],
 "thumb": "thumbs/18013164165006544.jpg",
 "met": {
-"Alcance": 1512.0,
-"Visualizações": 1978.0,
+"Alcance": 1514.0,
+"Visualizações": 1981.0,
 "Curtidas": 102.0,
 "Comentários": 3.0,
 "Salvamentos": 1.0,
@@ -19745,6 +22693,28 @@
 }
 },
 {
+"id": "18068185754717229",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-17T12:55:40-03:00",
+"data": "2026-12-17",
+"hora": "12:55",
+"titulo": "Se você vai esperar o Brasil ficar estável pra planejar o futuro da sua empresa, em que an",
+"link": "https://www.instagram.com/reel/DhDiyPOIrUh/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18068185754717229.jpg",
+"met": {
+"Alcance": 95.0,
+"Visualizações": 117.0,
+"Curtidas": 3.0,
+"Comentários": 1.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 1.0
+}
+},
+{
 "id": "139537698246300_1183483197370163",
 "perfil": "Prosperar",
 "rede": "Facebook",
@@ -19784,8 +22754,8 @@
 ],
 "thumb": "thumbs/17897126478653374.jpg",
 "met": {
-"Alcance": 481.0,
-"Visualizações": 718.0,
+"Alcance": 484.0,
+"Visualizações": 720.0,
 "Curtidas": 41.0,
 "Comentários": 1.0,
 "Salvamentos": 1.0,
@@ -19858,8 +22828,8 @@
 ],
 "thumb": "thumbs/17940686967413176.jpg",
 "met": {
-"Alcance": 298.0,
-"Visualizações": 382.0,
+"Alcance": 299.0,
+"Visualizações": 383.0,
 "Curtidas": 14.0,
 "Comentários": 0.0,
 "Salvamentos": 0.0,
@@ -19882,9 +22852,9 @@
 ],
 "thumb": "thumbs/18116982250882568.jpg",
 "met": {
-"Alcance": 1378.0,
-"Visualizações": 1707.0,
-"Curtidas": 120.0,
+"Alcance": 1380.0,
+"Visualizações": 1712.0,
+"Curtidas": 121.0,
 "Comentários": 0.0,
 "Salvamentos": 9.0,
 "Compartilhamentos": 9.0
@@ -19931,7 +22901,7 @@
 "thumb": "thumbs/18114247594916399.jpg",
 "met": {
 "Alcance": 1173.0,
-"Visualizações": 2768.0,
+"Visualizações": 2774.0,
 "Curtidas": 121.0,
 "Comentários": 1.0,
 "Salvamentos": 3.0,
@@ -20046,8 +23016,8 @@
 ],
 "thumb": "thumbs/18175033720475672.jpg",
 "met": {
-"Alcance": 521.0,
-"Visualizações": 713.0,
+"Alcance": 522.0,
+"Visualizações": 714.0,
 "Curtidas": 51.0,
 "Comentários": 3.0,
 "Salvamentos": 0.0,
@@ -20094,9 +23064,9 @@
 ],
 "thumb": "thumbs/18117221060147144.jpg",
 "met": {
-"Alcance": 661.0,
-"Visualizações": 1054.0,
-"Curtidas": 54.0,
+"Alcance": 664.0,
+"Visualizações": 1057.0,
+"Curtidas": 55.0,
 "Comentários": 0.0,
 "Salvamentos": 2.0,
 "Compartilhamentos": 2.0
@@ -20166,8 +23136,8 @@
 ],
 "thumb": "thumbs/18484376152138631.jpg",
 "met": {
-"Alcance": 1046.0,
-"Visualizações": 1591.0,
+"Alcance": 1054.0,
+"Visualizações": 1604.0,
 "Curtidas": 130.0,
 "Comentários": 1.0,
 "Salvamentos": 2.0,
@@ -20240,8 +23210,8 @@
 ],
 "thumb": "thumbs/18030488546941553.jpg",
 "met": {
-"Alcance": 403.0,
-"Visualizações": 1005.0,
+"Alcance": 406.0,
+"Visualizações": 1010.0,
 "Curtidas": 23.0,
 "Comentários": 0.0,
 "Salvamentos": 0.0,
@@ -20356,12 +23326,56 @@
 ],
 "thumb": "thumbs/17906860749612013.jpg",
 "met": {
-"Alcance": 828.0,
-"Visualizações": 1299.0,
+"Alcance": 831.0,
+"Visualizações": 1305.0,
 "Curtidas": 59.0,
 "Comentários": 0.0,
 "Salvamentos": 1.0,
 "Compartilhamentos": 1.0
+}
+},
+{
+"id": "2000897580127454_1050432624761417",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-19T08:57:42-03:00",
+"data": "2026-12-19",
+"hora": "08:57",
+"titulo": "A inteligência artificial não vai salvar uma empresa que não sabe para onde está indo.",
+"link": "https://www.facebook.com/reel/1188468727452257/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1050432624761417.jpg",
+"met": {
+"Impressões": 12.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18131460190931938",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-19T08:57:45-03:00",
+"data": "2026-12-19",
+"hora": "08:57",
+"titulo": "A inteligência artificial não vai salvar uma empresa que não sabe para onde está indo.",
+"link": "https://www.instagram.com/reel/DhIRdSbDGTC/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18131460190931938.jpg",
+"met": {
+"Alcance": 72.0,
+"Visualizações": 110.0,
+"Curtidas": 2.0,
+"Comentários": 1.0,
+"Salvamentos": 2.0,
+"Compartilhamentos": 0.0
 }
 },
 {
@@ -20448,9 +23462,9 @@
 ],
 "thumb": "thumbs/17967690975235233.jpg",
 "met": {
-"Alcance": 2556.0,
-"Visualizações": 3972.0,
-"Curtidas": 366.0,
+"Alcance": 2580.0,
+"Visualizações": 4011.0,
+"Curtidas": 370.0,
 "Comentários": 8.0,
 "Salvamentos": 11.0,
 "Compartilhamentos": 36.0
@@ -20496,12 +23510,78 @@
 ],
 "thumb": "thumbs/18176142382478335.jpg",
 "met": {
-"Alcance": 1930.0,
-"Visualizações": 4134.0,
-"Curtidas": 167.0,
+"Alcance": 2038.0,
+"Visualizações": 4327.0,
+"Curtidas": 183.0,
 "Comentários": 0.0,
 "Salvamentos": 18.0,
 "Compartilhamentos": 17.0
+}
+},
+{
+"id": "18127179151945919",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Imagem",
+"quando": "2026-12-19T13:17:38-03:00",
+"data": "2026-12-19",
+"hora": "13:17",
+"titulo": "O futuro de uma empresa é construído e saber fazer isso dentro de um cenário de incertezas",
+"link": "https://www.instagram.com/p/DhIvQVFoj7f/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18127179151945919.jpg",
+"met": {
+"Alcance": 858.0,
+"Visualizações": 1417.0,
+"Curtidas": 13.0,
+"Comentários": 4.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 2.0
+}
+},
+{
+"id": "2000897580127454_1050731784731501",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-19T15:00:27-03:00",
+"data": "2026-12-19",
+"hora": "15:00",
+"titulo": "Seu cliente está em vários lugares. Mas será que a sua equipe comercial está onde ele está",
+"link": "https://www.facebook.com/reel/1533807155231527/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1050731784731501.jpg",
+"met": {
+"Impressões": 31.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18141268153676531",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-19T15:00:54-03:00",
+"data": "2026-12-19",
+"hora": "15:00",
+"titulo": "Seu cliente está em vários lugares. Mas será que a sua equipe comercial está onde ele está",
+"link": "https://www.instagram.com/reel/DhI7BX3FDcr/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18141268153676531.jpg",
+"met": {
+"Alcance": 43.0,
+"Visualizações": 66.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
 }
 },
 {
@@ -20544,9 +23624,9 @@
 ],
 "thumb": "thumbs/18511235320103421.jpg",
 "met": {
-"Alcance": 7054.0,
-"Visualizações": 12883.0,
-"Curtidas": 1126.0,
+"Alcance": 7135.0,
+"Visualizações": 13092.0,
+"Curtidas": 1147.0,
 "Comentários": 4.0,
 "Salvamentos": 81.0,
 "Compartilhamentos": 139.0
@@ -20645,6 +23725,94 @@
 "met": {}
 },
 {
+"id": "2000897580127454_1050879104716769",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-19T19:01:01-03:00",
+"data": "2026-12-19",
+"hora": "19:01",
+"titulo": "O planejamento não pode se tornar uma desculpa sofisticada para não executar.",
+"link": "https://www.facebook.com/reel/1071064712688539/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1050879104716769.jpg",
+"met": {
+"Impressões": 40.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18119702267125545",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-19T19:01:41-03:00",
+"data": "2026-12-19",
+"hora": "19:01",
+"titulo": "O planejamento não pode se tornar uma desculpa sofisticada para não executar.",
+"link": "https://www.instagram.com/reel/DhJWkFDir30/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18119702267125545.jpg",
+"met": {
+"Alcance": 56.0,
+"Visualizações": 73.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
+"id": "2000897580127454_1051376431333703",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-20T08:00:49-03:00",
+"data": "2026-12-20",
+"hora": "08:00",
+"titulo": "Quanto dinheiro você está deixando de ganhar por ocupar o seu tempo com tarefas que outra ",
+"link": "https://www.facebook.com/reel/1325511166411254/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1051376431333703.jpg",
+"met": {
+"Impressões": 118.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18119080685168454",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-20T08:01:13-03:00",
+"data": "2026-12-20",
+"hora": "08:01",
+"titulo": "Quanto dinheiro você está deixando de ganhar por ocupar o seu tempo com tarefas que outra ",
+"link": "https://www.instagram.com/reel/DhKvyvpknVw/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18119080685168454.jpg",
+"met": {
+"Alcance": 63.0,
+"Visualizações": 86.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 1.0,
+"Compartilhamentos": 0.0
+}
+},
+{
 "id": "bs-nl-fb-20261220-1000",
 "perfil": "Nossa Loja",
 "rede": "Facebook",
@@ -20737,6 +23905,50 @@
 }
 },
 {
+"id": "2000897580127454_1051573074647372",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-20T12:00:56-03:00",
+"data": "2026-12-20",
+"hora": "12:00",
+"titulo": "De que adianta analisar onde sua empresa está se você ainda não definiu onde quer chegar?",
+"link": "https://www.facebook.com/reel/1749116200121622/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1051573074647372.jpg",
+"met": {
+"Impressões": 204.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18149800231609954",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-20T12:01:29-03:00",
+"data": "2026-12-20",
+"hora": "12:01",
+"titulo": "De que adianta analisar onde sua empresa está se você ainda não definiu onde quer chegar?",
+"link": "https://www.instagram.com/reel/DhLLRb6ju-K/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18149800231609954.jpg",
+"met": {
+"Alcance": 78.0,
+"Visualizações": 104.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
 "id": "18095638685711514",
 "perfil": "Nossa Loja",
 "rede": "Instagram",
@@ -20752,9 +23964,9 @@
 ],
 "thumb": "thumbs/18095638685711514.jpg",
 "met": {
-"Alcance": 951.0,
-"Visualizações": 1380.0,
-"Curtidas": 86.0,
+"Alcance": 961.0,
+"Visualizações": 1390.0,
+"Curtidas": 87.0,
 "Comentários": 0.0,
 "Salvamentos": 1.0,
 "Compartilhamentos": 1.0
@@ -20776,11 +23988,11 @@
 ],
 "thumb": "thumbs/18651190225028943.jpg",
 "met": {
-"Alcance": 3624.0,
-"Visualizações": 7198.0,
-"Curtidas": 422.0,
+"Alcance": 3770.0,
+"Visualizações": 7511.0,
+"Curtidas": 445.0,
 "Comentários": 1.0,
-"Salvamentos": 21.0,
+"Salvamentos": 23.0,
 "Compartilhamentos": 26.0
 }
 },
@@ -20871,6 +24083,50 @@
 }
 },
 {
+"id": "2000897580127454_1051909731280373",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-20T20:00:45-03:00",
+"data": "2026-12-20",
+"hora": "20:00",
+"titulo": "Enquanto você procura uma fórmula revolucionária para aumentar o faturamento, talvez estej",
+"link": "https://www.facebook.com/reel/1695157972353416/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1051909731280373.jpg",
+"met": {
+"Impressões": 208.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18169593913489587",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-20T20:01:18-03:00",
+"data": "2026-12-20",
+"hora": "20:01",
+"titulo": "Enquanto você procura uma fórmula revolucionária para aumentar o faturamento, talvez estej",
+"link": "https://www.instagram.com/reel/DhMCMdyAE8A/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18169593913489587.jpg",
+"met": {
+"Alcance": 65.0,
+"Visualizações": 79.0,
+"Curtidas": 3.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
+}
+},
+{
 "id": "102535111443034_1769584255179216",
 "perfil": "Nossa Loja",
 "rede": "Facebook",
@@ -20910,12 +24166,34 @@
 ],
 "thumb": "thumbs/17983924650135829.jpg",
 "met": {
-"Alcance": 2132.0,
-"Visualizações": 5654.0,
-"Curtidas": 109.0,
+"Alcance": 2152.0,
+"Visualizações": 5744.0,
+"Curtidas": 110.0,
 "Comentários": 0.0,
 "Salvamentos": 3.0,
 "Compartilhamentos": 3.0
+}
+},
+{
+"id": "18006873093042181",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Carrossel",
+"quando": "2026-12-20T22:33:29-03:00",
+"data": "2026-12-20",
+"hora": "22:33",
+"titulo": "Se tem uma coisa que eu considero dever de pai e mãe é criar memórias com os filhos. É iss",
+"link": "https://www.instagram.com/p/DhMTq9OEeRD/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18006873093042181.jpg",
+"met": {
+"Alcance": 142.0,
+"Visualizações": 315.0,
+"Curtidas": 12.0,
+"Comentários": 1.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 0.0
 }
 },
 {
@@ -20934,9 +24212,9 @@
 ],
 "thumb": "thumbs/17892540990622192.jpg",
 "met": {
-"Alcance": 1820.0,
-"Visualizações": 2909.0,
-"Curtidas": 162.0,
+"Alcance": 1877.0,
+"Visualizações": 2989.0,
+"Curtidas": 166.0,
 "Comentários": 0.0,
 "Salvamentos": 6.0,
 "Compartilhamentos": 2.0
@@ -20980,8 +24258,52 @@
 "produtos": [],
 "thumb": "thumbs/2540528056356254.jpg",
 "met": {
-"Alcance": 31.0,
-"Visualizações": 32.0
+"Alcance": 34.0,
+"Visualizações": 35.0
+}
+},
+{
+"id": "2000897580127454_1052652957872717",
+"perfil": "Nossa Loja",
+"rede": "Facebook",
+"formato": "Reel/vídeo",
+"quando": "2026-12-21T13:52:45-03:00",
+"data": "2026-12-21",
+"hora": "13:52",
+"titulo": "Talvez o problema não seja a nova geração. Talvez seja a sua empresa tentando liderar pess",
+"link": "https://www.facebook.com/reel/1175862561828735/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/2000897580127454_1052652957872717.jpg",
+"met": {
+"Impressões": 63.0,
+"Visualizações de vídeo": 0.0,
+"Reações": 0.0,
+"Comentários": 0.0,
+"Compartilhamentos": 0.0,
+"Cliques": 0.0
+}
+},
+{
+"id": "18121781339602800",
+"perfil": "thomazmorganti",
+"rede": "Instagram",
+"formato": "Reel/vídeo",
+"quando": "2026-12-21T13:52:54-03:00",
+"data": "2026-12-21",
+"hora": "13:52",
+"titulo": "Talvez o problema não seja a nova geração. Talvez seja a sua empresa tentando liderar pess",
+"link": "https://www.instagram.com/reel/DhN80JhAtNa/",
+"produto": "",
+"produtos": [],
+"thumb": "thumbs/18121781339602800.jpg",
+"met": {
+"Alcance": 54.0,
+"Visualizações": 75.0,
+"Curtidas": 1.0,
+"Comentários": 0.0,
+"Salvamentos": 0.0,
+"Compartilhamentos": 1.0
 }
 },
 {
@@ -21000,8 +24322,8 @@
 ],
 "thumb": "thumbs/1685517336400476.jpg",
 "met": {
-"Alcance": 17.0,
-"Visualizações": 17.0
+"Alcance": 20.0,
+"Visualizações": 20.0
 }
 },
 {
@@ -21040,11 +24362,11 @@
 ],
 "thumb": "thumbs/18082315532438079.jpg",
 "met": {
-"Alcance": 224.0,
-"Visualizações": 250.0,
+"Alcance": 235.0,
+"Visualizações": 267.0,
 "Respostas": 0.0,
 "Compartilhamentos": 0.0,
-"Interações": 5.0
+"Interações": 6.0
 }
 },
 {
@@ -21063,8 +24385,8 @@
 ],
 "thumb": "thumbs/18131865166933077.jpg",
 "met": {
-"Alcance": 109.0,
-"Visualizações": 130.0,
+"Alcance": 121.0,
+"Visualizações": 145.0,
 "Respostas": 0.0,
 "Compartilhamentos": 0.0,
 "Interações": 2.0
@@ -21110,11 +24432,11 @@
 ],
 "thumb": "",
 "met": {
-"Alcance": 324.0,
-"Visualizações": 471.0,
-"Curtidas": 13.0,
+"Alcance": 360.0,
+"Visualizações": 529.0,
+"Curtidas": 19.0,
 "Comentários": 0.0,
-"Salvamentos": 0.0,
+"Salvamentos": 1.0,
 "Compartilhamentos": 0.0
 }
 },
@@ -21156,8 +24478,8 @@
 "produtos": [],
 "thumb": "thumbs/18137861968689765.jpg",
 "met": {
-"Alcance": 57.0,
-"Visualizações": 60.0,
+"Alcance": 72.0,
+"Visualizações": 81.0,
 "Respostas": 0.0,
 "Compartilhamentos": 0.0,
 "Interações": 0.0
@@ -21217,8 +24539,8 @@
 ],
 "thumb": "thumbs/18152054314575207.jpg",
 "met": {
-"Alcance": 26.0,
-"Visualizações": 32.0,
+"Alcance": 42.0,
+"Visualizações": 53.0,
 "Respostas": 0.0,
 "Compartilhamentos": 0.0,
 "Interações": 0.0
@@ -21240,8 +24562,8 @@
 ],
 "thumb": "thumbs/1029175926439166.jpg",
 "met": {
-"Alcance": 2.0,
-"Visualizações": 2.0
+"Alcance": 5.0,
+"Visualizações": 5.0
 }
 },
 {
@@ -21260,8 +24582,8 @@
 ],
 "thumb": "thumbs/18122299361591326.jpg",
 "met": {
-"Alcance": 51.0,
-"Visualizações": 74.0,
+"Alcance": 97.0,
+"Visualizações": 116.0,
 "Respostas": 0.0,
 "Compartilhamentos": 0.0,
 "Interações": 0.0
@@ -21276,7 +24598,7 @@
 },
 {
 "label": "Atualizado em",
-"value": "2026-12-22T09:44:16.756967-03:00"
+"value": "2026-12-22T11:41:17.900726-03:00"
 },
 {
 "label": "Regra",
