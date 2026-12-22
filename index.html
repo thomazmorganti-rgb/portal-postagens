@@ -639,6 +639,20 @@ a.pnm:hover{text-decoration:underline}
 .clr-f{display:inline-flex;align-items:center;gap:6px;border:0;background:none;min-height:40px;padding:0 8px;font:700 14px var(--sans);color:var(--ouro-ink);cursor:pointer;flex:none;border-radius:999px}
 .clr-f svg{width:14px;height:14px}
 .clr-f:hover{background:var(--soft)}
+/* Dias bloqueados */
+:root{--blq-bg:light-dark(#F1EFEE,#222120);--blq-ink:light-dark(#8A3B2E,#FF9E8F)}
+.cell.bloq{background:repeating-linear-gradient(135deg,var(--blq-bg) 0 6px,var(--sf) 6px 12px)}
+.cell.out.bloq{background:repeating-linear-gradient(135deg,var(--blq-bg) 0 6px,var(--soft) 6px 12px)}
+.blq{display:flex;align-items:flex-start;gap:5px;font-size:11.5px;font-weight:700;line-height:1.3;color:var(--blq-ink);background:var(--sf);border:1px dashed currentColor;border-radius:6px;padding:3px 6px}
+.blq .bi,.blq-l .bi{width:13px;height:13px;flex:none;margin-top:1px}
+.blq.big{font-size:14px;padding:10px 12px;margin:0 0 12px;border-radius:12px}
+.blq.big .bi{width:18px;height:18px}
+.blq.big b{display:block}
+.blq-l{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;color:var(--blq-ink)}
+.cell.bloq .chip{box-shadow:0 0 0 2px var(--bad)}
+.cal.month .cell.bloq>.bi{width:12px;height:12px;color:var(--blq-ink)}
+.key .sw.blk{background:repeating-linear-gradient(135deg,var(--blq-ink) 0 2px,transparent 2px 5px);border:1px solid var(--blq-ink)}
+.cal.week .cell.bloq .blq{font-size:12px}
 </style>
 </head>
 <body>
@@ -853,6 +867,28 @@ const gchip = rs => {
   const r = rs[0], s = stDe(rs), th = rs.find(x => x.thumb) || r, ok = rs.filter(x => x.status === 'Realizado' || x.status === 'Fora do plano').length;
   return `<button class="chip ${netC(rs)}${rs.every(x => SAIU(x.status)) ? ' feito' : ''}" data-g="${regG(rs)}" title="${esc(`${nomeDe(r)}\n${lugares(rs)}\n${ok} de ${rs.length} já saíram`)}" aria-label="${esc(`${r.hora}, ${nomeDe(r)}, ${grp(r.formato)}, ${lugares(rs)}, ${ok} de ${rs.length} já saíram`)}">${icon(r.formato)}<span class="t">${esc(r.hora)}</span>${tagsDe(rs)}<span class="n">${esc(nomeDe(r))}</span><span class="vz">${redeTxt(rs)}</span>${sicon(s)}${img(th.thumb, '', th.drive)}</button>`;
 };
+/* Dias bloqueados: sem nenhuma postagem (regras de agendamento do Thomaz e aniversários dos Mestres da Origem) */
+const BLOQ = {};
+for (const [k, v] of [
+  ['02-10', 'Aniversário do Mestre Gabriel'], ['03-27', 'Dia da Ressurreição do Mestre Gabriel'], ['07-22', 'Aniversário da UDV'],
+  ['09-24', 'Dia da morte do Mestre Gabriel'], ['09-27', 'Dia de São Cosme e Damião'], ['11-01', 'Dia da Confirmação da UDV no Astral Superior'],
+  ['12-24', 'Véspera de Natal'], ['12-25', 'Natal'], ['12-30', 'Véspera de Ano Novo'], ['12-31', 'Ano Novo'],
+  ['02-06', 'Aniversário de Manuel Severino Féliz, Pernambuco'], ['02-18', 'Aniversário de Francisco Roberto Evangelista'],
+  ['02-25', 'Aniversário de Francisco dos Anjos Feitosa, Sidon'], ['03-30', 'Aniversário de Raimundo Monteiro de Souza'],
+  ['04-08', 'Aniversário de Raimundo Pereira da Paixão'], ['04-14', 'Aniversário de Florêncio Siqueira de Carvalho'],
+  ['04-24', 'Aniversário de Jair Gabriel da Costa'], ['05-01', 'Aniversário de Raimundo Ribeiro das Chagas, Bacurau'],
+  ['05-06', 'Aniversário de Napoleão Victor de Oliveira'], ['05-06', 'Aniversário de João Ferreira de Souza, Janico'],
+  ['07-05', 'Aniversário de Cícero Alexandre Lopes'], ['07-31', 'Aniversário de Francisco Adamir Lima'],
+  ['08-27', 'Aniversário de José Luiz de Oliveira'], ['08-31', 'Aniversário de José Roberto Souto Maior'],
+  ['09-05', 'Aniversário de Antônio Domingos Ramos'], ['09-28', 'Aniversário de Raimunda Ferreira da Costa, Pequenina'],
+  ['10-18', 'Aniversário de Antônio Gabriel da Costa'], ['10-22', 'Aniversário de Rubens Rodrigues'],
+  ['11-12', 'Aniversário de Raimundo Carneiro Braga'], ['11-15', 'Aniversário de Francisco Herculano de Oliveira'],
+  ['12-05', 'Aniversário de Geraldo Florêncio de Carvalho'], ['12-06', 'Aniversário de Hilton Pereira Pinho'],
+  ['12-24', 'Aniversário de Bartolomeu Pinheiro do Nascimento'], ['12-30', 'Aniversário de Manoel Nogueira da Silva']
+]) (BLOQ[k] ||= []).push(v);
+const bloqDe = k => BLOQ[k.slice(5)] || null;
+const IC_BLQ = '<svg class="bi" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.6 3.6l8.8 8.8" stroke="currentColor" stroke-width="1.7"/></svg>';
+const blqTag = (k, curto) => { const b = bloqDe(k); return b ? `<div class="blq" title="${esc('Dia bloqueado, sem postagens: ' + b.join(' · '))}">${IC_BLQ}<span>${esc(curto ? b[0] + (b.length > 1 ? ` +${b.length - 1}` : '') : b.join(' · '))}</span></div>` : ''; };
 const SAIU = s => s === 'Realizado' || s === 'Fora do plano';
 const chip = r => `<button class="chip ${net(r.rede)}${SAIU(r.status) ? ' feito' : ''}" data-id="${esc(r.id)}" title="${esc(`${r.perfil}, ${r.rede}, ${grp(r.formato)}, ${r.status}\n${r.titulo}`)}" aria-label="${esc(`${r.hora}, ${r.perfil}, ${r.rede}, ${grp(r.formato)}, ${nomeDe(r)}, ${r.status}`)}">${icon(r.formato)}<span class="t">${esc(r.hora)}</span>${tag(r.perfil)}<span class="n">${esc(nomeDe(r))}</span>${sicon(r.status)}${img(r.thumb, '', r.drive)}</button>`;
 function mes() {
@@ -865,12 +901,12 @@ function mes() {
     const d = new Date(start); d.setDate(start.getDate() + i); const k = ymd(d); const list = map[k] || [];
     if (i >= 35 && d.getMonth() !== m) break;
     if (i % 7 === 0 && i + 7 < 42) { const fimSem = new Date(d); fimSem.setDate(d.getDate() + 6); if (ymd(fimSem) < PRIMEIRO && ymd(fimSem) < ymd(new Date())) { i += 6; continue; } }
-    const cls = `cell ${d.getMonth() !== m ? 'out' : ''} ${k === today ? 'today' : ''}`;
+    const cls = `cell ${d.getMonth() !== m ? 'out' : ''} ${k === today ? 'today' : ''}${bloqDe(k) ? ' bloq' : ''}`;
     if (narrow.matches) {
-      html += `<div class="${cls}" data-day="${k}" role="button" tabindex="0" aria-label="${d.getDate()} de ${MES[d.getMonth()]}, ${list.length} posts"><span class="dn">${d.getDate()}</span><span class="pts">${list.slice(0, 8).map(r => `<i class="pt ${net(r.rede)} ${SC[r.status] || ''}"></i>`).join('')}</span>${list.length > 8 ? `<span class="cnt">+${list.length - 8}</span>` : ''}</div>`;
+      html += `<div class="${cls}" data-day="${k}" role="button" tabindex="0" aria-label="${d.getDate()} de ${MES[d.getMonth()]}, ${list.length} posts${bloqDe(k) ? ', dia bloqueado: ' + esc(bloqDe(k).join(', ')) : ''}"><span class="dn">${d.getDate()}</span>${bloqDe(k) ? IC_BLQ : ''}<span class="pts">${list.slice(0, 8).map(r => `<i class="pt ${net(r.rede)} ${SC[r.status] || ''}"></i>`).join('')}</span>${list.length > 8 ? `<span class="cnt">+${list.length - 8}</span>` : ''}</div>`;
     } else {
       const gs = agrupa(list), shown = gs.slice(0, 5);
-      html += `<div class="${cls}"><button class="dn" data-day="${k}" aria-label="Ver ${d.getDate()} de ${MES[d.getMonth()]}">${d.getDate()}</button>${shown.map(gchip).join('')}${gs.length > 5 ? `<button class="more" data-day="${k}">+${gs.length - 5} ${gs.length - 5 === 1 ? 'peça' : 'peças'}</button>` : ''}</div>`;
+      html += `<div class="${cls}"><button class="dn" data-day="${k}" aria-label="Ver ${d.getDate()} de ${MES[d.getMonth()]}">${d.getDate()}</button>${blqTag(k, true)}${shown.map(gchip).join('')}${gs.length > 5 ? `<button class="more" data-day="${k}">+${gs.length - 5} ${gs.length - 5 === 1 ? 'peça' : 'peças'}</button>` : ''}</div>`;
     }
   }
   return `<div class="cal month">${html}</div>`;
@@ -885,7 +921,7 @@ function sem() {
   for (let i = 0; i < 7; i++) {
     const d = new Date(d0); d.setDate(d0.getDate() + i); const k = ymd(d); const list = map[k] || [];
     const lab = narrow.matches ? `${DSL[d.getDay()][0].toUpperCase() + DSL[d.getDay()].slice(1)}, ${d.getDate()} de ${MES[d.getMonth()]}${k === today ? ' (hoje)' : ''}` : `${DS[i]} ${d.getDate()}`;
-    html += `<div class="cell ${k === today ? 'today' : ''}"><button class="dn" data-day="${k}">${lab}</button>${agrupa(list).map(gchip).join('') || '<span class="more">Sem posts</span>'}</div>`;
+    html += `<div class="cell ${k === today ? 'today' : ''}${bloqDe(k) ? ' bloq' : ''}"><button class="dn" data-day="${k}">${lab}</button>${blqTag(k)}${agrupa(list).map(gchip).join('') || (bloqDe(k) ? '' : '<span class="more">Sem posts</span>')}</div>`;
   }
   return `<div class="cal week">${html}</div>`;
 }
@@ -898,13 +934,13 @@ function card(r) {
 function dia() {
   const k = ymd(st.d); const list = (byDay(filt())[k] || []);
   $('when').textContent = `${st.d.getDate()} de ${MES[st.d.getMonth()]}`;
-  return `<section class="day"><h2>${DSL[st.d.getDay()][0].toUpperCase() + DSL[st.d.getDay()].slice(1)}, ${st.d.getDate()} de ${MES[st.d.getMonth()]}</h2>${list.map(card).join('') || '<p class="empty">Nenhum post neste dia com esses filtros.</p>'}</section>`;
+  return `<section class="day"><h2>${DSL[st.d.getDay()][0].toUpperCase() + DSL[st.d.getDay()].slice(1)}, ${st.d.getDate()} de ${MES[st.d.getMonth()]}</h2>${bloqDe(k) ? `<div class="blq big">${IC_BLQ}<span><b>Dia bloqueado: sem postagens</b>${esc(bloqDe(k).join(' · '))}</span></div>` : ''}${list.map(card).join('') || '<p class="empty">Nenhum post neste dia com esses filtros.</p>'}</section>`;
 }
 function lista() {
   const list = filt();
   $('when').textContent = list.length + ' posts';
   const mk = (r, k) => (r.metricas || {})[k];
-  const body = list.map(r => { const l = safeLink(r.link); return `<tr data-id="${esc(r.id)}"><td class="im-c">${img(r.thumb, '', r.drive) || ''}</td><td class="big">${esc(nomeDe(r))}</td><td>${esc(fmtData(r.data))} às ${esc(r.hora)}</td><td>${tag(r.perfil)} ${esc(r.perfil)}</td><td>${esc(r.rede)}, ${esc(grp(r.formato))}</td><td>${stPill(r.status)}</td><td class="num">${nf(mk(r,'Alcance') ?? mk(r,'Impressões'))}</td><td class="num">${nf(mk(r,'Visualizações') ?? mk(r,'Visualizações de vídeo'))}</td><td>${l ? `<a href="${esc(l)}" target="_blank" rel="noopener">Abrir</a>` : ''}</td><td>${(d => d ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${d.lab.includes('pasta') ? 'Pasta' : 'Arte'}</a>` : '')(driveDe([r]))}</td></tr>`; }).join('');
+  const body = list.map(r => { const l = safeLink(r.link); return `<tr data-id="${esc(r.id)}"><td class="im-c">${img(r.thumb, '', r.drive) || ''}</td><td class="big">${esc(nomeDe(r))}</td><td>${esc(fmtData(r.data))} às ${esc(r.hora)}${bloqDe(r.data) ? `<br><span class="blq-l" title="${esc(bloqDe(r.data).join(' · '))}">${IC_BLQ}dia bloqueado</span>` : ''}</td><td>${tag(r.perfil)} ${esc(r.perfil)}</td><td>${esc(r.rede)}, ${esc(grp(r.formato))}</td><td>${stPill(r.status)}</td><td class="num">${nf(mk(r,'Alcance') ?? mk(r,'Impressões'))}</td><td class="num">${nf(mk(r,'Visualizações') ?? mk(r,'Visualizações de vídeo'))}</td><td>${l ? `<a href="${esc(l)}" target="_blank" rel="noopener">Abrir</a>` : ''}</td><td>${(d => d ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${d.lab.includes('pasta') ? 'Pasta' : 'Arte'}</a>` : '')(driveDe([r]))}</td></tr>`; }).join('');
   return `<div class="tbl-wrap"><table class="stack"><thead><tr><th><span hidden>Imagem</span></th><th>Produto</th><th>Quando</th><th>Perfil</th><th>Rede e formato</th><th>Status</th><th class="num">Alcance</th><th class="num">Visualizações</th><th>Post</th><th>Drive</th></tr></thead><tbody>${body || '<tr><td colspan="10" class="empty">Nenhum post com esses filtros.</td></tr>'}</tbody></table></div>`;
 }
 function render() {
@@ -1378,7 +1414,7 @@ function exportar() {
 $('x-xls').addEventListener('click', exportar);
 
 /* ---------- Legenda, seções e início ---------- */
-$('key').innerHTML = `<span><i class="sw ig"></i>Instagram</span><span><i class="sw fb"></i>Facebook</span><span>${ICS.Feed}Feed</span><span>${ICS.Reels}Reels</span><span>${ICS.Story}Story</span>` + ['Realizado', 'Não saiu', 'Aguardando', 'Fora do plano', 'Agendado'].map(s => `<span>${sicon(s)}${s}</span>`).join('');
+$('key').innerHTML = `<span><i class="sw ig"></i>Instagram</span><span><i class="sw fb"></i>Facebook</span><span>${ICS.Feed}Feed</span><span>${ICS.Reels}Reels</span><span>${ICS.Story}Story</span>` + ['Realizado', 'Não saiu', 'Aguardando', 'Fora do plano', 'Agendado'].map(s => `<span>${sicon(s)}${s}</span>`).join('') + `<span><i class="sw blk"></i>Dia bloqueado, sem postagens (datas da UDV, feriados e aniversários dos Mestres da Origem)</span>`;
 const HELP = [['Realizado', 'Estava previsto e saiu: um post do mesmo perfil, rede e tipo entre 30 minutos antes e 4 horas depois do horário.'], ['Não saiu', 'Estava previsto, o horário passou há mais de 4 horas e nada foi publicado.'], ['Aguardando', 'Estava previsto e o horário passou há menos de 4 horas. A publicação ainda pode aparecer.'], ['Agendado', 'Previsto para o futuro.'], ['Fora do plano', 'Saiu, mas não estava em nenhuma agenda.']];
 $('help-dl').innerHTML = HELP.map(([s, t]) => `<dt>${stPill(s)}</dt><dd>${esc(t)}</dd>`).join('');
 const HASH = { cal: 'calendario', rel: 'redes', prod: 'produtos' };
