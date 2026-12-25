@@ -21927,7 +21927,7 @@
 "alcance": null,
 "views": 484.0,
 "inter": 40.0,
-"seg": 2835.0
+"seg": 2834.0
 },
 {
 "d": "2026-12-22",
@@ -21977,7 +21977,7 @@
 "alcance": null,
 "views": 741.0,
 "inter": 47.0,
-"seg": 2835.0
+"seg": 2834.0
 },
 {
 "d": "2026-12-23",
@@ -22027,15 +22027,15 @@
 "alcance": null,
 "views": 350.0,
 "inter": 33.0,
-"seg": 2835.0
+"seg": 2834.0
 },
 {
 "d": "2026-12-24",
 "p": "Nossa Loja",
 "r": "Instagram",
-"novos": 0.0,
+"novos": 12.0,
 "alcance": 3173.0,
-"views": 14825.0,
+"views": 14830.0,
 "inter": 1093.0,
 "contas": 778.0
 },
@@ -22053,7 +22053,7 @@
 "d": "2026-12-24",
 "p": "Prosperar",
 "r": "Instagram",
-"novos": 0.0,
+"novos": 16.0,
 "alcance": 5448.0,
 "views": 9753.0,
 "inter": 818.0,
@@ -22075,19 +22075,19 @@
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 17.0,
-"inter": 1.0,
-"seg": 2835.0
+"views": 118.0,
+"inter": 8.0,
+"seg": 2834.0
 },
 {
 "d": "2026-12-25",
 "p": "Nossa Loja",
 "r": "Instagram",
 "novos": 0.0,
-"alcance": 109.0,
-"views": 394.0,
-"inter": 10.0,
-"contas": 9.0
+"alcance": 1021.0,
+"views": 3576.0,
+"inter": 124.0,
+"contas": 108.0
 },
 {
 "d": "2026-12-25",
@@ -22095,7 +22095,7 @@
 "r": "Facebook",
 "novos": 0.0,
 "alcance": null,
-"views": 1.0,
+"views": 4.0,
 "inter": 0.0,
 "seg": 94.0
 },
@@ -22104,10 +22104,10 @@
 "p": "Prosperar",
 "r": "Instagram",
 "novos": 0.0,
-"alcance": 209.0,
-"views": 281.0,
-"inter": 11.0,
-"contas": 10.0
+"alcance": 1668.0,
+"views": 2513.0,
+"inter": 95.0,
+"contas": 78.0
 },
 {
 "d": "2026-12-25",
@@ -22124,7 +22124,7 @@
 {
 "perfil": "Nossa Loja",
 "rede": "Facebook",
-"seguidores": 2835.0,
+"seguidores": 2834.0,
 "em": "2026-12-25"
 },
 {
@@ -22142,7 +22142,7 @@
 {
 "perfil": "Prosperar",
 "rede": "Instagram",
-"seguidores": 7159.0,
+"seguidores": 7166.0,
 "em": "2026-12-25"
 },
 {
@@ -30237,7 +30237,7 @@
 },
 {
 "label": "Atualizado em",
-"value": "2026-12-25T13:37:04.753891-03:00"
+"value": "2026-12-25T19:37:31.469311-03:00"
 },
 {
 "label": "Regra",
