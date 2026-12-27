@@ -3,6 +3,8 @@
 # Lê as entradas, o histórico (dados.json do repositório) e grava dados.json, index.html e thumbs/.
 # Entradas (JSON ou texto; todas opcionais, mas as agendas dão o "previsto"):
 #   agenda_tt.md, agenda_cortes.md, plano_bs.json   (docs do Projeto)
+#   agenda_edificar_paz.md, agenda_lotes_biografias_jan.md, agenda_produtos_nossaloja.md,
+#   agenda_leva_24dez.md, agenda_leva_25dez.md   (agendas de feed das tarefas diárias; opcionais)
 #   vidiq.json (vidiq_social_post_list) | fb_sched_nl.json, fb_sched_pr.json (list_scheduled_posts)
 #   ig_media.json, ig_stories.json, fb_posts.json, fb_stories.json   (Windsor get_data, lista "data")
 #   ig_daily.json, fb_daily.json, ig_account.json                    (Windsor get_data, relatórios)
@@ -11,7 +13,8 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 TZ = timezone(timedelta(hours=-3))
-INI, FIM = datetime(2026, 12, 14, tzinfo=TZ), datetime(2027, 1, 20, tzinfo=TZ)
+INI = datetime(2026, 12, 14, tzinfo=TZ)
+FIM = max(datetime(2027, 1, 20, tzinfo=TZ), datetime.now(TZ) + timedelta(days=75))   # janela do previsto: até 75 dias à frente
 src = sys.argv[1]
 repo = sys.argv[2] if len(sys.argv) > 2 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TH = os.path.join(repo, 'thumbs')
@@ -233,6 +236,53 @@ for fn, perfil in (('fb_sched_nl.json', 'Nossa Loja'), ('fb_sched_pr.json', 'Pro
 for p in (load('plano_bs.json', []) or []):
     q = datetime.fromisoformat(p['quando']).replace(tzinfo=TZ)
     add(p['perfil'], p['rede'], 'Carrossel' if (p.get('titulo') or '').startswith('Carrossel') else 'Story', q, p.get('titulo') or 'Story com link', 'Business Suite', '', p.get('produto') or '')
+
+# 6. Agendas de feed publicadas pelas tarefas diárias (docs claude/agenda_*.md além de Tire a Trave e cortes)
+DEST = {'NL': [('Nossa Loja', 'Instagram'), ('Nossa Loja', 'Facebook')],
+        'R': [('Nossa Loja', 'Instagram'), ('Prosperar', 'Instagram'), ('Nossa Loja', 'Facebook')],
+        'C': [('Nossa Loja', 'Instagram'), ('Prosperar', 'Instagram'), ('Nossa Loja', 'Facebook'), ('Prosperar', 'Facebook')]}
+def hora_doc(txt, padrao=(12, 0)):
+    m = re.search(r'Hor[áa]rio[^\n:]*: (\d\d):(\d\d)', txt)
+    return (int(m.group(1)), int(m.group(2))) if m else padrao
+def peca(fmt):
+    return 'Carrossel' if 'carross' in fmt.lower() else 'Reel/vídeo'
+def destino(cod, fmt):
+    cod = cod.strip().upper()
+    if cod == 'NL':
+        return DEST['NL']
+    return DEST['C'] if peca(fmt) == 'Carrossel' else DEST['R']
+def extra(nome):
+    return load(nome, '') or ''
+# O Edificar da Paz: reels, IG dos dois perfis + FB Nossa Loja
+ed = extra('agenda_edificar_paz.md')
+if ed:
+    h, mi = hora_doc(ed, (20, 17))
+    for m in re.finditer(r'^\| (\d{4})-(\d\d)-(\d\d) \| [^|]+ \| ([^|]+?) \| (E\d\d) \|$', ed, re.M):
+        q = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), h, mi, tzinfo=TZ)
+        for perfil, r in DEST['R']:
+            add(perfil, r, 'Reel/vídeo', q, 'Reel O Edificar da Paz: ' + m.group(4).strip(), 'Agenda automática', 'o edificar da paz', cod=m.group(5))
+# Biografias de janeiro: carrossel (4 destinos) e trailer (3 destinos), datas na tabela
+bi = extra('agenda_lotes_biografias_jan.md')
+for m in re.finditer(r'^\| (L\d+) \| ([^|]+?) \| [^|]+ \| (\d\d)/(\d\d) (\d\d):(\d\d) \| (\d\d)/(\d\d) (\d\d):(\d\d) \|$', bi, re.M):
+    lote, livro = m.group(1), m.group(2).strip()
+    for fmt, (d, mo, h, mi) in (('Carrossel', m.group(3, 4, 5, 6)), ('Reel/vídeo', m.group(7, 8, 9, 10))):
+        q = datetime(ano(int(d), int(mo)), int(mo), int(d), int(h), int(mi), tzinfo=TZ)
+        for perfil, r in (DEST['C'] if fmt == 'Carrossel' else DEST['R']):
+            add(perfil, r, fmt, q, ('Carrossel ' if fmt == 'Carrossel' else 'Trailer ') + livro, 'Agenda automática', livro, cod=lote)
+# Produtos Nossa Loja e levas de 24/12 e 25/12: | data | conteúdo | peça | [destino] | ...
+for nome, padrao in (('agenda_produtos_nossaloja.md', (19, 47)), ('agenda_leva_24dez.md', (12, 17)), ('agenda_leva_25dez.md', (13, 17))):
+    txt = extra(nome)
+    if not txt:
+        continue
+    h, mi = hora_doc(txt, padrao)
+    for m in re.finditer(r'^\| (\d{4})-(\d\d)-(\d\d) \| ([^|]+?) \| (reel|carrossel) \|(.*)$', txt, re.M | re.I):
+        resto = [c.strip() for c in m.group(6).split('|')]
+        cod = resto[0] if resto and re.fullmatch(r'NL|LIVRO-[RC]|AMBOS-[RC]', resto[0] or '') else 'NL'
+        fmt = peca(m.group(5))
+        q = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), h, mi, tzinfo=TZ)
+        conteudo = m.group(4).strip()
+        for perfil, r in destino(cod, fmt):
+            add(perfil, r, fmt, q, ('Carrossel ' if fmt == 'Carrossel' else 'Reel ') + conteudo, 'Agenda automática', conteudo)
 
 # Histórico: o que já passou fica como estava no arquivo anterior (dados.json do repositório)
 ant = load('dados.json', {}, base=repo) or load('anterior.json', {}) or {}
